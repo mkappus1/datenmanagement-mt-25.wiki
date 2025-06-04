@@ -1,27 +1,27 @@
-### Kommandozeilenumgebung installieren/konfigurieren. 
+## Kommandozeilenumgebung installieren/konfigurieren. 
 
 ### Erste Schritte in der Kommandozeile und im Linux-Datei System.
 
-## Schritt-für-Schritt-Anleitung: Erste Schritte in der Kommandozeile
+### Schritt-für-Schritt-Anleitung: Erste Schritte in der Kommandozeile
 
-### 🔹 **Teil 1: Orientierung**
+#### **Teil 1: Orientierung**
 
-1️⃣ **Öffne dein Terminal (Mac) oder WSL (Windows)**
+**Öffnen Sie dasTerminal (Mac) oder WSL (Windows)**
 
-- Auf dem Mac: Öffne die App „Terminal“ (über Spotlight suchen oder unter Programme → Dienstprogramme).
+- Auf dem Mac: Öffnen Sie die App „Terminal“ (über Spotlight suchen oder unter Programme → Dienstprogramme).
   
-- Auf Windows: Suche nach „WSL“ oder „Windows Terminal“ im Startmenü.
+- Auf Windows: Suchen Sie nach „WSL“ oder „Windows Terminal“ im Startmenü.
   
 
-2️⃣ **Zeige das aktuelle Verzeichnis**
+**Zeige das aktuelle Verzeichnis**
 
 ```bash
 pwd
 ```
 
-💬 Das Terminal zeigt dir den Pfad des Verzeichnisses, in dem du dich gerade befindest.
+Das Terminal zeigt Ihnen den Pfad des Verzeichnisses, in dem Sie sich gerade befindeen.
 
-3️⃣ **Zeige den Inhalt des aktuellen Verzeichnisses**
+**Zeigen Sie den Inhalt des aktuellen Verzeichnisses**
 
 ```bash
 ls
