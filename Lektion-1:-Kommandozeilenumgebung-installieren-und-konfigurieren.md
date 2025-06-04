@@ -1,5 +1,29 @@
 ## 1.1 Kommandozeilenumgebung installieren/konfigurieren. 
 
+### 1.1.1 Warum müssen wir mit einem Unix/Linux-Terminal und der Kommandoziele arbeiten?
+
+Der erste Punkt, der einigen Teilnehmer:innen dieses Kurses möglicherweise Schwierigkeiten bereiten wird, ist die Notwendigkeit, viele (aber nicht alle) Aktionen in einem Unix-Kommandozeilenterminal (d.h. einem Linux- oder Mac-Terminal) durchzuführen. Hier einige der Hauptgründe dafür:
+
+- Das Unix-Betriebssystem kann sehr effizient mit grossen Dateien umgehen und das Betriebssystem selbst verfügt über Befehle für die grundlegende Verarbeitung von Textdateien. Da die Dateien in echten Anwendugsfällen , im Textformat vorliegen werden und **sehr gross** sein können, wird diese Option, grosse Dateien effizient zu verarbeiten, sehr nützlich sein.
+- Die meisten der Tools, die wir verwenden werden, wurden in Linux-Umgebungen entwickelt und funktionieren gut unter diesem Betriebssystem. Viele der Tools (wenn auch nicht alle) funktionieren auch unter Windows oder Mac.
+- Die meisten der Tools, die wir verwenden werden, haben keine grafische Benutzeroberfläche und funktionieren nur im Terminal. Dafür gibt es zwei Hauptgründe: 
+    1. Die Entwicklung von grafischen Benutzeroberflächen ist sehr zeitaufwändig; 
+    2. Terminalprogramme können leicht von anderen Skripten aus gestartet werden, was die Automatisierung von Aufgaben wesentlich erleichtert.
+- In realen Umgebungen wird oft mit leistungsstarken Servern gearbeitet, mit denen wir uns von einem Terminal aus verbinden können, so dass unser Terminal zum eigenen Terminal des Servers wird.
+
+Aber keine Sorge, der Umgang mit dem Terminal/der Kommandozeile und den grundlegenden Unix-Anweisungen ist leicht zu erlernen und damit werden wir in diesem Kurs beginnen. Am Ende des Seminars werden Sie ein:e Expert:in im Umgang mit einem Unix/Linux-Terminal sein.
+
+1.1.2 Begriffsklärung UNIX/Linux/WSL/Terminal (Mac)
+
+
+| Begriff   | Unterschied zu den anderen |
+|-----------|-----------------------------|
+| **UNIX**  | Ein echtes Betriebssystem, meist proprietär (z. B. AIX, Solaris). Wird heute selten direkt verwendet. |
+| **Linux** | Open-Source, weit verbreitet, viele Distributionen (z. B. Ubuntu, Debian). Läuft direkt auf Hardware oder in der VM. |
+| **WSL**   | Läuft **innerhalb von Windows** – kein eigenes Betriebssystem, sondern eine Kompatibilitätsschicht für Linux. |
+| **Terminal** | Kein Betriebssystem! Sondern das **Fenster**, in dem man Befehle eintippt. Man kann also ein Terminal öffnen und sich z. B. mit WSL (Linux) verbinden. |
+
+
 ## 1.2.Arbeiten mit der Kommandozeile und im Linux-Datei System.
 
 ### 1.2.1 Eine allererste Schritt-für-Schritt-Anleitung
