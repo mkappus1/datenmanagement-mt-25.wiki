@@ -4,9 +4,9 @@
 
 Der erste Punkt, der einigen Teilnehmer:innen dieses Kurses möglicherweise Schwierigkeiten bereiten wird, ist die Notwendigkeit, viele (aber nicht alle) Aktionen in einem Unix-Kommandozeilenterminal (d.h. einem Linux- oder Mac-Terminal) durchzuführen. Hier einige der Hauptgründe dafür:
 
-- Das Unix-Betriebssystem kann sehr effizient mit grossen Dateien umgehen und das Betriebssystem selbst verfügt über Befehle für die grundlegende Verarbeitung von Textdateien. Da die Dateien in echten Anwendugsfällen , im Textformat vorliegen werden und **sehr gross** sein können, wird diese Option, grosse Dateien effizient zu verarbeiten, sehr nützlich sein.
+- Das Unix-Betriebssystem kann sehr effizient mit grossen Dateien umgehen und das Betriebssystem selbst verfügt über Befehle für die grundlegende Verarbeitung von Textdateien. Da die Dateien in echten Anwendungsfällen oft im Textformat vorliegen werden und **sehr gross** sein können, wird diese Option, grosse Dateien effizient zu verarbeiten, sehr nützlich sein.
 - Die meisten der Tools, die wir verwenden werden, wurden in Linux-Umgebungen entwickelt und funktionieren gut unter diesem Betriebssystem. Viele der Tools (wenn auch nicht alle) funktionieren auch unter Windows oder Mac.
-- Die meisten der Tools, die wir verwenden werden, haben keine grafische Benutzeroberfläche und funktionieren nur im Terminal. Dafür gibt es zwei Hauptgründe: 
+- Die meisten der Tools, die wir verwenden werden, haben keine grafische Benutzeroberfläche und funktionieren nur im Terminal (mit Kommandozeile). Dafür gibt es zwei Hauptgründe: 
     1. Die Entwicklung von grafischen Benutzeroberflächen ist sehr zeitaufwändig; 
     2. Terminalprogramme können leicht von anderen Skripten aus gestartet werden, was die Automatisierung von Aufgaben wesentlich erleichtert.
 - In realen Umgebungen wird oft mit leistungsstarken Servern gearbeitet, mit denen wir uns von einem Terminal aus verbinden können, so dass unser Terminal zum eigenen Terminal des Servers wird.
