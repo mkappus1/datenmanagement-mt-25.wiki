@@ -23,6 +23,101 @@ Aber keine Sorge, der Umgang mit dem Terminal/der Kommandozeile und den grundleg
 | **WSL**   | Läuft **innerhalb von Windows** – kein eigenes Betriebssystem, sondern eine Kompatibilitätsschicht für Linux. |
 | **Terminal** | Kein Betriebssystem! Sondern das **Fenster**, in dem man Befehle eintippt. Man kann also ein Terminal öffnen und sich z. B. mit WSL (Linux) verbinden. |
 
+1.1.3. Wie kann ich ein Linux/Unix-Terminal auf meinem Computer verwenden?
+
+Es gibt mehrere Möglichkeiten, wie Sie ein Linux/Unix-Terminal verfügbar machen können:
+
+* Sie haben einen Computer mit installiertem **Linux** (s. Abschnitt 1.1.3.a)
+* Sie haben einen **Mac-Computer** (s. Abschnitt 1.1.3.b)
+* Unter **Windows** (10 oder höher) installieren Sie WSL - Windows Subsystem für Linux (s. Abschnitt 1.1.3.c).
+
+
+Wir werden im Folgenden kurz auf jede dieser Optionen eingehen.
+
+#### 1.1.3.a Computer mit installiertem Linux verwenden
+
+Die beste Möglichkeit, ein Linux-Terminal zu verwenden, ist natürlich ein Computer mit installiertem Linux. Es ist möglich, Computer zu kaufen, auf denen Linux installiert ist (so sparen Sie etwas Geld für den Kauf des proprietären Betriebssystems). Es ist aber auch möglich, dass Sie Zugang zu einem veralteten Computer haben, den Sie nicht mehr benutzen und der einfach nur irgendwo in einer Ecke steht. Sie könnten diesen Computer verenden und darauf eine Linux-Distribution installieren. Je nachdem, wie alt der Computer  ist oder nicht, sich die beiden folgenden Optionen an. Aber jede Distribution ist ohne Probleme geeignet:
+* Wenn der Computer nicht zu alt ist und mindestens 4 GB Ram hat, können Sie Ubuntu 22.04 installieren. Installationsanleitung.
+* Wenn der Computer schon etwas älter ist, können Sie eine leichtere Distribution wie Xubuntu installieren. Anleitung zur Installation
+
+#### 1.1.3.b Einen Mac-Computer verwenden
+
+Wenn Sie mit einem Mac-Computer arbeiten, können Sie das Programm _Terminal_ verwenden, das auf dem Mac zur Verfügung steht. Einige der Programme oder Bibliotheken sind möglicherweise nicht kompatibel oder werden anders installiert als in einer Linux-Umgebung. Eine gute Möglichkeit, Software auf dem Mac zu installieren, ist die Verwendung von Homebrew: https://brew.sh/es/. Dieser Link erklärt, wie man brew installiert und wie man Software mit brew installiert.
+
+#### 1.1.3.c Installieren Sie WSL (Windows Subsystem für Linux) unter Windows (10 oder höher) .
+
+Ab Windows Version 10 ist es möglich, ein Linux-Subsystem nativ zu installieren, als wäre es eine Anwendung aus dem Microsoft Store. Die Installation ist sehr einfach. Aber Achtung: Auf manchen Computern können Konfigurationsprobleme auftreten. Alle diese Probleme sind gut dokumentiert und eine Suche im Internet nach dem angezeigten Fehlercode reicht in der Regel aus, um alle Probleme zu lösen.
+
+Es gibt zwei Möglichkeiten für die Installation:
+
+* Suchen Sie im Microsoft Store nach einer Linux-Distribution, zum Beispiel Ubuntu 22.04. Wenn Sie den Microsoft Store zur Verfügung haben, nutzen Sie diese Option und installieren Sie es direkt von dort.
+![Screenshot der Ubuntu App im Micrsosoft Store](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/MicrosoftStoreUbuntu2204.png)
+* Wenn Sie den Microsoft Store nicht zur Verfügung haben, können Sie sich für eine manuelle Installation entscheiden. Folgen Sie den Anweisungen zur [Installation von Linux unter Windows mit WSL](https://learn.microsoft.com/de-de/windows/wsl/install).
+
+Nach der Installation starten Sie WSL. Wenn alles funktioniert, werden Sie nach einem Administrator-Benutzernamen und einem Passwort gefragt. Merken Sie sich diese Angaben, da Sie sie brauchen werden. Wenn Sie das Kennwort eingeben, erscheint nichts auf dem Bildschirm, wenn Sie tippen. Dann werden Sie aufgefordert, das Kennwort zu wiederholen.
+
+Sobald das System installiert ist, verfügen Sie über ein Linux-System mit einem Linux-Verzeichnissystem. Es ist jedoch auch möglich, auf die Windows-Systemlaufwerke zuzugreifen, da diese bei jedem Start des Linux-Subsystems automatisch eingebunden werden. Wenn wir auf das Windows-Laufwerk C zugreifen möchten, können wir Folgendes tun:
+
+`cd /mnt/c`
+
+Wenn wir ein Windows-Laufwerk verwenden, während wir mit dem Linux-Subsystem arbeiten, können wir die üblichen Dateioperationen sowohl von Linux als auch von Windows aus durchführen. Wenn wir beispielsweise ein Verzeichnis erstellen möchten und uns nicht mehr an den Linux-Befehl erinnern, können wir den Windows File Explorer öffnen und das Unterverzeichnis mit dieser Anwendung erstellen. Wir können die Dateien auch mit unserem bevorzugten Windows-Editor bearbeiten.
+
+Eine weitere  "Schritt-für-Schrirtt-Anleitung (die mit Hilfe von Chat GPT erstellt wurde) finden Sie hier.
+
+#### 1.1.3.d Virtuelle Maschinen verwenden (Für fortgeschrittene Nutzr:innen) ⚠️
+
+
+Um virtuelle Maschinen nutzen zu können, müssen Sie ein spezielles Programm installieren. Es gibt mehrere Möglichkeiten und für diesen Kurs schlagen wir die Verwendung von VirtualBox vor (das für Windows, Linux und Mac verfügbar ist). Der Prozess des Erwerbs und der Installation wird unter folgendem Link ausführlich erklärt: [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
+
+Ein sehr wichtiger Aspekt, den Sie berücksichtigen müssen, ist, ob Ihr Computer 32-Bit oder 64-Bit ist und ob das Betriebssyste, (unabhängig davon, ob es sich um Windows, Linux oder Mac handelt) 32-Bit oder 64-Bit ist. Wenn es sich um ein 32-Bit-Betriebssystem handelt, können Sie nur virtuelle 32-Bit-Maschinen verwenden. Wenn es sich um ein 64-Bit-Betriebssystem handelt, können Sie sowohl virtuelle 32-Bit- als auch 64-Bit-Maschinen verwenden. Prüfen Sie, ob auf Ihrem Computer ein 32-Bit- oder ein 64-Bit-Betriebssystem läuft. Die *meisten* aktuellen Systeme sind 64-Bit-Systeme.
+
+Wenn VirtualBox bei Ihnen nicht funktioniert, ist es möglich, dass die Möglichkeit zur Virtualisierung im Bios deaktiviert ist. Um dieses Problem zu lösen, müssen Sie die folgenden Schritte ausführen:
+
+1. Rufen Sie das Bios des Systems auf. Dazu muss der Computer neu gebootet werden und während des Neustarts müssen Sie eine bestimmte Taste drücken. Diese Taste kann je nach Computerhersteller variieren. Normalerweise sind es die folgenden (Liste von [https://www.tomshardware.com/reviews/bios-keys-to-access-your-firmware,5732.html)](https://www.tomshardware.com/reviews/bios-keys-to-access-your-firmware,5732.html)))
+
+    * ASRock: F2 oder DEL
+    * ASUS: F2 für alle PCs, F2 oder DEL für Motherboards
+    * Acer: F2 oder DEL
+    * Dell: F2 oder F12
+    * ECS: DEL
+    * Gigabyte / Aorus: F2 oder DEL
+    * HP: F10
+    * Lenovo (Laptops für Endverbraucher): F2 oder Fn + F2
+    * Lenovo (Desktops): F1
+    * Lenovo (ThinkPads): Enter und dann F1.
+    * MSI: DEL für Motherboards und PCs
+    * Microsoft Surface Tablets: Drücken und halten Sie die Lautstärketaste nach oben.
+    * Origin PC: F2
+    * Samsung: F2
+    * Toshiba: F2
+    * Zotac: DEL
+    * Zotac: DEL
+ 2. Sobald Sie im Bios sind, müssen Sie die Virtualisierung aktivieren. Gehen Sie dazu in das entsprechende Menü und aktivieren Sie die entsprechende Option. Sie finden diese Optionen, indem Sie eine Google-Suche durchführen, die "activate virtualization bios" und die Marke und das Modell Ihres Computers enthält. Wenn Sie z.B. nach "enable virtualization hp pavilion" suchen, finden Sie die Seite [https://support.hp.com/us-en/document/c04760917], auf der Sie alle Details finden.
+
+Wenn Sie mit diesen Schritten Ihre Virtualisierungsprobleme immer noch nicht lösen konnten, können Sie den [folgenden Forumsbeitrag](https://forums.virtualbox.org/viewtopic.php?f=6&t=63029) lesen oder Ihren Lehrer fragen.
+
+**Importieren einer virtuellen Maschine**
+
+Sie können die folgende virtuelle Maschine herunterladen und installieren:
+
+    * [http://lpg.uoc.edu/MT-course/UbuntuServer-20.04.ova](http://lpg.uoc.edu/MT-course/UbuntuServer-20.04.ova)
+
+die im .ova-Format vorliegt.
+
+Um eine virtuelle Maschine zu importieren, gehen Sie wie folgt vor:
+
+* Laden Sie die virtuelle Maschine herunter
+* Öffnen Sie Virtual Box und gehen Sie zu Datei > Appliance importieren
+* In wenigen Minuten wird die virtuelle Maschine verfügbar sein
+
+**Zugriff der virtuellen Maschine auf das Netzwerk**
+
+Es ist wichtig, dass unser Netzwerk der Maschine eine gültige IP-Adresse zuweist, die es uns ermöglicht, Dateien von der virtuellen Maschine zu senden und abzurufen und der Maschine bei Bedarf einen Internetzugang zu gewähren.
+
+Um dies zu erreichen, müssen wir vor dem Start der virtuellen Maschine die Maschine auswählen und unter **Einstellungen > Netzwerk** die Option **Angeschlossen an - Bridged Adapter** wählen. Wählen Sie unter Name entweder ethX oder wlanX, je nachdem, ob Sie über Kabel oder WLAN mit dem Netzwerk verbunden sind. Der Konfigurationsbildschirm sollte in etwa so aussehen wie in der folgenden Abbildung gezeigt:
+![Screenshot der Netzwerkeinstellungen](https://github.com/aoliverg/imageswiki/raw/main/MVnetwork.png)
+
+
 
 ## 1.2.Arbeiten mit der Kommandozeile und im Linux-Datei System.
 
