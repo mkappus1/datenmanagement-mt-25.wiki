@@ -1,14 +1,29 @@
 #Regex
 
-- Wozu
+- Warum werden reguläre Ausdrücke benötigt? 
+- Was ist ein regulärer Ausdruck?
 
 ---
+### Warum werden reguläre Ausdrücke benötigt? 
 
-## 🧠 Einstieg: Was ist ein regulärer Ausdruck?
+Manuell Änderungen in grosse Dateien vorzunehmen, kann aus verschiedenen Gründen sehr aufwändig sein. Computer und digitale Tools sind in der Regel sehr gut darin, in grossen Datenmengen vordefinierte Muster zu finden und diese dann gegebenenfalls entsprechend anzupassen. Sowohl bei der Vorbereitung von (mehrsprachigen) Daten für das Training von NMT-Systemen aber auch beim Bereinigen von vorliegenden Sprachressourcen gibt es immer wieder Änderungen
 
-## **Ziele der Einheit**
+- die sich einigermassen gut formalisieren lassen 
+- die auf viele Elemente in den Daten angewendet werden sollen
 
-In der heutigen Lektion werden wir uns mit den sogenannten regulären Ausdrücken befassen.
+In dieser Lektion werden sogenannte reguläre Ausdrücke vorgestellt, die bei solchen Änderungen sehr hilfreich sein können.
+
+#### Warum nicht nur Suchen/Ersetzen?
+
+In vielen Software Anwendungen findet man eine klassische "Suchen/Ersetzen" Funktion, die eine vorgegebene Zeichenkette durch eine andere ersetzt. Warum werden über diese Suchen/Ersetzen Funktionalität hinaus noch andere Werkzeuge für die Manipulation von Texten? 
+
+Gerade im **Datenmanagement für die MT (Maschinelle Übersetzung)** gibt es viele praxisnahe Szenarien, in denen ein simples „Suchen und Ersetzen“ nicht ausreicht und man **reguläre Ausdrücke (RegEx)** braucht.
+
+Hier einige typische Beispiele aus dem Bereich **Textverarbeitung, Translation Memories, Korpora-Bereinigung und Preprocessing**, bei denen RegEx viel mehr Flexibilität bietet als einfache Suchen-Ersetzen-Operationen. 
+
+---
+### 🧠 Einstieg: Was ist ein regulärer Ausdruck?
+
 
 > Reguläre Ausdrücke heissen so, weil sie ursprünglich aus der **mathematischen Beschreibung regulärer Sprachen** stammen – also aus der **formalen Sprachtheorie**. Heute sind sie ein praktisches Werkzeug zur **Mustersuche in Texten**, mit Wurzeln in der Mathematik.
 
@@ -17,13 +32,12 @@ In der heutigen Lektion werden wir uns mit den sogenannten regulären Ausdrücke
 > [Introduction and History of Regular Expression - DEV Community](https://dev.to/tbhaxor/motivation-for-inventing-regular-expression-1kib)
 
 ### **Anschauliche Erklärung**
-
-**Anschauliche Erklärung:**  
+ 
 Ein regulärer Ausdruck ist ein Suchmuster für Text – ein bisschen wie eine „intelligente Suchfunktion“.
 
 Ein **regulärer Ausdruck** (engl. _regular expression_, kurz **Regex**) ist ein **Muster**, mit dem man Text durchsuchen, analysieren oder verändern kann.
 
-Stell dir vor, du möchtest in einem grossen Text:
+Stellen Sie sich vor, Sie möchten in einem grossen Text:
 
 - alle Telefonnummern finden
 - alle Wörter zählen, die mit „ver“ beginnen
