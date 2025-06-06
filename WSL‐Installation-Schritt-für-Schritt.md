@@ -1,7 +1,9 @@
 ## 🏗️ **Empfohlene Reihenfolge für die WSL-Installation**
 
 ---
+
 Diese Anleitung wurde mit Hilfe von generativer KI erstellt 
+
 ---
 
 ### 🏁 **Schritt 1: Windows-Version prüfen**
