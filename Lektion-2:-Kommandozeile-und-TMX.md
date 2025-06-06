@@ -1,9 +1,11 @@
 
 
-#### Inhalte der Lektion
+### Inhalte der Lektion
 
 - Einführung in TMX (möglicherweise schon bekannt)
+- Tool-Übersicht
 - Manipulieren von TMX-Dateien mit Hilfe der Kommandozeile
+- Exkurs: Exkurs: OPUS Corpora
 
 #### Voraussetzungen für diese Lektion:
 
@@ -12,7 +14,7 @@
   - Terminal auf dem Mac
   - oder ein natives Linux
 
-### Motivation
+#### Motivation
 
 In diesem Block beschäftigen wir uns mit dem Bearbeiten von Dateien in der Kommandozeile mit Hilfe verschiedenster Tools. Dabei wird der Fokus auf das TMX-Datei Format gelegt, da es:
 
@@ -87,7 +89,7 @@ Hier einige Fragen zur Struktur dieser TMX Datei?
 - Wie kann man den Unterschied zwischen den Tags `<tu>` und `<tuv>` beschrieben?
   
 
-#### Tool Übersicht
+### Tool Übersicht
 
 TMX-Dateien dienen hauptsächlich als Austauschformat und sind nicht dafür gedacht, von Menschen gelesen oder manuell verarbeitet zu werden. Die Inhalte eines Translation Memories (TM), die dann im TMX-Format exportiert werden können, kann man im jeweiligen CAT-Tool anschauen und in gewissem Mass auch bearbeiten. Es gibt ausserdem einige wenige **dedizierte TMX-Editoren**, mit denen man TMX-Dateien bearbeiten kann.
 
@@ -226,3 +228,28 @@ Mit dem Befehl `split` können grosse TMX-Dateien in kleinere Portionen aufgetei
 `split -l 1000 grosse_datei.txt teil_`
 
 Diese Anweisung teilt `grosse_datei.txt` in Dateien mit je 1000 Zeilen. Die erzeugten Dateien heissen `teil_aa`, `teil_ab`, `teil_ac`, ...
+
+### Exkurs: OPUS Corpora
+
+Bisher haben wir mit relativ kleinen dateien gearbeitet. Um NMT-Systeme zu trainieren, werden aber grössere parallele Korpor von ausreichender Grösse benötigt. Diese können theoretisch selbst erstellt werden (einige der dafür benötigten Methoden werden im späteren Verlauf des Kurses vorgestellt), es gibt im Internet aber auch mehrere Repositories, aus denen wir parallele Korpora für verschiedene Sprachpaare und Fachgebiete beziehen können. Ein Repository sticht dabei besonders hervor: [Opus Corpora](https://opus.nlpl.eu/). 
+
+Rufen Sie diese Ressource auf und sehen Sie sie sich genau an. Auf der Webseite gibt es eine Suchmaschine, in die Sie die gewünschte Ausgangs- und Zielsprache eingeben können. Wenn Sie Englisch als Ausgangssprache und Deutsch als Zielsprache eingeben, werden Sie sehen, dass Ihnen ihnen viele Korpora in dieser Sprachrichtung angezeigt werden.
+![Auswahl der Sprachen in OPUS](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/Opus1.png)
+
+Sie sehen eine Tabelle mit grundlegenden Statistiken jedes Korpus mit der Anzahl der Segmente und der Token. 
+![Liste der Korpora in OPUS](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/Opus2.png)
+Jeder Korpusname auf der Webseite ist ein Link. Wenn Sie darauf klicken, gelangen Sie auf eine Seite, auf der die Details des angegebenen Korpus erklärt werden.
+
+Eine Eigenschaft dieser Korpora ist, dass die Ausgangssprache des Korpus nicht unbedingt die eigentliche Originalsprache und die Zielsprache die Übersetzung sein muss. In einem englisch-deutschen Korpus kann es beispielsweise sein, dass in einem Segment Englisch das Original und Deutsch die Übersetzung ist, in einem anderen Segment kann es aber auch umgekehrt sein. Es ist sogar möglich, dass die beiden Sprachen in Wirklichkeit die Übersetzung aus einer dritten Sprache sind, die dann das Original wäre. Wenn wir uns die detaillierte Beschreibung des Korpus ansehen, können wir herausfinden, oder zumindest erahnen, ob es sich tatsächlich um die Originale handelt oder nicht.
+
+Ein weiterer wichitger Punkt ist, dass einige der Korpora wirklich riesig sind und das Herunterladen sehr viel Zeit und Speicherplatz auf Ihrem Computer erfordert.
+
+Laden Sie nun ein (relariv) kleines Korpus herunter, z.B. das EMEA mit etwas mehr als 1 Mio. Segmenten (laden Sie jetzt nicht das ELRC-EMEA herunter, das viel grösser ist. 
+![Auswahl der Sprachen in OPUS](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/Opus3.png)
+
+Sie werden sehen, dass Sie es im Moses-Format und im TMX-Format herunterladen können. 
+![Formate für den Dwonload](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/Opus4.png)
+
+Laden Sie beide Formate herunter, entpacken Sie die Dateien, falls nötig, und sehen Sie sie sich an, indem Sie sie in einem guten Texteditor öffnen (ich gebe Ihnen weiter unten einige Tipps, welche Texteditoren geeignet sind). Verwenden Sie **keine Korpora** mit mehr als 1 Mio. Segmenten, da der Editor sonst wahrscheinlich abstürzen wird.
+
+##### Aufgabe: Beschreiben Sie den Aufbau des Moses Dateiformats in wenigen Worten. Wie unterscheidet sich das Format vom TMX Format?
