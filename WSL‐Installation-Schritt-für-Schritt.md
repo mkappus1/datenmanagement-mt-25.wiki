@@ -1,10 +1,11 @@
 ## 🏗️ **Empfohlene Reihenfolge für die WSL-Installation**
-
+---
+Diese Anleitung wurde mit Hilfe von generativer KI erstellt 
 ---
 
 ### 🏁 **Schritt 1: Windows-Version prüfen**
 
-- Öffne **Einstellungen > System > Info** und prüfe, ob dein Windows mindestens **Windows 10 Version 2004 (Build 19041)** oder neuer ist (besser noch **Windows 11**).
+- Öffnen Sie **Einstellungen > System > Info** und prüfen Sie, ob Ihre Windows Version mindestens **Windows 10 Version 2004 (Build 19041)** oder neuer ist (besser noch **Windows 11**).
 
 - **WSL 2** funktioniert nur mit diesen Versionen oder höher.
 
@@ -12,7 +13,10 @@
 
 ### 🏗️ **Schritt 2: Windows-Features manuell aktivieren (optional, aber empfohlen)**
 
-1️⃣ Öffne „**Windows-Features aktivieren oder deaktivieren**“.  
+1️⃣ Öffnen Sie „**Windows-Features aktivieren oder deaktivieren**“ in der Systemsteuerung.
+ 
+![grafik](https://github.com/user-attachments/assets/e3f9bfc3-1ab1-4d0e-b213-c50590efc346)
+
 2️⃣ Setze Häkchen bei:  
     ✅ **Windows-Subsystem für Linux**  
     ✅ **Virtuelle Maschine-Plattform**  
