@@ -1,7 +1,9 @@
-#Regex
+### Lektion 3: Muster erkennen, Suchen Ersetzen, Reguläre Ausdrücke
 
 - Warum werden reguläre Ausdrücke benötigt? 
 - Was ist ein regulärer Ausdruck?
+- Werkzeuge für reguläre Ausdrücke
+- Praktische Anwendungen
 
 ---
 ### Warum werden reguläre Ausdrücke benötigt? 
@@ -21,17 +23,16 @@ Gerade im **Datenmanagement für die MT (Maschinelle Übersetzung)** gibt es vie
 
 Hier einige typische Beispiele aus dem Bereich **Textverarbeitung, Translation Memories, Korpora-Bereinigung und Preprocessing**, bei denen RegEx viel mehr Flexibilität bietet als einfache Suchen-Ersetzen-Operationen. 
 
----
-### 🧠 Einstieg: Was ist ein regulärer Ausdruck?
 
+### Was ist ein regulärer Ausdruck?
 
+Was macht reguläre Ausdrücke regulär
 > Reguläre Ausdrücke heissen so, weil sie ursprünglich aus der **mathematischen Beschreibung regulärer Sprachen** stammen – also aus der **formalen Sprachtheorie**. Heute sind sie ein praktisches Werkzeug zur **Mustersuche in Texten**, mit Wurzeln in der Mathematik.
 
 > The name "regular expression" originates from the mathematical concept of [regular languages](https://en.wikipedia.org/wiki/Regular_language), which were first studied by mathematicians in the field of [formal language theory](https://en.wikipedia.org/wiki/Formal_language). Regular expressions are a way to describe and match patterns in strings of characters, hence the name "regular" expressions.
-> 
 > [Introduction and History of Regular Expression - DEV Community](https://dev.to/tbhaxor/motivation-for-inventing-regular-expression-1kib)
 
-### **Anschauliche Erklärung**
+#### **Anschauliche Erklärung**
  
 Ein regulärer Ausdruck ist ein Suchmuster für Text – ein bisschen wie eine „intelligente Suchfunktion“.
 
@@ -47,10 +48,10 @@ Das geht mit regulären Ausdrücken – **intelligenten Suchmustern**, die weit 
 
 **Beispiel:**
 
-- Suche alle Wörter, die mit "ver" beginnen: `\bver\w+`
-- Erkenne alle Zahlen: `\d+`
+- Suchen Sie alle Wörter, die mit "ver" beginnen: `\bver\w+`
+- Finden Sie alle Zahlen: `\d+`
 
-Hier eine Tabelle mit einigen Beispielen. In der Spalte Ziel finden Sie die Fragestellung für das wonach gesucht werden soll (in natürlicher Sprache ausgedrückt). Unter Suchwort finden Sie Beispiele dafür, was gefunden werden soll. Und inder SPalte regulärer Ausdruck
+Hier eine Tabelle mit einigen Beispielen. In der Spalte _Ziel_ finden Sie die Fragestellung für das wonach gesucht werden soll (in natürlicher Sprache ausgedrückt). Unter _Suchwort_ finden Sie Beispiele dafür, was gefunden werden soll. Und in der Spalte _regulärer Ausdruck_ sehen Sie, wie dieser Suchausdruck in der Regex Notation aussehen kann (es gibt oft mehrere Reguläre ausrücke, die die gleichen Muster finden.
 
 | **Ziel**                        | **Suchwort**     | **Regulärer Ausdruck** |
 | ------------------------------- | ---------------- | ---------------------- |
@@ -60,23 +61,12 @@ Hier eine Tabelle mit einigen Beispielen. In der Spalte Ziel finden Sie die Frag
 | Wörter mit genau 5 Buchstaben   | —                | `\b\w{5}\b`            |
 | Alle Satzzeichen                | —                | `[                     |
 
----
-
-### **Regulärer Ausdruck vs. Suchwort: Eine erste Übersicht**
-
-| **Ziel**                        | **Suchwort**     | **Regulärer Ausdruck** |
-| ------------------------------- | ---------------- | ---------------------- |
-| Alle Wörter mit „ver“ am Anfang | `ver`            | `\bver\w+`             |
-| Alle Zahlen im Text             | `123` (Beispiel) | `\d+`                  |
-| E-Mail-Adressen finden          | `info@domain.de` | `\w+@\w+\.\w+`         |
-| Wörter mit genau 5 Buchstaben   | —                | `\b\w{5}\b`            |
-| Alle Satzzeichen                | —                | `[.,!?;:]`             |
 
 > **Hinweis:** Ein regulärer Ausdruck ist **kein konkreter Text**, sondern eine **Beschreibung von möglichen Texten**.
 
 ---
 
-### **Kurze Erläuterung einzelner Bausteine**
+#### **Einige wichtige Bausteine regulärer Ausdrücke**
 
 | Symbol  | Bedeutung                                    | Beispiel                       |
 | ------- | -------------------------------------------- | ------------------------------ |
