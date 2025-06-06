@@ -17,8 +17,7 @@ Datenmanagement für die MT (HS 2025)
 
 - Lektion 5 : Exkurs Terminologie: Extraktion, TBX-Dateien bearbeiten.
   
-- Lektion 6: Andere Dateiformate für Paralleltexte
-  Parallele Dateien --> TMX
+- Lektion 6: Andere Dateiformate für Paralleltexte (Parallele Dateien &harr; TMX)
   
 - Lektionen 7 & 8: Webscraping (Trafilatura)/Fragen und Diskussion bis hierhin
   
