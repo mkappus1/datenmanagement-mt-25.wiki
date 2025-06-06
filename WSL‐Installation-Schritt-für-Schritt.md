@@ -17,31 +17,31 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
  
 ![grafik](https://github.com/user-attachments/assets/e3f9bfc3-1ab1-4d0e-b213-c50590efc346)
 
-2️⃣ Setze Häkchen bei:  
+2️⃣ Setzen Sie Häkchen bei:  
     ✅ **Windows-Subsystem für Linux**  
     ✅ **Virtuelle Maschine-Plattform**  
 (Optional: ✅ **Hyper-V** für erweiterte Virtualisierung)  
-3️⃣ Bestätige und **starte den PC neu**.
+3️⃣ Bestätigen Sie und **starten Sie den PC neu**.
 
 ---
 
 ### 💻 **Schritt 3: WSL-Installation**
 
-- Öffne **PowerShell oder Eingabeaufforderung als Administrator**.
+- Öffnen Sie die **PowerShell oder Eingabeaufforderung als Administrator**.
 
-- Installiere WSL mit dem Standardbefehl:
+- Installieren Sie WSL mit dem Standardbefehl:
   
   ```powershell
   wsl --install
   ```
 
-- (Optional) Installiere eine bestimmte Distribution, z. B.:
+- Optional können sie eine bestimmte Linux-Distribution installieren, z. B.:
   
   ```powershell
   wsl --install -d Ubuntu-22.04
   ```
 
-- (Optional) Wenn du sicherstellen willst, dass **WSL 2** verwendet wird:
+- (Optional) Wenn Sie sicherstellen wollen, dass **WSL 2** verwendet wird:
   
   ```powershell
   wsl --set-default-version 2
@@ -61,9 +61,9 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 
 ### 📦 **Schritt 5: Distribution starten und einrichten**
 
-- Starte deine Distribution (z. B. **Ubuntu**) über das Startmenü.
+- Starten Sie Ihre Distribution (z. B. **Ubuntu**) über das Startmenü.
 
-- Richte deinen Benutzer und dein Passwort ein.
+- Richten Sie Ihren Benutzer und Ihr Passwort ein.
 
 ---
 
@@ -80,8 +80,5 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 ---
 
 💡 **Bonus-Tipp**:  
-Wenn du dir den Aufwand sparen möchtest, kannst du auch einfach `wsl --install` nutzen – Windows erledigt die Features-Aktivierung automatisch (aber ich empfehle die manuelle Aktivierung, um sicher zu sein, dass alles sauber läuft). 😉
+Wenn man sich den Aufwand sparen möchte, kann man auch einfach `wsl --install` nutzen – Windows erledigt die Features-Aktivierung automatisch (aber ich empfehle die manuelle Aktivierung, um sicher zu sein, dass alles sauber läuft). 😉
 
----
-
-Möchtest du, dass ich dir dazu ein **komplettes WSL-Setup-Skript (PowerShell)** zum Kopieren und Ausführen erstelle? 😊
