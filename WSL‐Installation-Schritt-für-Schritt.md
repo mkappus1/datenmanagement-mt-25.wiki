@@ -23,7 +23,9 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 2️⃣ Setzen Sie Häkchen bei:  
     ✅ **Windows-Subsystem für Linux**  
     ✅ **Virtuelle Maschine-Plattform**  
-(Optional: ✅ **Hyper-V** für erweiterte Virtualisierung)  
+(Optional: ✅ **Hyper-V** für erweiterte Virtualisierung) 
+![grafik](https://github.com/user-attachments/assets/1e7b6871-d760-4a81-ba1e-c5389e0e69f4)
+ 
 3️⃣ Bestätigen Sie und **starten Sie den PC neu**.
 
 ---
