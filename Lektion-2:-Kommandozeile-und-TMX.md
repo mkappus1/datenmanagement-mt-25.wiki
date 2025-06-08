@@ -25,11 +25,11 @@ In diesem Block beschäftigen wir uns mit dem Bearbeiten von Dateien in der Komm
 - ein XML-Datei basiertes Format ist, und so viele Konzepte und Prozesse auch auf andere XML-basierte Formate übertragen werden können.
   
 
-> **Hinweis:** Viele der hier gezeigten Befehl und Prozesse sind besonders im Umgang mit grossen Dateien sinnvoll. Aus Gründen der Anschaulichkeit wird in diesem Kurs immer wieder auch mit kleineren Dateien gearbeitet für dies möglicherweise effizientere Prozesse gibt als die hier gezeigten.
+> **Hinweis:** Viele der hier gezeigten Befehl und Prozesse sind besonders im Umgang mit grossen Dateien sinnvoll. Aus Gründen der Anschaulichkeit wird in diesem Kurs immer wieder auch mit kleineren Dateien gearbeitet für die es möglicherweise effizientere Prozesse und Werkzeuge gibt als die hier gezeigten. Bitte verwenden Sie trotzdem für die Übungen und Aufgaben wann immer möglich die vorgestellt Kommandozeilen-Tools. Natürlich können Sie diese Tools auch für andere Aufgaben als die aus diesem Kurs einsetzen.. 
 
 ### Einführung TMX
 
-**TMX (Translation Memory eXchange)** ist ein XML-basiertes Standardformat (**Exkurs XML Einführung**), das verwendet wird, um Übersetzungsspeicher (Translation Memories, TMs) auszutauschen. Es wurde von der **LISA (Localization Industry Standards Association)** entwickelt und ermöglicht den Austausch von TMs zwischen verschiedenen Übersetzungsprogrammen und -umgebungen.
+**TMX (Translation Memory eXchange)** ist ein XML-basiertes Standardformat (**Exkurs XML Einführung**), das verwendet wird, um Übersetzungsspeicher (Translation Memories, TMs) auszutauschen. Es wurde von der **LISA (Localization Industry Standards Association)** entwickelt und ermöglicht den Austausch von TMs zwischen verschiedenen Übersetzungsprogrammen und -umgebungen. Link zur [offiziellen TMX Spezifikation](https://www.gala-global.org/tmx-14b)
 
 **Hauptmerkmale des TMX-Formats:**
 
@@ -43,7 +43,7 @@ In diesem Block beschäftigen wir uns mit dem Bearbeiten von Dateien in der Komm
 
 **Bedeutung für NMT (Neural Machine Translation):**
 
-- TMX-Dateien stellen eine wertvolle Ressource für das Training von NMT-Systemen dar, da sie grosse Mengen an Satzpaaren in mehreren Sprachen enthalten.
+- TMX-Dateien stellen eine wertvolle Ressource für das Training von NMT-Systemen dar, da sie grosse Mengen an Satzpaaren in mehreren Sprachen enthalten können.
 - Saubere, gut gepflegte TMX-Dateien können die Qualität der maschinellen Übersetzung verbessern, indem sie als paralleles Korpus dienen.
 - NMT-Systeme können spezifische TMs integrieren, um Übersetzungen an kundenspezifische Terminologien und Schreibweisen anzupassen.
 
@@ -95,11 +95,11 @@ TMX-Dateien dienen hauptsächlich als Austauschformat und sind nicht dafür geda
 
 LINK LISTE TMX-EDITOREN
 
-TMX-Dateien lassen sich aber auch mit normalen **Texteditoren** bearbeiten. Dabei empfehlen sich Editoren, die die Bearbeitung von XML unterstützen (z. B. mit Syntaxhervorhebung). Zum Beispiel ermöglichen die Texteditoren **Notepad++**, **Sublime Text** und **Visual Studio Code** das direkte Bearbeiten von XML.
+TMX-Dateien lassen sich aber auch mit normalen **Texteditoren** bearbeiten. Dabei empfehlen sich Editoren, die die Bearbeitung von XML unterstützen (z. B. mit Syntaxhervorhebung). Zum Beispiel ermöglichen die Texteditoren **[Notepad++ (nur Windows)](https://notepad-plus-plus.org/downloads/ttps://notepad-plus-plus.org/downloads/&ved=2ahUKEwirk-u5huKNAxUfiv0HHTEcJ5sQFnoECAsQAQ&usg=AOvVaw0PS5PLAu98gCMe4vZAYIqs)*, **[Sublime Text (Windows und Mac)](https://www.sublimetext.com/download)** und **[Viual Studio Code (Window, Mac und Linux)](https://code.visualstudio.com/download)** das direkte Bearbeiten von XML.
 
-Diese Werkzeuge eignen sich in der Regel nur für TMX-Dateien bis zu einer bestimmten Grösse. Bei grösseren Dateien, wie sie z.B. für NMT-Systeme benötigt werden, ist die Arbeit mit diesen Werkzeuge oft mühsam, da die Werkzeuge bei grossen Dateien nur sehr langsam reagieren.
+Diese Werkzeuge eignen sich in der Regel nur für TMX-Dateien bis zu einer bestimmten Grösse. Bei grösseren Dateien, wie sie z.B. für das Training oder Fine-tuning von NMT-Systemen benötigt werden, ist die Arbeit mit diesen Werkzeuge oft mühsam, da die Werkzeuge bei grossen Dateien nur sehr langsam reagieren.
 
-Grössere (TMX-) Dateien lassen sich oft besser mit Kommandozeilentools zur Manipulation von Dateien bearbeite, wie sie in Linux (und ähnlichen Umgebungen) standardmässig zur Verfügung gestellt werden. Darüber hinaus gibt es spezielle Kommandozeilen-Tools, mit deren Hilfe man TMX-Dateien (bzw. XML-Dateien im allgemeinen) bearbeiten kann. Die bekanntesten sind wahrscheinlich:
+Grössere (TMX-) Dateien lassen sich oft besser mit Kommandozeilentools zur Manipulation von Dateien bearbeiten, wie sie in Linux (und ähnlichen Umgebungen) standardmässig zur Verfügung gestellt werden. Darüber hinaus gibt es spezielle Kommandozeilen-Tools, mit deren Hilfe man TMX-Dateien (bzw. XML-Dateien im allgemeinen) bearbeiten kann. Die bekanntesten sind wahrscheinlich:
 
 - **xmllint** (Kommandozeile) – zum Prüfen und Formatieren von TMX.
   
@@ -208,7 +208,7 @@ Zum Beispiel:
 grep -i "<seg>" beispiel.tmx
 ```
 
-- Wie kann man die Segmente, die einen bestimmtem Begriff enthalten in eine neue Date schreiben (also "filtern")?
+- Wie kann man die Segmente, die einen bestimmtem Begriff enthalten in eine neue Datei schreiben (also "filtern")?
   
 - **`wc -l`**: Zählen, wie viele Zeilen die Datei hat – als erste Schätzung der Grösse.
   
@@ -231,9 +231,9 @@ Diese Anweisung teilt `grosse_datei.txt` in Dateien mit je 1000 Zeilen. Die erze
 
 ### Exkurs: OPUS Corpora
 
-Bisher haben wir mit relativ kleinen dateien gearbeitet. Um NMT-Systeme zu trainieren, werden aber grössere parallele Korpor von ausreichender Grösse benötigt. Diese können theoretisch selbst erstellt werden (einige der dafür benötigten Methoden werden im späteren Verlauf des Kurses vorgestellt), es gibt im Internet aber auch mehrere Repositories, aus denen wir parallele Korpora für verschiedene Sprachpaare und Fachgebiete beziehen können. Ein Repository sticht dabei besonders hervor: [Opus Corpora](https://opus.nlpl.eu/). 
+Bisher haben wir mit relativ kleinen Dateien gearbeitet. Um NMT-Systeme zu trainieren, werden aber grössere parallele Korpora von ausreichender Grösse benötigt. Diese können theoretisch selbst erstellt werden (einige der dafür benötigten Methoden werden im späteren Verlauf des Kurses vorgestellt), es gibt im Internet aber auch mehrere Repositories, aus denen wir parallele Korpora für verschiedene Sprachpaare und Fachgebiete beziehen können. Ein Repository sticht dabei besonders hervor: [Opus Corpora](https://opus.nlpl.eu/). 
 
-Rufen Sie diese Ressource auf und sehen Sie sie sich genau an. Auf der Webseite gibt es eine Suchmaschine, in die Sie die gewünschte Ausgangs- und Zielsprache eingeben können. Wenn Sie Englisch als Ausgangssprache und Deutsch als Zielsprache eingeben, werden Sie sehen, dass Ihnen ihnen viele Korpora in dieser Sprachrichtung angezeigt werden.
+Rufen Sie diese Ressource auf und sehen Sie sie sich genau an. Auf der Webseite gibt es eine Suchmaschine, in die Sie die gewünschte Ausgangs- und Zielsprache eingeben können. Wenn Sie Englisch als Ausgangssprache und Deutsch als Zielsprache eingeben, werden Sie sehen, dass Ihnen ihnen viele Korpora in dieser Sprachrichtung angezeigt werden (diejenigen, die lieber mit Italienisch oder Französisch arbeiten, können das natürlich entsprechend anpassen)
 ![Auswahl der Sprachen in OPUS](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/Opus1.png)
 
 Sie sehen eine Tabelle mit grundlegenden Statistiken jedes Korpus mit der Anzahl der Segmente und der Token. 
@@ -242,14 +242,22 @@ Jeder Korpusname auf der Webseite ist ein Link. Wenn Sie darauf klicken, gelange
 
 Eine Eigenschaft dieser Korpora ist, dass die Ausgangssprache des Korpus nicht unbedingt die eigentliche Originalsprache und die Zielsprache die Übersetzung sein muss. In einem englisch-deutschen Korpus kann es beispielsweise sein, dass in einem Segment Englisch das Original und Deutsch die Übersetzung ist, in einem anderen Segment kann es aber auch umgekehrt sein. Es ist sogar möglich, dass die beiden Sprachen in Wirklichkeit die Übersetzung aus einer dritten Sprache sind, die dann das Original wäre. Wenn wir uns die detaillierte Beschreibung des Korpus ansehen, können wir herausfinden, oder zumindest erahnen, ob es sich tatsächlich um die Originale handelt oder nicht.
 
-Ein weiterer wichitger Punkt ist, dass einige der Korpora wirklich riesig sind und das Herunterladen sehr viel Zeit und Speicherplatz auf Ihrem Computer erfordert.
+Ein weiterer wichtiger Punkt ist, dass einige der Korpora wirklich riesig sind und das Herunterladen sehr viel Zeit und Speicherplatz auf Ihrem Computer erfordert.
 
-Laden Sie nun ein (relariv) kleines Korpus herunter, z.B. das EMEA mit etwas mehr als 1 Mio. Segmenten (laden Sie jetzt nicht das ELRC-EMEA herunter, das viel grösser ist. 
+Laden Sie nun ein (relativ) kleines Korpus herunter, z.B. das "ELRC-vaccination   v1" mit ein paar Hundert Segmenten Segmenten (laden Sie jetzt **nicht** das ELRC-EMEA herunter, das viel grösser ist. 
 ![Auswahl der Sprachen in OPUS](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/Opus3.png)
+![Vaccination Korpus](https://github.com/user-attachments/assets/928d57d8-e995-4eee-8b04-c75b2ac498d1)
 
-Sie werden sehen, dass Sie es im Moses-Format und im TMX-Format herunterladen können. 
-![Formate für den Dwonload](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/Opus4.png)
+
+![Überischt über das Korpus ELRC-vaccination](https://github.com/user-attachments/assets/2a5fd5f7-2eb7-4536-943e-71812288ac91)
+
+
+Sie werden sehen, dass Sie es im sogenannten Moses-Format und im TMX-Format herunterladen können. 
+![Formate für den Dwonload](https://github.com/user-attachments/assets/e66e12ec-cd2d-4b81-92a3-10ce3abe91f6)
 
 Laden Sie beide Formate herunter, entpacken Sie die Dateien, falls nötig, und sehen Sie sie sich an, indem Sie sie in einem guten Texteditor öffnen (ich gebe Ihnen weiter unten einige Tipps, welche Texteditoren geeignet sind). Verwenden Sie **keine Korpora** mit mehr als 1 Mio. Segmenten, da der Editor sonst wahrscheinlich abstürzen wird.
+https://object.pouta.csc.fi/OPUS-ELRC-vaccination/v1/moses/en-it.txt.zip
+https://object.pouta.csc.fi/OPUS-ELRC-vaccination/v1/moses/en-fr.txt.zip
+https://object.pouta.csc.fi/OPUS-ELRC-vaccination/v1/moses/de-en.txt.zip
 
-##### Aufgabe: Beschreiben Sie den Aufbau des Moses Dateiformats in wenigen Worten. Wie unterscheidet sich das Format vom TMX Format?
+##### Aufgabe: Beschreiben Sie den Aufbau des Moses Dateiformats in wenigen Worten. Wie unterscheidet sich das Moses Format vom TMX-Format?
