@@ -91,13 +91,22 @@ Hier einige Fragen zur Struktur dieser TMX Datei?
 
 ### Tool Übersicht
 
-TMX-Dateien dienen hauptsächlich als Austauschformat und sind nicht dafür gedacht, von Menschen gelesen oder manuell verarbeitet zu werden. Die Inhalte eines Translation Memories (TM), die dann im TMX-Format exportiert werden können, kann man im jeweiligen CAT-Tool anschauen und in gewissem Mass auch bearbeiten. Es gibt ausserdem einige wenige **dedizierte TMX-Editoren**, mit denen man TMX-Dateien bearbeiten kann.
+TMX-Dateien dienen hauptsächlich als Austauschformat und sind nicht dafür gedacht, von Menschen gelesen oder manuell verarbeitet zu werden. Die Inhalte eines Translation Memories (TM), die dann im TMX-Format exportiert werden können, kann man im jeweiligen CAT-Tool anschauen und in gewissem Mass auch bearbeiten. 
+
+
+*TMX-Editoren*
+
+Es gibt  einige wenige **dedizierte TMX-Editoren**, mit denen man TMX-Dateien bearbeiten kann.
 
 LINK LISTE TMX-EDITOREN
+
+*Text-Editoren*
 
 TMX-Dateien lassen sich aber auch mit normalen **Texteditoren** bearbeiten. Dabei empfehlen sich Editoren, die die Bearbeitung von XML unterstützen (z. B. mit Syntaxhervorhebung). Zum Beispiel ermöglichen die Texteditoren **[Notepad++ (nur Windows)](https://notepad-plus-plus.org/downloads/ttps://notepad-plus-plus.org/downloads/&ved=2ahUKEwirk-u5huKNAxUfiv0HHTEcJ5sQFnoECAsQAQ&usg=AOvVaw0PS5PLAu98gCMe4vZAYIqs)*, **[Sublime Text (Windows und Mac)](https://www.sublimetext.com/download)** und **[Viual Studio Code (Window, Mac und Linux)](https://code.visualstudio.com/download)** das direkte Bearbeiten von XML.
 
 Diese Werkzeuge eignen sich in der Regel nur für TMX-Dateien bis zu einer bestimmten Grösse. Bei grösseren Dateien, wie sie z.B. für das Training oder Fine-tuning von NMT-Systemen benötigt werden, ist die Arbeit mit diesen Werkzeuge oft mühsam, da die Werkzeuge bei grossen Dateien nur sehr langsam reagieren.
+
+*Dedizierte Kommandozeole tools (für XML-baierte formate
 
 Grössere (TMX-) Dateien lassen sich oft besser mit Kommandozeilentools zur Manipulation von Dateien bearbeiten, wie sie in Linux (und ähnlichen Umgebungen) standardmässig zur Verfügung gestellt werden. Darüber hinaus gibt es spezielle Kommandozeilen-Tools, mit deren Hilfe man TMX-Dateien (bzw. XML-Dateien im allgemeinen) bearbeiten kann. Die bekanntesten sind wahrscheinlich:
 
@@ -105,6 +114,7 @@ Grössere (TMX-) Dateien lassen sich oft besser mit Kommandozeilentools zur Mani
   
 - **xmlstarlet** – vielseitiges Tool zum Bearbeiten, Extrahieren und Transformieren von XML.
   
+
 
 Darüber hinaus lassen sich TMX-Dateien auch mit Hilfe von Python-Skripten manipulieren. Dazu sollte man sogenannte Bibliotheken für die Verarbeitung von XML-Dateien (**xml.etree.ElementTree** oder **lxml**) in Python importieren. Mehr dazu später in diesem Kurs.
 
@@ -116,9 +126,13 @@ Gerade kleinere TMX-Dateien können im CAT-Tool, mit TMX-Editoren oder normalen 
 
 Laden Sie die Dateien `TMX-klein.tmx` und `TMX-gross.tmx` herunter und speichern Sie sie in einem neuen Verzeichnis ab.
 
+*Editoren und andere Textwerkzege in der Kommandozeile
+
 #### Inhalte einer TMX-Datei anzeigen lassen
 
-Mit den Befehlen **`cat`, `more`, `less`** lassen sich Inhalte von (grossen) TMX-Dateien schnell anzeigen: Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen.
+In der Kommandozoele gibt es eine riehe von Befhelen, mit denen man  Inhalte von (grossen) TMX-Dateien schnell anzeigen kann
+
+Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen: Die Befehle **`cat`, `more` und `less`** 
 
 > Exkurs: Die Befehle cat, more und less.
 > 
