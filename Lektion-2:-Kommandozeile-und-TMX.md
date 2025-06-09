@@ -245,11 +245,13 @@ Eine Eigenschaft dieser Korpora ist, dass die Ausgangssprache des Korpus nicht u
 Ein weiterer wichtiger Punkt ist, dass einige der Korpora wirklich riesig sind und das Herunterladen sehr viel Zeit und Speicherplatz auf Ihrem Computer erfordert.
 
 Laden Sie nun ein (relativ) kleines Korpus herunter, z.B. das "ELRC-vaccination   v1" mit ein paar Hundert Segmenten Segmenten (laden Sie jetzt **nicht** das ELRC-EMEA herunter, das viel grösser ist. 
-![Auswahl der Sprachen in OPUS](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/Opus3.png)
-![Vaccination Korpus](https://github.com/user-attachments/assets/928d57d8-e995-4eee-8b04-c75b2ac498d1)
+<!---  ![Auswahl der Sprachen in OPUS](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/Opus3.png)--->
+<!--- ![Vaccination Korpus](https://github.com/user-attachments/assets/928d57d8-e995-4eee-8b04-c75b2ac498d1) --->
+![Vaccination Korpus](https://github.com/user-attachments/assets/825c2bdd-021a-4a21-b1e2-f136d054aa01)
 
 
-![Überischt über das Korpus ELRC-vaccination](https://github.com/user-attachments/assets/2a5fd5f7-2eb7-4536-943e-71812288ac91)
+
+![Übersicht über das Korpus ELRC-vaccination](https://github.com/user-attachments/assets/2a5fd5f7-2eb7-4536-943e-71812288ac91)
 
 
 Sie werden sehen, dass Sie es im sogenannten Moses-Format und im TMX-Format herunterladen können. 
