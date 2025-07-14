@@ -1,6 +1,4 @@
-Welcome to the Datenmanagement-mt-25 wiki!
-
-Datenmanagement für die MT (HS 2025)
+### Datenmanagement für die MT (HS 2025)
 
 #### Übersicht
 
@@ -28,4 +26,3 @@ Lektion 9: Tokenization, PoS
 Lektion 10: Alignment
 
 Lektionen 11 und12: Bringing everything together: Erstellen eines kleinen zweisprachigen Korpus
-Lektion 2
