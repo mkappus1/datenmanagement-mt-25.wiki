@@ -73,10 +73,7 @@ Die heruntergeladene Ubuntu-Datei ist eine sogenannte **[ISO-Datei](https://www.
 
 ---
 
-
-
-
-### 🔁 Schritt 3: Den alten Rechner vom USB-Stick starten
+### Schritt 3: Den alten Rechner vom USB-Stick starten
 
 1. Stecken Sie den vorbereiteten USB-Stick in den alten Rechner
 2. Schalten Sie den Rechner ein
