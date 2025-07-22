@@ -4,12 +4,12 @@
 
 Der erste Punkt, der einigen Teilnehmer:innen dieses Kurses möglicherweise Schwierigkeiten bereiten wird, ist die Notwendigkeit, viele (aber nicht alle) Aktionen in einem Unix-Kommandozeilenterminal (d.h. einem Linux- oder Mac-Terminal) durchzuführen. Hier einige der Hauptgründe dafür:
 
-- Das Unix-Betriebssystem kann sehr effizient mit grossen Dateien umgehen und das Betriebssystem selbst verfügt über Befehle für die grundlegende Verarbeitung von Textdateien. Da die Dateien in echten Anwendungsfällen oft im Textformat vorliegen werden und **sehr gross** sein können, wird diese Option, grosse Dateien effizient zu verarbeiten, sehr nützlich sein.
-- Die meisten der Tools, die wir verwenden werden, wurden in Linux-Umgebungen entwickelt und funktionieren gut unter diesem Betriebssystem. Viele der Tools (wenn auch nicht alle) funktionieren auch unter Windows oder Mac.
-- Die meisten der Tools, die wir verwenden werden, haben keine grafische Benutzeroberfläche und funktionieren nur im Terminal (mit Kommandozeile). Dafür gibt es zwei Hauptgründe: 
+* Das Unix-Betriebssystem kann sehr effizient mit grossen Dateien umgehen und das Betriebssystem selbst verfügt über Befehle für die grundlegende Verarbeitung von Textdateien. Da die Dateien in echten Anwendungsfällen oft im Textformat vorliegen werden und **sehr gross** sein können, wird diese Option, grosse Dateien effizient zu verarbeiten, sehr nützlich sein.
+* Die meisten der Tools, die wir verwenden werden, wurden in Linux-Umgebungen entwickelt und funktionieren gut unter diesem Betriebssystem. Viele der Tools (wenn auch nicht alle) funktionieren auch unter Windows oder Mac.
+* Viele der Tools, die wir verwenden werden, haben keine grafische Benutzeroberfläche und funktionieren nur im Terminal (mit Kommandozeile). Dafür gibt es zwei Hauptgründe: 
     1. Die Entwicklung von grafischen Benutzeroberflächen ist sehr zeitaufwändig; 
     2. Terminalprogramme können leicht von anderen Skripten aus gestartet werden, was die Automatisierung von Aufgaben wesentlich erleichtert.
-- In realen Umgebungen wird oft mit leistungsstarken Servern gearbeitet, mit denen wir uns von einem Terminal aus verbinden können, so dass unser Terminal zum eigenen Terminal des Servers wird.
+* In realen Umgebungen wird oft mit leistungsstarken Servern gearbeitet, mit denen wir uns von einem Terminal aus verbinden können, so dass unser Terminal zum eigenen Terminal des Servers wird.
 
 Aber keine Sorge, der Umgang mit dem Terminal/der Kommandozeile und den grundlegenden Unix-Anweisungen ist leicht zu erlernen und damit werden wir in diesem Kurs beginnen. Am Ende des Seminars werden Sie ein:e Expert:in im Umgang mit einem Unix/Linux-Terminal sein.
 
@@ -37,8 +37,8 @@ Wir werden im Folgenden kurz auf jede dieser Optionen eingehen.
 #### 1.1.3.a Computer mit installiertem Linux verwenden
 
 Die beste Möglichkeit, ein Linux-Terminal zu verwenden, ist natürlich ein Computer mit installiertem Linux. Es ist möglich, Computer zu kaufen, auf denen Linux installiert ist (so sparen Sie etwas Geld für den Kauf des proprietären Betriebssystems). Es ist aber auch möglich, dass Sie Zugang zu einem veralteten Computer haben, den Sie nicht mehr benutzen und der einfach nur irgendwo in einer Ecke steht. Sie könnten diesen Computer verenden und darauf eine Linux-Distribution installieren. Je nachdem, wie alt der Computer  ist oder nicht, sich die beiden folgenden Optionen an. Aber jede Distribution ist ohne Probleme geeignet:
-* Wenn der Computer nicht zu alt ist und mindestens 4 GB Ram hat, können Sie Ubuntu 22.04 installieren. Installationsanleitung.
-* Wenn der Computer schon etwas älter ist, können Sie eine leichtere Distribution wie Xubuntu installieren. Anleitung zur Installation
+* Wenn der Computer nicht zu alt ist und mindestens 4 GB Ram hat, können Sie Ubuntu 22.04 installieren. Hier finden Sie eine [ausführliche Installationsanleitung für Ubuntu 22.04](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Installationsanleitung-Ubuntu).
+* Wenn der Computer schon etwas älter ist, können Sie eine leichtere Distribution wie Xubuntu installieren. Die Installation verläuft analog zur Installtion von Ubuntu 22.04. 
 
 #### 1.1.3.b Einen Mac-Computer verwenden
 
@@ -54,7 +54,8 @@ Es gibt zwei Möglichkeiten für die Installation:
 ![Screenshot der Ubuntu App im Micrsosoft Store](https://github.com/mkappus1/DatenmanagementMTHS24/blob/main/Woche1/Bilder/MicrosoftStoreUbuntu2204.png)
 * Wenn Sie den Microsoft Store nicht zur Verfügung haben, können Sie sich für eine manuelle Installation entscheiden. Folgen Sie den Anweisungen zur [Installation von Linux unter Windows mit WSL](https://learn.microsoft.com/de-de/windows/wsl/install).
 
-Nach der Installation starten Sie WSL. Wenn alles funktioniert, werden Sie nach einem Administrator-Benutzernamen und einem Passwort gefragt. Merken Sie sich diese Angaben, da Sie sie brauchen werden. Wenn Sie das Kennwort eingeben, erscheint nichts auf dem Bildschirm, wenn Sie tippen. Dann werden Sie aufgefordert, das Kennwort zu wiederholen.
+Nach der Installation starten Sie WSL. Wenn alles funktioniert, werden Sie nach einem Administrator-Benutzernamen und einem Passwort gefragt. 
+⚠️ Merken Sie sich diese Angaben, da Sie sie später immer wieder brauchen werden. ⚠️ Wenn Sie das Kennwort eingeben, erscheint nichts auf dem Bildschirm, wenn Sie tippen. Dann werden Sie aufgefordert, das Kennwort zu wiederholen.
 
 Sobald das System installiert ist, verfügen Sie über ein Linux-System mit einem Linux-Verzeichnissystem. Es ist jedoch auch möglich, auf die Windows-Systemlaufwerke zuzugreifen, da diese bei jedem Start des Linux-Subsystems automatisch eingebunden werden. Wenn wir auf das Windows-Laufwerk C zugreifen möchten, können wir Folgendes tun:
 
@@ -62,10 +63,9 @@ Sobald das System installiert ist, verfügen Sie über ein Linux-System mit eine
 
 Wenn wir ein Windows-Laufwerk verwenden, während wir mit dem Linux-Subsystem arbeiten, können wir die üblichen Dateioperationen sowohl von Linux als auch von Windows aus durchführen. Wenn wir beispielsweise ein Verzeichnis erstellen möchten und uns nicht mehr an den Linux-Befehl erinnern, können wir den Windows File Explorer öffnen und das Unterverzeichnis mit dieser Anwendung erstellen. Wir können die Dateien auch mit unserem bevorzugten Windows-Editor bearbeiten.
 
-Eine weitere  "Schritt-für-Schrirtt-Anleitung (die mit Hilfe von Chat GPT erstellt wurde) finden Sie hier.
+Eine weitere  "Schritt-für-Schritt-Anleitung (die mit Hilfe von generativer KI erstellt wurde) finden Sie hier.
 
-#### 1.1.3.d Virtuelle Maschinen verwenden (Für fortgeschrittene Nutzr:innen) ⚠️
-
+#### 1.1.3.d Virtuelle Maschinen verwenden ⚠️(Für fortgeschrittene Nutzer:innen) ⚠️
 
 Um virtuelle Maschinen nutzen zu können, müssen Sie ein spezielles Programm installieren. Es gibt mehrere Möglichkeiten und für diesen Kurs schlagen wir die Verwendung von VirtualBox vor (das für Windows, Linux und Mac verfügbar ist). Der Prozess des Erwerbs und der Installation wird unter folgendem Link ausführlich erklärt: [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
 
@@ -118,14 +118,13 @@ Um dies zu erreichen, müssen wir vor dem Start der virtuellen Maschine die Masc
 ![Screenshot der Netzwerkeinstellungen](https://github.com/aoliverg/imageswiki/raw/main/MVnetwork.png)
 
 
-
 ## 1.2.Arbeiten mit der Kommandozeile und im Linux-Datei System.
 
 ### 1.2.1 Eine allererste Schritt-für-Schritt-Anleitung
 
 #### Teil 1: Orientierung
 
-**Öffnen Sie dasTerminal (Mac) oder WSL (Windows)**
+**Öffnen Sie das Terminal (Mac) oder WSL (Windows)**
 
 - Auf dem Mac: Öffnen Sie die App „Terminal“ (über Spotlight suchen oder unter Programme → Dienstprogramme). 
 - Auf Windows: Suchen Sie nach „WSL“ oder „Windows Terminal“ im Startmenü.
