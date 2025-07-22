@@ -1,31 +1,30 @@
 
-
+---
 ### Inhalte der Lektion
 
 - Einführung in TMX (möglicherweise schon bekannt)
 - Tool-Übersicht
 - Manipulieren von TMX-Dateien mit Hilfe der Kommandozeile
 - Exkurs: Exkurs: OPUS Corpora
+---
 
-#### Voraussetzungen für diese Lektion:
+### Voraussetzungen für diese Lektion:
 
-- Eine funktionierende Linux-Umgebung, z. B.:
-  - WSL auf Windows
-  - Terminal auf dem Mac
-  - oder ein natives Linux
-
-#### Motivation
+- Eine funktionierende Linux-Umgebung, z. B. ([siehe Lektion 1](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-1:-Kommandozeilenumgebung-installieren-und-konfigurieren)):
+  * WSL auf Windows
+  * Terminal auf dem Mac
+  * oder ein natives Linux
+--- 
+### Motivation
 
 In diesem Block beschäftigen wir uns mit dem Bearbeiten von Dateien in der Kommandozeile mit Hilfe verschiedenster Tools. Dabei wird der Fokus auf das TMX-Datei Format gelegt, da es:
 
-- für viele Übersetzer:innen ein bekanntes und relevantes Format ist
-  
-- ein Format ist, das auch beim Training und bei der Feinanpassung von NMT-Systemen nützlich sein kann
-  
-- ein XML-Datei basiertes Format ist, und so viele Konzepte und Prozesse auch auf andere XML-basierte Formate übertragen werden können.
+* für viele Übersetzer:innen ein bekanntes und relevantes Format ist  
+* ein Format ist, das auch beim Training und bei der Feinanpassung von NMT-Systemen nützlich sein kann 
+* ein XML-Datei basiertes Format ist, und so viele Konzepte und Prozesse auch auf andere XML-basierte Formate übertragen werden können.
   
 
-> **Hinweis:** Viele der hier gezeigten Befehl und Prozesse sind besonders im Umgang mit grossen Dateien sinnvoll. Aus Gründen der Anschaulichkeit wird in diesem Kurs immer wieder auch mit kleineren Dateien gearbeitet für die es möglicherweise effizientere Prozesse und Werkzeuge gibt als die hier gezeigten. Bitte verwenden Sie trotzdem für die Übungen und Aufgaben wann immer möglich die vorgestellt Kommandozeilen-Tools. Natürlich können Sie diese Tools auch für andere Aufgaben als die aus diesem Kurs einsetzen.. 
+> **Hinweis:** Viele der hier gezeigten Befehl und Prozesse sind besonders im Umgang mit grossen Dateien sinnvoll. Aus Gründen der Anschaulichkeit wird in diesem Kurs immer wieder auch mit kleineren Dateien gearbeitet für die es möglicherweise effizientere Prozesse und Werkzeuge gibt als die hier gezeigten. Bitte verwenden Sie trotzdem für die Übungen und Aufgaben wann immer möglich die vorgestellten Kommandozeilen-Tools. Natürlich können Sie diese Tools auch für andere Aufgaben als die aus diesem Kurs einsetzen. 
 
 ### Einführung TMX
 
