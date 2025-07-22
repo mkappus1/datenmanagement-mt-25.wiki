@@ -29,4 +29,6 @@ Datenmanagement für die MT bedeutet
 
 Das heisst, Sie werden in die Lage versetzt, aktiv mit MT-Daten zu arbeiten – sei es zur Evaluation, Anpassung oder Verbesserung von MT-Systemen. Dabei brauchen Sie keine Vorkenntnisse in Programmierung – aber Offenheit für neue Tools wie Kommandozeile, Python und Co.
 
+
+
 Viel Spass in diesem Kurs. 
