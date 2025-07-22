@@ -84,7 +84,6 @@ Hier ein kleines Beispiel für eine TMX-Datei (kann hier heruntergeladen werden)
 Hier einige Fragen zur Struktur dieser TMX Datei?
 
 - Wie werden Ausgangs- und Zielsprache in der TMX Datei nagegeben?
-  
 - Wie kann man den Unterschied zwischen den Tags `<tu>` und `<tuv>` beschrieben?
   
 
@@ -101,35 +100,30 @@ LINK LISTE TMX-EDITOREN
 
 *Text-Editoren*
 
-TMX-Dateien lassen sich aber auch mit normalen **Texteditoren** bearbeiten. Dabei empfehlen sich Editoren, die die Bearbeitung von XML unterstützen (z. B. mit Syntaxhervorhebung). Zum Beispiel ermöglichen die Texteditoren **[Notepad++ (nur Windows)](https://notepad-plus-plus.org/downloads/ttps://notepad-plus-plus.org/downloads/&ved=2ahUKEwirk-u5huKNAxUfiv0HHTEcJ5sQFnoECAsQAQ&usg=AOvVaw0PS5PLAu98gCMe4vZAYIqs)*, **[Sublime Text (Windows und Mac)](https://www.sublimetext.com/download)** und **[Viual Studio Code (Window, Mac und Linux)](https://code.visualstudio.com/download)** das direkte Bearbeiten von XML.
+TMX-Dateien lassen sich aber auch mit normalen **Texteditoren** bearbeiten. Dabei empfehlen sich Editoren, die die Bearbeitung von XML unterstützen (z. B. mit Syntaxhervorhebung). Zum Beispiel ermöglichen die Texteditoren **[Notepad++ (nur Windows)](https://notepad-plus-plus.org/downloads/ttps://notepad-plus-plus.org/downloads/&ved=2ahUKEwirk-u5huKNAxUfiv0HHTEcJ5sQFnoECAsQAQ&usg=AOvVaw0PS5PLAu98gCMe4vZAYIqs)**, **[Sublime Text (Windows und Mac)](https://www.sublimetext.com/download)** und **[Viual Studio Code (Window, Mac und Linux)](https://code.visualstudio.com/download)** das direkte Bearbeiten von XML.
 
 Diese Werkzeuge eignen sich in der Regel nur für TMX-Dateien bis zu einer bestimmten Grösse. Bei grösseren Dateien, wie sie z.B. für das Training oder Fine-tuning von NMT-Systemen benötigt werden, ist die Arbeit mit diesen Werkzeuge oft mühsam, da die Werkzeuge bei grossen Dateien nur sehr langsam reagieren.
 
-*Dedizierte Kommandozeole tools (für XML-baierte formate
+** Dedizierte Kommandozeilen Tools (für XML-basierte Formate) **
 
 Grössere (TMX-) Dateien lassen sich oft besser mit Kommandozeilentools zur Manipulation von Dateien bearbeiten, wie sie in Linux (und ähnlichen Umgebungen) standardmässig zur Verfügung gestellt werden. Darüber hinaus gibt es spezielle Kommandozeilen-Tools, mit deren Hilfe man TMX-Dateien (bzw. XML-Dateien im allgemeinen) bearbeiten kann. Die bekanntesten sind wahrscheinlich:
 
 - **xmllint** (Kommandozeile) – zum Prüfen und Formatieren von TMX.
-  
 - **xmlstarlet** – vielseitiges Tool zum Bearbeiten, Extrahieren und Transformieren von XML.
   
-
-
-Darüber hinaus lassen sich TMX-Dateien auch mit Hilfe von Python-Skripten manipulieren. Dazu sollte man sogenannte Bibliotheken für die Verarbeitung von XML-Dateien (**xml.etree.ElementTree** oder **lxml**) in Python importieren. Mehr dazu später in diesem Kurs.
+Darüber hinaus lassen sich TMX-Dateien auch mit Hilfe von _Python-Skripten_ manipulieren. Dazu sollte man sogenannte Bibliotheken für die Verarbeitung von XML-Dateien (**xml.etree.ElementTree** oder **lxml**) in Python importieren. Mehr dazu später in diesem Kurs.
 
 Gerade kleinere TMX-Dateien können im CAT-Tool, mit TMX-Editoren oder normalen Texteditoren einigermassen effizient bearbeitet werden. Bei grösseren TMX-Dateien empfiehlt es sich jedoch, direkt in der Kommandozeile oder mit (Python-)Skripten zu arbeiten.
 
 > Hier ein kleines Quiz zum Thema TMX
 
-### Praktische Übungen
+### Praktische Übungen zum TMX-Format
 
 Laden Sie die Dateien `TMX-klein.tmx` und `TMX-gross.tmx` herunter und speichern Sie sie in einem neuen Verzeichnis ab.
 
-*Editoren und andere Textwerkzege in der Kommandozeile
-
 #### Inhalte einer TMX-Datei anzeigen lassen
 
-In der Kommandozoele gibt es eine riehe von Befhelen, mit denen man  Inhalte von (grossen) TMX-Dateien schnell anzeigen kann
+In der Kommandozeile gibt es eine Reihe von Befehlen, mit denen man Inhalte von (grossen) TMX-Dateien (aber auch anderen textbasierten Dateien) schnell anzeigen kann
 
 Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen: Die Befehle **`cat`, `more` und `less`** 
 
