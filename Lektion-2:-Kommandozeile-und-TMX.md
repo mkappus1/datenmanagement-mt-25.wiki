@@ -49,7 +49,7 @@ TMX  wird verwendet, um die Inhalte von Übersetzungsspeichern (Translation Memo
 - Saubere, gut gepflegte TMX-Dateien können die Qualität der maschinellen Übersetzung verbessern, indem sie als paralleles Korpus dienen.
 - NMT-Systeme können spezifische TMs integrieren, um Übersetzungen an kundenspezifische Terminologien und Schreibweisen anzupassen.
 
-Hier ein kleines Beispiel für eine TMX-Datei (kann hier heruntergeladen werden):
+Hier ein kleines Beispiel für eine TMX-Datei ([kann hier heruntergeladen werden](https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/main/Lektion2/Beispiel.tmx)):
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -84,11 +84,15 @@ Hier ein kleines Beispiel für eine TMX-Datei (kann hier heruntergeladen werden)
 </tmx>
 ```
 
+
+
 Hier einige Fragen zur Struktur dieser TMX-Datei?
 
 - Wie/wo werden Ausgangs- und Zielsprache in der TMX-Datei angegeben?
 - Wie kann man den Unterschied zwischen den Tags `<tu>` und `<tuv>` beschrieben?
   
+
+> Kurzer Exkurs zum Herunterladen von Dateien von der Kommandozeile aus:[Herunterladen von Dateien von der Kommandozeile](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Exkurs-%E2%80%90-Herunterladen-von-Dateien-von-der-Kommandozeile-aus/_edit)
 
 ### Tool Übersicht
 
@@ -122,11 +126,14 @@ Gerade kleinere TMX-Dateien können im CAT-Tool, mit TMX-Editoren oder normalen 
 
 ### Praktische Übungen zum TMX-Format
 
-Laden Sie die Dateien `TMX-klein.tmx` und `TMX-gross.tmx` herunter und speichern Sie sie in einem neuen Verzeichnis ab.
+Im folgenden finden Sie ein paar praktische Übungen, in denen Sie lernen werden, wie Sie mit TMX-Dateien (und anderen Text-basierten) Dateien in der Kommandozeilenumgebung umgehen können. Laden Sie die Dateien `TMX-klein.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion2/tmx_klein.tmx) und `TMX-gross.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/blob/main/Lektion2/tmx_gross.tmx) über die Kommandozeile herunter (s. Anleitung oben) und speichern Sie sie in einem neuen Verzeichnis ab.
 
 #### Inhalte einer TMX-Datei anzeigen lassen
 
-In der Kommandozeile gibt es eine Reihe von Befehlen, mit denen man Inhalte von (grossen) TMX-Dateien (aber auch anderen textbasierten Dateien) schnell anzeigen kann
+Lassen Sie sich zunächst über den Befel `ls`den Inhalt des neuen Verzeichnisses (mit den beiden TMX Dateien) anzeigen. 
+screenshot
+
+In der Kommandozeile gibt es eine Reihe von Befehlen, mit denen man Inhalte von (grossen) TMX-Dateien (aber auch anderen textbasierten Dateien) schnell anzeigen kann. 
 
 Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen: Die Befehle **`cat`, `more` und `less`** 
 
@@ -163,7 +170,7 @@ Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen: Die Befehle **`
 
 Mit den Pfeiltasten und den Tasten Bild hoch/runter kann man zur vorherigen/nächsten Seite navigieren. Mit der Taste`q` kann less beendet werden.
 
-&rarr; Texteditoren aus dem letzen Jahr.
+&rarr; Lektion zu Texteditoren aus dem letzten Jahr.
 
 Der Befehl **`nano`** in Unix (inklusive Linux und WSL) startet einen einfachen, textbasierten Texteditor direkt im Terminal. Mit **`nano`** können Sie Textdateien anzeigen und bearbeiten. Es ist ein beliebter Editor, da er im Vergleich zu anderen Unix-Editoren wie **`vim`** oder **`emacs`** als sehr benutzerfreundlich gilt.
 
