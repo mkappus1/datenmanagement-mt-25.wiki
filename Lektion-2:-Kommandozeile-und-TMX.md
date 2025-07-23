@@ -126,12 +126,13 @@ Gerade kleinere TMX-Dateien können im CAT-Tool, mit TMX-Editoren oder normalen 
 
 ### Praktische Übungen zum TMX-Format
 
-Im folgenden finden Sie ein paar praktische Übungen, in denen Sie lernen werden, wie Sie mit TMX-Dateien (und anderen Text-basierten) Dateien in der Kommandozeilenumgebung umgehen können. Laden Sie die Dateien `TMX-klein.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion2/tmx_klein.tmx) und `TMX-gross.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/blob/main/Lektion2/tmx_gross.tmx) über die Kommandozeile herunter (s. Anleitung oben) und speichern Sie sie in einem neuen Verzeichnis ab.
+Im folgenden finden Sie ein paar praktische Übungen, in denen Sie lernen werden, wie Sie mit TMX-Dateien (und anderen Text-basierten) Dateien in der Kommandozeilenumgebung umgehen können. Laden Sie die Dateien `TMX_klein.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion2/tmx_klein.tmx) `TMX_klein2.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion2/tmx_klein2.tmx) und `TMX_gross.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/blob/main/Lektion2/tmx_gross.tmx) über die Kommandozeile herunter (s. Anleitung oben) und speichern Sie sie in einem neuen Verzeichnis ab.
 
 #### Inhalte einer TMX-Datei anzeigen lassen
 
-Lassen Sie sich zunächst über den Befel `ls`den Inhalt des neuen Verzeichnisses (mit den beiden TMX Dateien) anzeigen. 
-screenshot
+Lassen Sie sich zunächst über den Befehl `ls`den Inhalt des neuen Verzeichnisses (mit den beiden TMX Dateien) anzeigen. 
+<img width="593" height="62" alt="image" src="https://github.com/user-attachments/assets/178051a0-70a3-41ac-8a38-cff5edfee8e7" />
+
 
 In der Kommandozeile gibt es eine Reihe von Befehlen, mit denen man Inhalte von (grossen) TMX-Dateien (aber auch anderen textbasierten Dateien) schnell anzeigen kann. 
 
@@ -151,13 +152,18 @@ Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen: Die Befehle **`
 > 
 > Führen Sie die Befehle die folgenden Befehle nacheinander aus und notieren Sie die Ergebnisse (also was passiert). Gibt es Probleme mit der Nützlichkeit des Befehls `cat`?
 
-- `cat tmx-klein1.tmx`
+- `cat tmx_klein.tmx`
+<img width="1447" height="448" alt="image" src="https://github.com/user-attachments/assets/b2986837-0b28-4372-a201-0bdbde051ffd" />
+
   
-- `cat tmx-gross.tmx`
+- `cat tmx_gross.tmx`
+
+<img width="1137" height="682" alt="image" src="https://github.com/user-attachments/assets/dbb792e9-4f8a-49c6-bbb0-961e8999a588" />
+
   
-- `cat tmx-klein1.tmx tmx-klein2.tmx `
+- `cat tmx_klein.tmx tmx_klein2.tmx `
   
-- `cat tmx-klein1.tmx tmx-klein2.tmx > tmx-neu.tmx`
+- `cat tmx_klein.tmx tmx_klein2.tmx > tmx-neu.tmx`
   
 - `cat tmx-neu.tmx`
   
