@@ -28,7 +28,10 @@ In diesem Block beschäftigen wir uns mit dem Bearbeiten von Dateien in der Komm
 
 ### Einführung TMX
 
-**TMX (Translation Memory eXchange)** ist ein XML-basiertes Standardformat (**Exkurs XML Einführung**), das verwendet wird, um Übersetzungsspeicher (Translation Memories, TMs) auszutauschen. Es wurde von der **LISA (Localization Industry Standards Association)** entwickelt und ermöglicht den Austausch von TMs zwischen verschiedenen Übersetzungsprogrammen und -umgebungen. Link zur [offiziellen TMX Spezifikation](https://www.gala-global.org/tmx-14b)
+**TMX (Translation Memory eXchange)** ist ein XML-basiertes Austauschformat. 
+> Hier eine kurze (**[XML Einführung] (https://github.com/mkappus1/datenmanagement-mt-25/wiki/Exkrus:-Kurzeinf%C3%BChrung-XML)**) für diejenigen die noch nicht mit XML gearbeitet haben.
+
+TMX  wird verwendet, um die Inhalte von Übersetzungsspeichern (Translation Memories, TMs) auszutauschen. Das Austauschformat wurde von der **LISA (Localization Industry Standards Association)** entwickelt und ermöglicht den Austausch von TMs zwischen verschiedenen Übersetzungsprogrammen und -umgebungen. Link zur [offiziellen TMX Spezifikation](https://www.gala-global.org/tmx-14b)
 
 **Hauptmerkmale des TMX-Formats:**
 
