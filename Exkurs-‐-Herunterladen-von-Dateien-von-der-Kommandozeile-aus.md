@@ -1,6 +1,6 @@
 
 
-```markdown
+
 # 📥 GitHub-Dateien (und andere Dateien) über die Kommandozeile herunterladen
 
 In diesem Tutorial lernen Sie, wie Sie eine einzelne Datei von **GitHub im Raw-Format** über die **Kommandozeile** (Terminal) herunterladen – am Beispiel einer `.tmx`-Datei aus dem Kurs *Datenmanagement für die MT*.
