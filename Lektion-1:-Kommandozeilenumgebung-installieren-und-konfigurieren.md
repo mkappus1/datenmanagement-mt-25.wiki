@@ -126,7 +126,7 @@ Um dies zu erreichen, müssen wir vor dem Start der virtuellen Maschine die Masc
 ![Screenshot der Netzwerkeinstellungen](https://github.com/aoliverg/imageswiki/raw/main/MVnetwork.png)
 
 
-## 1.2.Arbeiten mit der Kommandozeile und im Linux-Datei System.
+## 1.2. Arbeiten mit der Kommandozeile und im Linux-Datei System.
 
 ### 1.2.1 Eine allererste Schritt-für-Schritt-Anleitung
 
