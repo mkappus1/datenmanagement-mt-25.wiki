@@ -166,7 +166,9 @@ Das _Home-Verzeichnis_ ist Ihr persönliches Verzeichnis. Darunter sollten Sie I
 mkdir Uebung
 cd Uebung
 ```
+
 Jetzt befinden Sie sich im neuen Ordner „Uebung“.
+
 ---
 
 #### Teil 2: Arbeiten mit Dateien
@@ -200,6 +202,8 @@ cat test.txt
 ```
 
 Nun sehen Sie beide Zeilen in der Datei.
+
+
 ---
 
 #### Teil 3: Navigation und Systeminfos
