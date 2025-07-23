@@ -2,13 +2,11 @@
 
 #### Übersicht
 
-- Lektion 1: Kommandozeilenumgebung installieren/konfigurieren. Erste Schritte in der Kommandozeile und im Linux-Datei System.
+- Lektionen 1 und 2: Kommandozeilenumgebung installieren/konfigurieren. Erste Schritte in der Kommandozeile und im Linux-Datei System.
   
-- Lektion 2: TMX-Dateien in der Kommandozeile anzeigen lassen und bearbeiten. Exkurs: OPUS Corpora.
+- Lektion 3: TMX-Dateien in der Kommandozeile anzeigen lassen und bearbeiten. Exkurs: OPUS Corpora.
   
-- Lektion 3: Muster erkennen, Suchen/Ersetzen mit regulären Ausdrücken (am Beispiel TMX-Dateien)
-  
-- Lektion 4: Fragen und Diskussion
+- Lektion 4: Muster erkennen, Suchen/Ersetzen mit regulären Ausdrücken (am Beispiel TMX-Dateien) Fragen und Diskussion
   
 
 **Selbststudiumswoche 1**
