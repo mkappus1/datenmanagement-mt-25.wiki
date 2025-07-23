@@ -150,7 +150,7 @@ Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen: Die Befehle **`
 > 
 > Mit dem Befehl `cat datei1.txt datei2.txt > zusammen.txt` werden die Inhalte der Dateien datei1.txt und datei2 zusammengeführt und in eine neue Datei mit dem Namen *zusammen.txt* geschrieben. Ohne den Zusatz `> zusammen.txt `würden die Inhalte der beiden Dateien einfach am Bildschirm zusammengefügt und angezeigt.
 > 
-> Führen Sie die Befehle die folgenden Befehle nacheinander aus und notieren Sie die Ergebnisse (also was passiert). Gibt es Probleme mit der Nützlichkeit des Befehls `cat`?
+> Führen Sie die Befehle die folgenden Befehle nacheinander aus und notieren Sie die Ergebnisse (also was passiert). Gibt es Probleme mit der praktischen Nützlichkeit des Befehls `cat`?
 
 - `cat tmx_klein.tmx`
 <img width="1447" height="448" alt="image" src="https://github.com/user-attachments/assets/b2986837-0b28-4372-a201-0bdbde051ffd" />
@@ -162,11 +162,21 @@ Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen: Die Befehle **`
 
   
 - `cat tmx_klein.tmx tmx_klein2.tmx `
+<img width="1873" height="702" alt="image" src="https://github.com/user-attachments/assets/0ffc5b1c-df74-4dac-a4a0-87b6f99e4443" />
+
   
-- `cat tmx_klein.tmx tmx_klein2.tmx > tmx-neu.tmx`
-  
-- `cat tmx-neu.tmx`
-  
+- `cat tmx_klein.tmx tmx_klein2.tmx > tmx_neu.tmx`
+<img width="1089" height="117" alt="image" src="https://github.com/user-attachments/assets/a5ad81df-42fd-4213-aab6-ed37b924d4a4" />
+
+
+- lassen Sie sich den Inhalt des Verzeichnisses  mit `ls` noch einmal anzeigen. 
+ 
+<img width="704" height="101" alt="image" src="https://github.com/user-attachments/assets/838f9e03-c953-4ab0-b5c9-8e3f4c627359" />
+
+- `cat tmx_neu.tmx`
+ 
+<img width="1868" height="694" alt="image" src="https://github.com/user-attachments/assets/0c3bc5a4-4d4a-46c2-ac61-195a3019ea4b" />
+
 
 ##### Der Befehl **`less`**
 
