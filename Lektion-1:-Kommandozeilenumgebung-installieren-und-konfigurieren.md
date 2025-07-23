@@ -1,3 +1,12 @@
+In dieser ersten Lektion lernen Sie, wie Sie sich eine Arbeitsumgebung auf der Kommandozeile (CLI) einrichten – eine wichtige Grundlage für den Kurs Datenmanagement für die MT. Auch wenn die Kommandozeile auf den ersten Blick etwas technisch wirkt, handelt es sich dabei um ein mächtiges Werkzeug, das Sie dabei unterstützt, effizient mit Daten, Dateien und Skripten zu arbeiten – insbesondere in Projekten aus der Übersetzungs- und Sprachverarbeitungspraxis.
+
+Was Sie in dieser Lektion tun:
+
+*     (Wenn nötig) Installation von WSL (Windows Subsystem for Linux) auf Windows-Systemen, um eine Linux-ähnliche Umgebung nutzen zu können.
+*     Ausprobieren einiger Kommandozeilen Tools z.B. eines benutzerfreundlichen Kommandozeileneditors (z. B. micro).
+*     Kennenlernen der Verzeichnisstruktur und Navigation mit grundlegenden Befehlen wie cd, ls, pwd.
+
+
 ## 1.1 Kommandozeilenumgebung installieren/konfigurieren. 
 
 ### 1.1.1 Warum müssen wir mit einem Unix/Linux-Terminal und der Kommandoziele arbeiten?
@@ -214,7 +223,7 @@ uname -a
 df -h
 ```
 ---
-### 1.2.2 Eine etwas ausführlichere Einführung
+### 1.2.2 Eine etwas ausführlichere Einführung 
 
 In diesem Anhang stellen wir Ihnen die grundlegenden Unix-Befehle vor, die Sie kennen müssen, wenn Sie ein Programm oder Skript im Terminal ausführen möchten. Dieser Anhang kann als grundlegendes Unix-"Überlebenshandbuch" betrachtet werden. Die Verwendung des Linux- oder Mac-Terminals ist der Verwendung der Windows-Eingabeaufforderung sehr ähnlich, aber einige Anweisungen sind anders.
 
