@@ -5,7 +5,7 @@
 - Einführung in TMX (möglicherweise schon bekannt)
 - Tool-Übersicht
 - Manipulieren von TMX-Dateien mit Hilfe der Kommandozeile
-- Exkurs: Exkurs: OPUS Corpora
+- Exkurs: OPUS Corpora
 ---
 
 ### Voraussetzungen für diese Lektion:
@@ -24,7 +24,7 @@ In diesem Block beschäftigen wir uns mit dem Bearbeiten von Dateien in der Komm
 * ein XML-Datei basiertes Format ist, und so viele Konzepte und Prozesse auch auf andere XML-basierte Formate übertragen werden können.
   
 
-> **Hinweis:** Viele der hier gezeigten Befehl und Prozesse sind besonders im Umgang mit grossen Dateien sinnvoll. Aus Gründen der Anschaulichkeit wird in diesem Kurs immer wieder auch mit kleineren Dateien gearbeitet für die es möglicherweise effizientere Prozesse und Werkzeuge gibt als die hier gezeigten. Bitte verwenden Sie trotzdem für die Übungen und Aufgaben wann immer möglich die vorgestellten Kommandozeilen-Tools. Natürlich können Sie diese Tools auch für andere Aufgaben als die aus diesem Kurs einsetzen. 
+> **Hinweis:** Viele der hier gezeigten Befehl und Prozesse sind besonders im Umgang mit grossen Dateien sinnvoll. Aus Gründen der Anschaulichkeit wird in diesem Kurs aber immer wieder auch mit kleineren Dateien gearbeitet für die es möglicherweise effizientere Prozesse und Werkzeuge gibt als die hier gezeigten. Bitte verwenden Sie trotzdem für die Übungen und Aufgaben wann immer möglich die vorgestellten Kommandozeilen-Tools. Natürlich können Sie diese Tools auch für andere Aufgaben als die aus diesem Kurs einsetzen. 
 
 ### Einführung TMX
 
@@ -81,26 +81,26 @@ Hier ein kleines Beispiel für eine TMX-Datei (kann hier heruntergeladen werden)
 </tmx>
 ```
 
-Hier einige Fragen zur Struktur dieser TMX Datei?
+Hier einige Fragen zur Struktur dieser TMX-Datei?
 
-- Wie werden Ausgangs- und Zielsprache in der TMX Datei nagegeben?
+- Wie/wo werden Ausgangs- und Zielsprache in der TMX-Datei angegeben?
 - Wie kann man den Unterschied zwischen den Tags `<tu>` und `<tuv>` beschrieben?
   
 
 ### Tool Übersicht
 
-TMX-Dateien dienen hauptsächlich als Austauschformat und sind nicht dafür gedacht, von Menschen gelesen oder manuell verarbeitet zu werden. Die Inhalte eines Translation Memories (TM), die dann im TMX-Format exportiert werden können, kann man im jeweiligen CAT-Tool anschauen und in gewissem Mass auch bearbeiten. 
+TMX-Dateien dienen hauptsächlich als Austauschformat und sind nicht dafür gedacht, von Menschen gelesen oder manuell verarbeitet zu werden. Die Inhalte eines Translation Memories (TM), die dann im TMX-Format exportiert werden können, kann man im jeweiligen CAT-Tool anschauen und in gewissem Mass auch bearbeiten. Wenn man die Inhalte der TMX-Dateien verändern möchte hat man (je nach Art der Bearbeitung, Grösse der Datei, ...) die Wahl aus verschiedenen Werkzeugen. 
 
 
 *TMX-Editoren*
 
-Es gibt  einige wenige **dedizierte TMX-Editoren**, mit denen man TMX-Dateien bearbeiten kann.
+Es gibt einige wenige **dedizierte TMX-Editoren**, mit denen man TMX-Dateien bearbeiten kann.
 
 LINK LISTE TMX-EDITOREN
 
 *Text-Editoren*
 
-TMX-Dateien lassen sich aber auch mit normalen **Texteditoren** bearbeiten. Dabei empfehlen sich Editoren, die die Bearbeitung von XML unterstützen (z. B. mit Syntaxhervorhebung). Zum Beispiel ermöglichen die Texteditoren **[Notepad++ (nur Windows)](https://notepad-plus-plus.org/downloads/ttps://notepad-plus-plus.org/downloads/&ved=2ahUKEwirk-u5huKNAxUfiv0HHTEcJ5sQFnoECAsQAQ&usg=AOvVaw0PS5PLAu98gCMe4vZAYIqs)**, **[Sublime Text (Windows und Mac)](https://www.sublimetext.com/download)** und **[Viual Studio Code (Window, Mac und Linux)](https://code.visualstudio.com/download)** das direkte Bearbeiten von XML.
+TMX-Dateien lassen sich aber auch mit normalen **Texteditoren** bearbeiten. Dabei empfehlen sich Editoren, die die Bearbeitung von XML unterstützen (z. B. mit Syntaxhervorhebung). Zum Beispiel ermöglichen die Texteditoren **[Notepad++ (nur Windows)](https://notepad-plus-plus.org/downloads/ttps://notepad-plus-plus.org/downloads/&ved=2ahUKEwirk-u5huKNAxUfiv0HHTEcJ5sQFnoECAsQAQ&usg=AOvVaw0PS5PLAu98gCMe4vZAYIqs)**, **[Sublime Text (Windows und Mac)](https://www.sublimetext.com/download)** und **[Visual Studio Code (Windows, Mac und Linux)](https://code.visualstudio.com/download)** das direkte Bearbeiten von XML.
 
 Diese Werkzeuge eignen sich in der Regel nur für TMX-Dateien bis zu einer bestimmten Grösse. Bei grösseren Dateien, wie sie z.B. für das Training oder Fine-tuning von NMT-Systemen benötigt werden, ist die Arbeit mit diesen Werkzeuge oft mühsam, da die Werkzeuge bei grossen Dateien nur sehr langsam reagieren.
 
@@ -173,7 +173,7 @@ Der Befehl **`nano`** in Unix (inklusive Linux und WSL) startet einen einfachen,
   nano dateiname.txt
   ```
   
-  Wenn die Datei nicht existiert, wird sie automatisch erstellt.
+Wenn die Datei nicht existiert, wird sie automatisch erstellt.
   
 2. **Bearbeiten von Dateien**:  
   Sobald die Datei geöffnet ist, können Sie den Text direkt bearbeiten. Die Navigation erfolgt über die Pfeiltasten.
