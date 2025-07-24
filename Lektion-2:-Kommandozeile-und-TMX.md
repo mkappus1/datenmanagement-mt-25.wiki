@@ -102,8 +102,13 @@ TMX-Dateien dienen hauptsächlich als Austauschformat und sind nicht dafür geda
 *TMX-Editoren*
 
 Es gibt einige wenige **dedizierte TMX-Editoren**, mit denen man TMX-Dateien bearbeiten kann.
+| Tool                      | Plattform                      | Funktionen                                                                                      | Status / Besonderheiten                                            |
+|---------------------------|--------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
+| **Okapi Olifant**         | Windows  | - TMX anzeigen, filtern, bearbeiten  <br> - Zusammenführen, splitten, sortieren <br> - Unicode-fähig | Teil des Okapi Frameworks                                          |
+| **Heartsome TMX Editor**  | Plattformübergreifend (Java)   | - Bearbeiten, sortieren, suchen/ersetzen <br> - GUI altmodisch, aber funktional                  | Nicht mehr aktiv entwickelt, aber als Open Source verfügbar       |
+| **TMX Editor (Maxprograms)** | Windows, macOS, Linux (Java) | - Einfache TMX-Bearbeitung mit GUI <br> - Unterstützt TMX 1.1–1.4b                                | Website: [maxprograms.com](https://www.maxprograms.com)           |
+| **OmegaT + External TMs** | Plattformübergreifend (Java)   | - Anzeige, Export und Referenz von TMX-Dateien <br> - Kein dedizierter TMX-Editor                | In erster Linie ein CAT-Tool, aber TMX-fähig                      |
 
-LINK LISTE TMX-EDITOREN
 
 *Text-Editoren*
 
@@ -111,7 +116,7 @@ TMX-Dateien lassen sich aber auch mit normalen **Texteditoren** bearbeiten. Dabe
 
 Diese Werkzeuge eignen sich in der Regel nur für TMX-Dateien bis zu einer bestimmten Grösse. Bei grösseren Dateien, wie sie z.B. für das Training oder Fine-tuning von NMT-Systemen benötigt werden, ist die Arbeit mit diesen Werkzeuge oft mühsam, da die Werkzeuge bei grossen Dateien nur sehr langsam reagieren.
 
-** Dedizierte Kommandozeilen Tools (für XML-basierte Formate) **
+*Dedizierte Kommandozeilen Tools (für XML-basierte Formate)*
 
 Grössere (TMX-) Dateien lassen sich oft besser mit Kommandozeilentools zur Manipulation von Dateien bearbeiten, wie sie in Linux (und ähnlichen Umgebungen) standardmässig zur Verfügung gestellt werden. Darüber hinaus gibt es spezielle Kommandozeilen-Tools, mit deren Hilfe man TMX-Dateien (bzw. XML-Dateien im allgemeinen) bearbeiten kann. Die bekanntesten sind wahrscheinlich:
 
@@ -131,6 +136,7 @@ Im folgenden finden Sie ein paar praktische Übungen, in denen Sie lernen werden
 #### Inhalte einer TMX-Datei anzeigen lassen
 
 Lassen Sie sich zunächst über den Befehl `ls`den Inhalt des neuen Verzeichnisses (mit den beiden TMX Dateien) anzeigen. 
+
 <img width="593" height="62" alt="image" src="https://github.com/user-attachments/assets/178051a0-70a3-41ac-8a38-cff5edfee8e7" />
 
 
@@ -153,6 +159,7 @@ Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen: Die Befehle **`
 > Führen Sie die Befehle die folgenden Befehle nacheinander aus und notieren Sie die Ergebnisse (also was passiert). Gibt es Probleme mit der praktischen Nützlichkeit des Befehls `cat`?
 
 - `cat tmx_klein.tmx`
+
 <img width="1447" height="448" alt="image" src="https://github.com/user-attachments/assets/b2986837-0b28-4372-a201-0bdbde051ffd" />
 
   
@@ -162,10 +169,12 @@ Inhalte grosser TMX-Dateien schnell auf dem Bildschirm anzeigen: Die Befehle **`
 
   
 - `cat tmx_klein.tmx tmx_klein2.tmx `
+
 <img width="1873" height="702" alt="image" src="https://github.com/user-attachments/assets/0ffc5b1c-df74-4dac-a4a0-87b6f99e4443" />
 
   
 - `cat tmx_klein.tmx tmx_klein2.tmx > tmx_neu.tmx`
+
 <img width="1089" height="117" alt="image" src="https://github.com/user-attachments/assets/a5ad81df-42fd-4213-aab6-ed37b924d4a4" />
 
 
