@@ -13,16 +13,15 @@ Manuell Änderungen in grosse Dateien vorzunehmen, kann aus verschiedenen Gründ
 - die sich einigermassen gut formalisieren lassen 
 - die auf viele Elemente in den Daten angewendet werden sollen
 
-In dieser Lektion werden sogenannte reguläre Ausdrücke vorgestellt, die bei solchen Änderungen sehr hilfreich sein können.
+In dieser Lektion werden sogenannte _reguläre Ausdrücke_ vorgestellt, die bei solchen Änderungen sehr hilfreich sein können.
 
 #### Warum nicht nur Suchen/Ersetzen?
 
-In vielen Software Anwendungen findet man eine klassische "Suchen/Ersetzen" Funktion, die eine vorgegebene Zeichenkette durch eine andere ersetzt. Warum werden über diese Suchen/Ersetzen Funktionalität hinaus noch andere Werkzeuge für die Manipulation von Texten? 
+In vielen Software Anwendungen findet man eine klassische "Suchen/Ersetzen" Funktion, die eine vorgegebene Zeichenkette durch eine andere ersetzt. Warum benötigen wir über diese "Suchen/Ersetzen" Funktionalität hinaus noch andere Werkzeuge für die Manipulation von Texten? 
 
-Gerade im **Datenmanagement für die MT (Maschinelle Übersetzung)** gibt es viele praxisnahe Szenarien, in denen ein simples „Suchen und Ersetzen“ nicht ausreicht und man **reguläre Ausdrücke (RegEx)** braucht.
+Gerade im **Datenmanagement für die MT (Maschinelle Übersetzung)** gibt es viele praxisnahe Szenarien, in denen ein simples „Suchen/Ersetzen“ nicht ausreicht und man **reguläre Ausdrücke (kurz RegEx)** braucht.
 
 Hier einige typische Beispiele aus dem Bereich **Textverarbeitung, Translation Memories, Korpora-Bereinigung und Preprocessing**, bei denen RegEx viel mehr Flexibilität bietet als einfache Suchen-Ersetzen-Operationen. 
-
 
 ### Was ist ein regulärer Ausdruck?
 
@@ -79,20 +78,99 @@ Hier eine Tabelle mit einigen Beispielen. In der Spalte _Ziel_ finden Sie die Fr
 
 ---
 
-### **Didaktischer Kniff: Interaktives Mitmachen**
 
-💡 **Aufgabe für die Studierenden (Live oder Hausaufgabe):**
+💡 **Aufgabe (Live oder Hausaufgabe):**
 
 > Was findet der folgende reguläre Ausdruck?  
 > `\b[A-Z][a-z]+`
 
-🔍 **Tipp:** Beginnt mit einem Grossbuchstaben, gefolgt von Kleinbuchstaben – also z. B. Eigennamen!
+🔍 **Tipp:** Beginnt mit einem Grossbuchstaben, gefolgt von Kleinbuchstaben – also z. B. Eigennamen oder Nomen!
+
+---
+### Reguläre Ausdrücke testen – Tools wie [regex101.com](https://regex101.com)
+
+
+
+#### Lernziele diesers Abschnitts Einheit. Sie sollten:
+
+* einfache bis mittelschwere Regex-Ausdrücke formulieren können,
+* typische Fehler (z. B. Greedy vs. Lazy Matching) erkennen,
+* Regex interaktiv testen, analysieren und debuggen,
+* Tools wie **regex101.com** und **regexr.com** souverän nutzen.
+
+---
+Wenn Sie mit regulären Ausdrücken (Regex) arbeiten – etwa um bestimmte Textmuster zu finden, Daten zu extrahieren oder Inhalte in Übersetzungsdateien zu überprüfen –, empfiehlt es sich, Ihre Ausdrücke zunächst in einem spezialisierten Testwerkzeug auszuprobieren. Tools wie _[Regex101](https://regex101.com/)_ und _[RegExr](https://regexr.com/)_ bieten eine interaktive Umgebung, in der Sie reguläre Ausdrücke schreiben, testen und schrittweise analysieren können.
+
+Solche Tools bestehen in der Regel aus mehreren Komponenten:
+
+* Regex-Eingabefeld: Hier geben Sie den regulären Ausdruck ein, den Sie testen möchten.
+* Testtext-Bereich: Dort fügen Sie einen Beispieltext ein, an dem der Ausdruck überprüft wird.
+* Match-Anzeige: Die Tools heben alle Treffer (farblich) hervor, damit Sie die Wirkung Ihres Ausdrucks sofort sehen.
+* Erklärung oder Analyse: Eine Beschreibung zeigt Ihnen, wie der Ausdruck aufgebaut ist, welche Gruppen erkannt werden und ob Syntaxfehler vorliegen.
+* Hilfsfunktionen: Integrierte Cheatsheets, Syntaxhilfen oder Community-Beispiele unterstützen Sie beim Lernen und Anwenden.
+
+Ob Sie einfache Begriffe suchen, Daten extrahieren oder strukturierten Text analysieren möchten – mit diesen Tools können Sie Ihre regulären Ausdrücke gezielt entwickeln und verbessern, bevor Sie sie in einem grösseren Projekt oder in einem CAT-Tool einsetzen.
+
+
+
+
+Hier ein kleinws Anwendungsbeispiel.
+
+* Aufgabe: Finde alle `<tu>`-Elemente in einem TMX-Schnipsel
+* Kann der vorgeschlagene Regex: `<tu\b[^>]*>.*?</tu>` das leisten?
+* Unten sehen Sie, wie das in den beidne Toosl jeweels aussieht. 
+
+
+
+#### Regex101 (https://regex101.com)
+
+Regex101 ist ein Online-Tool zur Entwicklung, Analyse und Fehlersuche von regulären Ausdrücken. Es unterstützt verschiedene Regex-Dialekte, darunter Python, JavaScript, PHP und PCRE – das lässt sich oben im Dropdown-Menü auswählen. Besonders hilfreich ist die automatische Erklärung jedes Teils des Ausdrucks, die direkt unter dem Eingabefeld angezeigt wird. Zusätzlich zeigt Regex101 an:
+* ob ein Ausdruck gültig ist
+* wo Fehler liegen
+* welche Gruppen gematcht wurden.
+
+Es gibt auch eine praktische Funktion zur Erstellung von Testfällen und ein „Explain Mode“, um komplexe Muster besser zu verstehen. Die Oberfläche ist technisch, aber sehr präzise und für tiefergehendes Arbeiten mit Regex sehr gut geeignet.
+
+<img width="1269" height="808" alt="grafik" src="https://github.com/user-attachments/assets/fca3db7b-dbfd-4d7b-8d15-e971300632db" />
+
+####RegExr (https://regexr.com)
+
+RegExr ist ein visuell orientiertes Lern- und Testtool für reguläre Ausdrücke, das sich besonders für Einsteiger:innen eignet. Die Oberfläche ist intuitiv aufgebaut und zeigt Matches im Testtext farblich hervorgehoben an. Praktisch ist die integrierte Live-Erklärung für jedes verwendete Symbol sowie ein interaktives Regex-Cheatsheet mit Beispielen. RegExr eignet sich gut für schnelle Experimente und einfache Muster, z. B. für Suchfunktionen oder Texterkennung. Man kann eigene Beispiele speichern oder öffentliche Regex-Snippets durchsuchen. Im Vergleich zu Regex101 ist RegExr etwas spielerischer und zugänglicher, dafür aber weniger technisch detailliert.
+
+<img width="1266" height="694" alt="grafik" src="https://github.com/user-attachments/assets/f69c3f6c-36ff-4b22-99e3-bcd2cba64e7f" />
+
 
 ---
 
-### **Nächster Schritt (Vorschau):**
+### Praktische Übungen
 
-- Reguläre Ausdrücke testen – Tools wie [regex101.com](https://regex101.com)
+
+| Aufgabe                                              | Beschreibung                                                                                         |
+| ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
+| 1. Zahlen extrahieren                                | Finde alle Zahlen in einem Text (`\d+`)                                                              |
+| 2. E-Mail-Adressen                                   | Erkenne E-Mail-Adressen im Format `name@domain.tld`                                                  |
+| 3. Glossarzeilen                                     | Markiere Zeilen wie `Begriff – Definition`                                                           |
+| 4. TMX-Elemente                                      | Extrahiere alle Inhalte zwischen `<seg>` und `</seg>`                                                |
+| 5. Doppelte Wörter                                   | Finde Wiederholungen wie „sehr sehr gut“                                                             |
+| 6. Nicht schliessende Tags                           | Test: finde `<tu>` ohne entsprechendes `</tu>`                                                       |
+
+
+---
+
+
+
+---
+
+## 📎 Material & Links
+
+* [https://regex101.com/](https://regex101.com) (sehr technisch, dafür mit Explain-Feature)
+* [https://regexr.com/](https://regexr.com) (visueller, besser für Einsteiger\:innen)
+* Regex-Cheatsheet: [https://www.debuggex.com/cheatsheet/regex/python](https://www.debuggex.com/cheatsheet/regex/python)
+
+---
+
+
+### **Nächster Schritt (Vorschau):**
 - Reguläre Ausdrücke in Python oder anderen Tools anwenden (z. B. Notepad++, grep, Excel, o. Ä.)
 - Häufige Muster in der Textverarbeitung (z. B. Daten extrahieren, Texte bereinigen)
 
