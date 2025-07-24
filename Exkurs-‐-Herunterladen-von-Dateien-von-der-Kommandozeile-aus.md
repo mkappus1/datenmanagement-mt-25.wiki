@@ -3,14 +3,19 @@
 
 # 📥 GitHub-Dateien (und andere Dateien) über die Kommandozeile herunterladen
 
-In diesem Tutorial lernen Sie, wie Sie eine einzelne Datei von **GitHub im Raw-Format** über die **Kommandozeile** (Terminal) herunterladen – am Beispiel einer `.tmx`-Datei aus dem Kurs *Datenmanagement für die MT*.
+In diesem Tutorial lernen Sie, wie Sie eine einzelne Datei von **GitHub im Raw-Format** über die **Kommandozeile** (Terminal) herunterladen können – am Beispiel einer `.tmx`-Datei aus dem Kurs *Datenmanagement für die MT*.
+
+>**Was sind RAW Dateien?** Wenn Sie auf GitHub eine Datei anzeigen lassen(z. B. ein XML-, TXT-, JSON-, Markdown- oder Python-Dokument), sehen Sie diese in einer HTML-Ansicht, die GitHub selbst erzeugt.Das „Raw“-Format bedeutet: Sie sehen den reinen Inhalt der Datei – genau so, wie er im Repository gespeichert ist. Keine Formatierung, kein GitHub-Interface, nur der „nackte“ Text. Der Raw-Link ist besonders nützlich, wenn Sie:
+die Datei direkt herunterladen wollen (z. B. via `curl` oder `wget` in der Kommandozeile). Wenn es beim Doenlaod von Übungsdateien- oder Skripten mit den obengenannten Tools Probleme gibt, hat das oft damit zu tun, dass **nicht** die RAW-Dateien heruntergalden werden. 
+
 
 ---
+Hier also die Anleitung, wie man Dateien von der Kommandozeile aus herunterladen kann. 
 
-## 🧭 Schritt 1: Raw-Link der Datei kopieren
+## Schritt 1: Raw-Link der Datei kopieren
 
 1. Öffnen Sie die gewünschte Datei auf GitHub, z. B.  
-   👉 `https://github.com/mkappus1/datenmanagement-mt-25/blob/main/Lektion2/Beispiel.tmx`
+   &rarr; `https://github.com/mkappus1/datenmanagement-mt-25/blob/main/Lektion2/Beispiel.tmx`
 
 2. Klicken Sie auf **Raw** (oben rechts in der Dateiansicht).
 
@@ -28,7 +33,7 @@ In diesem Tutorial lernen Sie, wie Sie eine einzelne Datei von **GitHub im Raw-F
 
 ---
 
-## 🖥️ Schritt 2: Terminal öffnen
+## Schritt 2: Terminal öffnen
 
 Öffnen Sie die Kommandozeile Ihres Systems:
 
@@ -39,7 +44,7 @@ In diesem Tutorial lernen Sie, wie Sie eine einzelne Datei von **GitHub im Raw-F
 
 ---
 
-## 🧰 Schritt 3: Datei mit `curl` oder `wget` herunterladen
+## Schritt 3: Datei mit `curl` oder `wget` herunterladen
 
 ### Variante A: Mit `curl`
 
@@ -55,11 +60,11 @@ curl -O https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/main/Le
 wget https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/main/Lektion2/Beispiel.tmx
 ```
 
-> 📌 Hinweis: `wget` ist unter Windows evtl. nicht standardmässig installiert.
+> Hinweis: `wget` ist unter Windows evtl. nicht standardmässig installiert.
 
 ---
 
-## 📁 Schritt 4: Datei überprüfen
+## Schritt 4: Datei überprüfen
 
 Nach dem Download können Sie mit folgenden Befehlen prüfen, ob alles funktioniert hat:
 
@@ -79,18 +84,10 @@ Beispiel.tmx: XML document text
 
 ---
 
-## ✅ Fazit
+## Fazit
 
 * Diese Methode eignet sich ideal, wenn Sie gezielt eine einzelne Datei aus einem GitHub-Projekt benötigen.
 * Für grössere Projekte verwenden Sie besser: `git clone`
 
----
 
-## 🔧 Optional: Tools zur Weiterverarbeitung
-
-Falls Sie die TMX-Datei weiterverarbeiten möchten, können Sie z. B. einsetzen:
-
-* `tmx-utils` (Python)
-* `Translate Toolkit`
-* Excel via `tmx2csv` / `csv2tmx`
 
