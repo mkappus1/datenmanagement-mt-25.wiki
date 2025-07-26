@@ -111,9 +111,10 @@ awk '$1 > 2 && length($2) > 6' termkandidaten.txt > gefiltert.txt
 
 ---
 
-##### Weiterführende Aufgaben (optional)
+##### Weiterführende Aufgaben (teils optional)
 
-* Ergänzen Sie eine Stoppwortliste (`stopwords.txt`) und filtern Sie sie mit `grep -v -f stopwords.txt`.
+* Führen Sie den gleichen Prozess an einem Fachtext Ihrer Wahl (ca. 200 Wörter, wichtig der Text muss im .txt Format vorliegen) mindestens noch einmal durch. Machen Sie weitere Durchläufe, in denen Sie die Parameter (Wortlänge, Häufigkeit) anpassen.
+Ergänzen Sie eine Stoppwortliste (`stopwords.txt`) und filtern Sie sie mit `grep -v -f stopwords.txt`.
 * Verwenden Sie zwei Texte aus verschiedenen Domänen (z. B. Medizin vs. Technik) und vergleichen Sie die häufigsten Begriffe.
 * Importieren Sie die gefilterten Begriffe in Excel oder eine Terminologiedatenbank zur Weiterverarbeitung.
 
