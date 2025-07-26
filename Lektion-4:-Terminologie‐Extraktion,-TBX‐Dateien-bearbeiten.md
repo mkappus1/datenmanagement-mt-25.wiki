@@ -12,7 +12,7 @@
 ---
 ### Einführung
 
-Schauen Sie sich den Text _fachtext_lang.txt_ an. Welche Eigenschaften machen aus einem Wort in diesem Text einen Termkandidaten? Machen Sie selbst ein Liste mit 3 oder 4 Kriterien bevor Sie sich die Lösung anzeigen lassen. Welche dieser Kriterien lassen sich vermultich einfach machinell prüfen?
+Schauen Sie sich den Text _fachtext_lang.txt_ an. Welche Eigenschaften machen aus einem Wort in diesem Text einen Termkandidaten? Machen Sie selbst ein Liste mit 3 oder 4 Kriterien bevor Sie sich die Lösung anzeigen lassen. Welche dieser Kriterien lassen sich vermutlich einfach maschinell prüfen?
 <details>
 <summary>Lösung anzeigen</summary>
 
