@@ -65,6 +65,7 @@ cat fachtext.txt | tr -sc '[:alpha:]' '\n' | tr '[:upper:]' '[:lower:]' > tokens
 
 <img width="744" height="538" alt="image" src="https://github.com/user-attachments/assets/a039552d-b890-46a3-baa1-25c2d1747f10" />
 
+Schauen Sie sich die Datei `tokens.txt` an und überlegen Sie, welche Schritte noch notwendig sind um daraus sinnvolle Termkandidaten zu erstellen. 
 ---
 
 ##### **2. Frequenzliste erstellen**
@@ -86,6 +87,7 @@ Beispielausgabe:
 
 <img width="813" height="616" alt="image" src="https://github.com/user-attachments/assets/5f934b91-8463-4d9c-8019-9c7da0d3f616" />
 
+Schauen Sie sich die Datei `termkandidaten.txt` an und überlegen Sie, welche Schritte noch notwendig wären um die Liste auf sinnvolle Termkandidaten zu verkürzen. 
 ---
 
 ##### **3. Fachwörter herausfiltern**
@@ -109,7 +111,7 @@ awk '$1 > 2 && length($2) > 6' termkandidaten.txt > gefiltert.txt
 ##### Reflexionsfragen
 
 1. Welche der extrahierten Begriffe sind Ihrer Meinung nach echte Fachbegriffe?
-2. Welchen Parameter könnte man hier anpassen um ein besseres Ergebnis zu erzielen?
+2. Welchen Parameter könnte man hier anpassen um ein besseres Ergebnis zu erzielen? Vergelichen Sie dazu die Datei `termkandidaten.txt` und `gefiltert.txt`
 3. Welche Nachteile hat diese einfache Methode? Was müsste verbessert werden?
 
 ---
@@ -117,17 +119,17 @@ awk '$1 > 2 && length($2) > 6' termkandidaten.txt > gefiltert.txt
 ##### Weiterführende Aufgaben (teils optional)
 
 * Führen Sie den gleichen Prozess an einem englischsprachigen Fachtext Ihrer Wahl (ca. 200 Wörter, wichtig der Text muss im .txt Format vorliegen) mindestens noch einmal durch. Machen Sie weitere Durchläufe, in denen Sie die Parameter (Wortlänge, Häufigkeit) anpassen.
-Ergänzen Sie eine Stoppwortliste (`stopwords.txt`) und filtern Sie sie mit `grep -v -f stopwords.txt`. (optional)
-* Verwenden Sie zwei englischsprachige Texte aus verschiedenen Domänen (z. B. Medizin vs. Technik) und vergleichen Sie die häufigsten Begriffe. (optional)
-* Importieren Sie die gefilterten Begriffe in Excel oder eine Terminologiedatenbank zur Weiterverarbeitung. (optional)
-* Testen Sie den Workflow mit einem Text auf Deutsch Französisch oder Italienisch? was sin die Herausforderungen?
+Ergänzen Sie eine Stoppwortliste (`stopwords.txt`) und filtern Sie sie mit `grep -v -f stopwords.txt`. **(optional)**
+* Verwenden Sie zwei englischsprachige Texte aus verschiedenen Domänen (z. B. Medizin vs. Technik) und vergleichen Sie die häufigsten Begriffe. **(optional)**
+* Importieren Sie die gefilterten Begriffe in Excel oder eine Terminologiedatenbank zur Weiterverarbeitung. **(optional)**
+* Testen Sie den Workflow mit einem Text auf Deutsch Französisch oder Italienisch? was sin die Herausforderungen? **(optional)**
 
 
 ---
 
 ##### Hinweis
 
-Diese Methode ist ein einfacher Einstieg in die maschinelle Termextraktion und dient in erster Linie dazu einige wichitge Konzepte im Hinblick auf Terminologie einzuführen bzw. aufzufrischen. Für grössere Korpora oder genauere Ergebnisse gibt es spezialisierte Tools und statistische Verfahren – dazu mehr in den nächsten Sitzungen!
+Diese Methode ist ein einfacher Einstieg in die maschinelle Termextraktion und dient in erster Linie dazu einige wichtige Konzepte im Hinblick auf Terminologie einzuführen bzw. aufzufrischen. Für grössere Korpora oder genauere Ergebnisse gibt es spezialisierte Tools und statistische Verfahren – dazu mehr in den nächsten Sitzungen!
 
 ```
 
