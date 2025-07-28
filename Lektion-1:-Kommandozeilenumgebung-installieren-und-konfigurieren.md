@@ -8,7 +8,7 @@ Was Sie in dieser Lektion tun:
 
 ## 1.1 Kommandozeilenumgebung installieren/konfigurieren. 
 
-### 1.1.1 Warum müssen wir mit einem Unix/Linux-Terminal und der Kommandoziele arbeiten?
+### 1.1.1 Warum müssen wir mit einem Unix/Linux-Terminal und der Kommandozeile arbeiten?
 
 Der erste Punkt, der einigen Teilnehmer:innen dieses Kurses möglicherweise Schwierigkeiten bereiten wird, ist die Notwendigkeit, viele (aber nicht alle) Aktionen in einem Unix-Kommandozeilenterminal (d.h. einem Linux- oder Mac-Terminal) durchzuführen. Hier einige der Hauptgründe dafür:
 
@@ -145,6 +145,9 @@ pwd
 ```
 Das Terminal zeigt Ihnen den Pfad des Verzeichnisses, in dem Sie sich gerade befinden.
 
+<img width="369" height="63" alt="image" src="https://github.com/user-attachments/assets/98a02d20-cd4c-4d81-b0b4-169022bde9f2" />
+
+
 **Der Befehl `ls` zeigt den Inhalt des aktuellen Verzeichnisses an**
 
 ```bash
@@ -152,12 +155,20 @@ ls
 ```
 Im Terminal werden die Dateien und Ordner in diesem Verzeichnis angezeigt.
 
+<img width="861" height="83" alt="image" src="https://github.com/user-attachments/assets/42338291-39b4-4c46-9c5d-37d3679f0ad4" />
+
 **Mit dem Befehl `cd` kann man das Verzeichnis wechseln . Mit dem Parameter `~`wechselt man ins sogenannte Home-Verzeichnis**
+
+
+
 
 ```
 bash
 cd ~
 ```
+
+<img width="553" height="73" alt="image" src="https://github.com/user-attachments/assets/6b761b3b-0002-40dd-91ba-96c844e24cb9" />
+
 Das _Home-Verzeichnis_ ist Ihr persönliches Verzeichnis. Darunter sollten Sie Ihre Dateien in geeigneten Verzeichnissen ablegen und organisieren. 
 
 **Erstellen Sie einen neuen Ordner „Uebung“ (mit dem Befehl `mkdir`) und wechseln Sie dorthinein**
@@ -166,8 +177,11 @@ Das _Home-Verzeichnis_ ist Ihr persönliches Verzeichnis. Darunter sollten Sie I
 mkdir Uebung
 cd Uebung
 ```
+<img width="647" height="89" alt="image" src="https://github.com/user-attachments/assets/d5bf2898-a50b-423c-956e-0657dd38d608" />
 
 Jetzt befinden Sie sich im neuen Ordner „Uebung“.
+
+<img width="622" height="98" alt="image" src="https://github.com/user-attachments/assets/0c98b8c1-c000-4f04-bde5-cd4ca228e47b" />
 
 ---
 
@@ -180,19 +194,30 @@ touch test.txt
 ```
 Lassen Sie sich den Inhalt des Verzeichnisses mit dem Befehl `ls` anzeigen. Die Datei „test.txt“ wurde im aktuellen Verzeichnis erstellt.
 
+<img width="772" height="70" alt="image" src="https://github.com/user-attachments/assets/06602a4e-8f78-4251-ae81-a26e53480847" />
+
 **Schreiben Sie mit dem Befehl `echo` Text in die neu erstellte Datei**
 
 ```bash
 echo "Hallo Welt!" > test.txt
 ```
+<img width="1006" height="68" alt="image" src="https://github.com/user-attachments/assets/e763d3a6-5f04-4b59-bb8b-c427448d34a2" />
+
+
 Der Text „Hallo Welt!“ wurde in die Datei geschrieben.
+
+> Der Befehl echo in Unix gibt Text in der Kommandozeile aus – er wird oft verwendet, um einfache Meldungen anzuzeigen oder Inhalte in Dateien zu schreiben. Der Befehl echo `"Hallo Welt!" > Test.txt schreibt den Text _Hallo Welt!_ in eine Datei namens _Test.txt_. Falls die Datei bereits existiert, wird ihr Inhalt überschrieben. Wenn sie noch nicht existiert, wird sie neu erstellt.
 
 **Lassen Sie sich den Inhalt der Datei mit dem Befehl `cat` anzeigen**
 
 ```bash
 cat test.txt
 ```
-Das Terminal zeigt Ihnen den Inhalt der Datei an. Detailliertere Informationen zum Befehl `cat` erhalten Sie in der nächsten Lektion. 
+Das Terminal zeigt Ihnen den Inhalt der Datei an. 
+
+<img width="785" height="62" alt="image" src="https://github.com/user-attachments/assets/79245678-aa8c-4a17-8781-b50659c03c53" />
+
+Detailliertere Informationen zum Befehl `cat` erhalten Sie in der nächsten Lektion. 
 
 **Fügen Sie der Datei eine weitere Zeile Text hinzu**
 
@@ -202,6 +227,8 @@ cat test.txt
 ```
 
 Nun sehen Sie beide Zeilen in der Datei.
+
+<img width="736" height="92" alt="image" src="https://github.com/user-attachments/assets/d1018f0b-3e7f-4a46-80f2-dfaa8239bd21" />
 
 
 ---
@@ -213,18 +240,23 @@ Nun sehen Sie beide Zeilen in der Datei.
 ```bash
 whoami
 ```
+<img width="687" height="57" alt="image" src="https://github.com/user-attachments/assets/47fa98c6-ce30-479b-8797-67b5af08757e" />
 
 **Lassen Sie sich mit dem Befehl `uname` und dem parameter `-a  Informationen über das System `anzeigen (Betriebssystem, Version, Kernel)**
 
 ```bash
 uname -a
 ```
+<img width="881" height="86" alt="image" src="https://github.com/user-attachments/assets/2b998108-f2f7-4364-b7ed-70c8eaf28ace" />
 
-**Lassen Sie sich mt dem Befehl `ff`und dem Parameter `-h`den verfügbaren Speicherplatz anzeigen**
+**Lassen Sie sich mt dem Befehl `df` und dem Parameter `-h` den verfügbaren Speicherplatz anzeigen**
 
 ```bash
 df -h
 ```
+
+<img width="771" height="502" alt="image" src="https://github.com/user-attachments/assets/52999797-a662-4de0-b814-cc5c33e6cbe3" />
+
 ---
 ### 1.2.2 Eine etwas ausführlichere Einführung 
 
