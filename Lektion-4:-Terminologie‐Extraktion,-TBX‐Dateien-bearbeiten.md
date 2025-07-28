@@ -32,11 +32,15 @@ In dieser Übung lernen Sie, wie Sie mithilfe der Linux-/WSL-Kommandozeile einfa
 
 #### Ausgangsmaterial
 
-Sie arbeiten mit einer Textdatei `fachtext.txt`, die einen kurzen Fachtext aus dem medizinischen Bereich enthält. Der Text liegt im reinen `.txt`-Format vor, ohne Formatierungen.
+Sie arbeiten mit einer Textdatei `fachtext.txt`, die einen kurzen Fachtext aus dem medizinischen Bereich enthält.
+ 
+<img width="577" height="64" alt="image" src="https://github.com/user-attachments/assets/b54edb22-56f2-4b4e-92c7-6e8aa4ec7990" />
+
+Der Text liegt im reinen `.txt`-Format vor, ohne Formatierungen.
 
 Beispiel:
 ```text
-In der modernen Medizin spielt die Bildgebung eine zentrale Rolle. Verfahren wie die Magnetresonanztomographie (MRT) oder die Computertomographie (CT) ermöglichen eine präzise Diagnostik ...
+Rheumatoid arthritis (RA) is a chronic autoimmune disorder characterized by persistent synovial inflammation and progressive joint destruction. One of the key pathological features of RA is the overproduction of pro-inflammatory cytokines, including tumor necrosis factor-alpha (TNF-alpha), interleukin-1 (IL-1), and interleukin-6 (IL-6). These cytokines play a central role in amplifying the inflammatory response and promoting tissue damage ...
 ````
 
 ---
@@ -59,6 +63,8 @@ cat fachtext.txt | tr -sc '[:alpha:]' '\n' | tr '[:upper:]' '[:lower:]' > tokens
 * `tr '[:upper:]' '[:lower:]'`: wandelt Grossbuchstaben in Kleinbuchstaben um
 * Ergebnis: eine Datei `tokens.txt` mit einem Wort pro Zeile
 
+<img width="744" height="538" alt="image" src="https://github.com/user-attachments/assets/a039552d-b890-46a3-baa1-25c2d1747f10" />
+
 ---
 
 ##### **2. Frequenzliste erstellen**
@@ -78,12 +84,7 @@ sort tokens.txt | uniq -c | sort -nr > termkandidaten.txt
 
 Beispielausgabe:
 
-```
-5 medizin
-3 diagnose
-2 tomographie
-...
-```
+<img width="813" height="616" alt="image" src="https://github.com/user-attachments/assets/5f934b91-8463-4d9c-8019-9c7da0d3f616" />
 
 ---
 
@@ -97,26 +98,30 @@ awk '$1 > 2 && length($2) > 6' termkandidaten.txt > gefiltert.txt
 
 **Was passiert hier?**
 
-* `$1 > 2`: nur Wörter mit mindestens 3 Vorkommen
+* `$1 > 2`: nur Wörter mit mindestens 3 Vorkommen (mehr als 2)
 * `length($2) > 6`: nur Wörter mit mehr als 6 Buchstaben (typisch für Fachbegriffe)
 * Ergebnis: Datei `gefiltert.txt` – eine erste Liste potenzieller Termkandidaten
+
+<img width="706" height="66" alt="image" src="https://github.com/user-attachments/assets/9b738562-d3de-4952-aa18-f07383064a8d" />
 
 ---
 
 ##### Reflexionsfragen
 
 1. Welche der extrahierten Begriffe sind Ihrer Meinung nach echte Fachbegriffe?
-2. Welche Begriffe wären eher Stoppwörter oder zu allgemein?
+2. Welchen Parameter könnte man hier anpassen um ein besseres Ergebnis zu erzielen?
 3. Welche Nachteile hat diese einfache Methode? Was müsste verbessert werden?
 
 ---
 
 ##### Weiterführende Aufgaben (teils optional)
 
-* Führen Sie den gleichen Prozess an einem Fachtext Ihrer Wahl (ca. 200 Wörter, wichtig der Text muss im .txt Format vorliegen) mindestens noch einmal durch. Machen Sie weitere Durchläufe, in denen Sie die Parameter (Wortlänge, Häufigkeit) anpassen.
-Ergänzen Sie eine Stoppwortliste (`stopwords.txt`) und filtern Sie sie mit `grep -v -f stopwords.txt`.
-* Verwenden Sie zwei Texte aus verschiedenen Domänen (z. B. Medizin vs. Technik) und vergleichen Sie die häufigsten Begriffe.
-* Importieren Sie die gefilterten Begriffe in Excel oder eine Terminologiedatenbank zur Weiterverarbeitung.
+* Führen Sie den gleichen Prozess an einem englischsprachigen Fachtext Ihrer Wahl (ca. 200 Wörter, wichtig der Text muss im .txt Format vorliegen) mindestens noch einmal durch. Machen Sie weitere Durchläufe, in denen Sie die Parameter (Wortlänge, Häufigkeit) anpassen.
+Ergänzen Sie eine Stoppwortliste (`stopwords.txt`) und filtern Sie sie mit `grep -v -f stopwords.txt`. (optional)
+* Verwenden Sie zwei englischsprachige Texte aus verschiedenen Domänen (z. B. Medizin vs. Technik) und vergleichen Sie die häufigsten Begriffe. (optional)
+* Importieren Sie die gefilterten Begriffe in Excel oder eine Terminologiedatenbank zur Weiterverarbeitung. (optional)
+* Testen Sie den Workflow mit einem Text auf Deutsch Französisch oder Italienisch? was sin die Herausforderungen?
+
 
 ---
 
