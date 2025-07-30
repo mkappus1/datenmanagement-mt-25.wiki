@@ -6,7 +6,9 @@
 - Tool-Übersicht
 - Manipulieren von TMX-Dateien mit Hilfe der Kommandozeile
 - Exkurs: 
-* OPUS Corpora
+  * OPUS Corpora
+  * Grundlegende Korpusvorbereitung mit Unix-Befehlen
+
 
 ---
 
