@@ -135,7 +135,8 @@ Gerade kleinere TMX-Dateien können im CAT-Tool, mit TMX-Editoren oder normalen 
 
 ### Praktische Übungen zum TMX-Format
 
-Im folgenden finden Sie ein paar praktische Übungen, in denen Sie lernen werden, wie Sie mit TMX-Dateien (und anderen Text-basierten) Dateien in der Kommandozeilenumgebung umgehen können. Laden Sie die Dateien `TMX_klein.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion2/tmx_klein.tmx) `TMX_klein2.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion2/tmx_klein2.tmx) und `TMX_gross.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/blob/main/Lektion2/tmx_gross.tmx) über die Kommandozeile herunter (s. Anleitung oben) und speichern Sie sie in einem neuen Verzeichnis ab.
+Im folgenden finden Sie ein paar praktische Übungen, in denen Sie lernen werden, wie Sie mit TMX-Dateien (und anderen Text-basierten) Dateien in der Kommandozeilenumgebung umgehen können. Laden Sie die Dateien
+-  `TMX_klein.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion2/tmx_klein.tmx) - `TMX_klein2.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion2/tmx_klein2.tmx) und `TMX_gross.tmx` (https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/blob/main/Lektion2/tmx_gross.tmx) über die Kommandozeile herunter (s. Anleitung oben) und speichern Sie sie in einem neuen Verzeichnis ab.
 
 #### Inhalte einer TMX-Datei anzeigen lassen
 
