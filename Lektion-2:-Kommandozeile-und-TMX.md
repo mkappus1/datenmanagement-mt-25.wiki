@@ -1,4 +1,4 @@
-
+Willkommen zur zweiten Lektion im Kurs *Datenmanagement für die MT*. In dieser Lektion geht es um den Umgang mit TMX-Dateien und grundlegende Unix-Werkzeuge zur Bearbeitung und Analyse solcher Daten und anderer mehrsprachiger Korpora.
 ---
 ### Inhalte der Lektion
 
@@ -6,7 +6,7 @@
 - Tool-Übersicht
 - Manipulieren von TMX-Dateien mit Hilfe der Kommandozeile
 - Exkurs: 
-  * OPUS Corpora
+  * OPUS Korpora
   * Grundlegende Korpusvorbereitung mit Unix-Befehlen
 
 
@@ -28,8 +28,9 @@ In diesem Block beschäftigen wir uns mit dem Bearbeiten von Dateien in der Komm
 * ein XML-Datei basiertes Format ist, und so viele Konzepte und Prozesse auch auf andere XML-basierte Formate übertragen werden können.
   
 
-> **Hinweis:** Viele der hier gezeigten Befehl und Prozesse sind besonders im Umgang mit grossen Dateien sinnvoll. Aus Gründen der Anschaulichkeit wird in diesem Kurs aber immer wieder auch mit kleineren Dateien gearbeitet für die es möglicherweise effizientere Prozesse und Werkzeuge gibt als die hier gezeigten. Bitte verwenden Sie trotzdem für die Übungen und Aufgaben wann immer möglich die vorgestellten Kommandozeilen-Tools. Natürlich können Sie diese Tools auch für andere Aufgaben als die aus diesem Kurs einsetzen. 
+> **Hinweis:** Viele der hier gezeigten Befehle und Prozesse sind besonders im Umgang mit grossen Dateien sinnvoll. Aus Gründen der Anschaulichkeit wird in diesem Kurs aber immer wieder auch mit kleineren Dateien gearbeitet für die es möglicherweise effizientere Prozesse und Werkzeuge gibt als die hier gezeigten. Bitte verwenden Sie trotzdem für die Übungen und Aufgaben wann immer möglich die vorgestellten Kommandozeilen-Tools. Natürlich können Sie diese Tools auch für andere Aufgaben als die aus diesem Kurs einsetzen. 
 
+Link zum nächsten Abschnitt (Einführung TMX)
 ### Einführung TMX
 
 **TMX (Translation Memory eXchange)** ist ein XML-basiertes Austauschformat. 
