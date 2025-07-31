@@ -1,12 +1,15 @@
+
 Willkommen zur zweiten Lektion im Kurs *Datenmanagement für die MT*. In dieser Lektion geht es um den Umgang mit TMX-Dateien und grundlegende Unix-Werkzeuge zur Bearbeitung und Analyse solcher Daten und anderer mehrsprachiger Korpora.
+
 ---
 ### Inhalte der Lektion
 
 - Einführung in TMX (möglicherweise schon bekannt)
 - Tool-Übersicht
 - Manipulieren von TMX-Dateien mit Hilfe der Kommandozeile
+  * Praktische Übung
 - Exkurs: 
-  * OPUS Korpora
+  * OPUS Corpora
   * Grundlegende Korpusvorbereitung mit Unix-Befehlen
 
 
