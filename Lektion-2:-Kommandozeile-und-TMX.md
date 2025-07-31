@@ -33,6 +33,6 @@ In diesem Block beschäftigen wir uns mit dem Bearbeiten von Dateien in der Komm
 
 > **Hinweis:** Viele der hier gezeigten Befehle und Prozesse sind besonders im Umgang mit grossen Dateien sinnvoll. Aus Gründen der Anschaulichkeit wird in diesem Kurs aber immer wieder auch mit kleineren Dateien gearbeitet für die es möglicherweise effizientere Prozesse und Werkzeuge gibt als die hier gezeigten. Bitte verwenden Sie trotzdem für die Übungen und Aufgaben wann immer möglich die vorgestellten Kommandozeilen-Tools. Natürlich können Sie diese Tools auch für andere Aufgaben als die aus diesem Kurs einsetzen. 
 
-Link zum nächsten Abschnitt (Einführung TMX)
-### Einführung TMX
+Im nächsten Abschnitt finden Sie eine kurze [Einführung in das Dateiformat TMX](https://github.com/mkappus1/datenmanagement-mt-25/wiki/2.1-Einf%C3%BChrung-TMX)
+
 
