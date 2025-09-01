@@ -5,9 +5,9 @@
 
 ## Woche 1: Kommandozeilenumgebung installieren/konfigurieren, erste Schritte in der Kommandozeile
 
-- [Woche 1: 1. Übersicht](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-1:-Kommandozeilenumgebung-installieren-und-konfigurieren)
-  - [Woche 1: 1.1 Kommandozeilenumgebung installieren konfigurieren](https://github.com/mkappus1/datenmanagement-mt-25/wiki/1.1-Kommandozeilenumgebung-installieren-konfigurieren)
-  - [Woche 1:1.2. Arbeiten mit der Kommandozeile und im Linux‐Datei System](https://github.com/mkappus1/datenmanagement-mt-25/wiki/1.2.-Arbeiten-mit-der-Kommandozeile-und-im-Linux%E2%80%90Datei-System)
+- Woche 1: [1. Übersicht](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-1:-Kommandozeilenumgebung-installieren-und-konfigurieren)
+  - Woche 1: [1.1 Kommandozeilenumgebung installieren konfigurieren](https://github.com/mkappus1/datenmanagement-mt-25/wiki/1.1-Kommandozeilenumgebung-installieren-konfigurieren)
+  - Woche 1: [1.2. Arbeiten mit der Kommandozeile und im Linux‐Datei System](https://github.com/mkappus1/datenmanagement-mt-25/wiki/1.2.-Arbeiten-mit-der-Kommandozeile-und-im-Linux%E2%80%90Datei-System)
 
 ### Aufgaben/ Übungen
 - Aufgabe: [Grundlegende UNIX Befehle](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Aufgabe-UNIX-Befehle)
