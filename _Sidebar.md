@@ -15,4 +15,4 @@
 ## Woche 2: Kommandozeile und TMX
 
 - Woche 2: [2. Inhalte und Voraussetzungen]](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-2:-Kommandozeile-und-TMX)
-  - 
+  - Woche 2: [2.1 Einführung TMX](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-2:-Kommandozeile-und-TMX)
