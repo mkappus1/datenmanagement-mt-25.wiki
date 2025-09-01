@@ -20,4 +20,5 @@
    - Woche 2: [2.3 Überblick über wichtige UNIX Befehle](https://github.com/mkappus1/datenmanagement-mt-25/wiki/2.3-%C3%9Cberblick-%C3%BCber-wichtige-UNIX-Befehle)
    - Woche 2: [2.4 Praktische Übung zur Bearbeitung von TMX‐Dateien](https://github.com/mkappus1/datenmanagement-mt-25/wiki/2.4-Praktische-%C3%9Cbung-zur-Bearbeitung-von-TMX%E2%80%90Dateien)
    - Woche 2: [2.5 OPUS Corpora ‐ eine wichtige Quelle für mehrsprachige Korpora](https://github.com/mkappus1/datenmanagement-mt-25/wiki/2.5-OPUS-Corpora-%E2%80%90-eine-wichtige-Quelle-f%C3%BCr-mehrsprachige-Korpora)
-   2.6 - Woche 2: [Mehrsprachige Korpusdateien (vor‐)vearbeiten](https://github.com/mkappus1/datenmanagement-mt-25/wiki/2.6-Mehrsprachige-Korpusdateien-(vor%E2%80%90)vearbeiten)
+   - Woche 2: [2.6 Mehrsprachige Korpusdateien (vor‐)vearbeiten](https://github.com/mkappus1/datenmanagement-mt-25/wiki/2.6-Mehrsprachige-Korpusdateien-(vor%E2%80%90)vearbeiten)
+   - Woche 2: [2.7. Zusammenfassung und Ausblick][(https://github.com/mkappus1/datenmanagement-mt-25/wiki/2.6-Mehrsprachige-Korpusdateien-(vor%E2%80%90)vearbeiten](https://github.com/mkappus1/datenmanagement-mt-25/wiki/2.7-Zusammenfassung-und-Ausblick))
