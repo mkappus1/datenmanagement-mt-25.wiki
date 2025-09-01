@@ -6,7 +6,7 @@ Was Sie in dieser Lektion tun:
 * Ausprobieren einiger Kommandozeilen Tools z.B. eines benutzerfreundlichen Kommandozeileneditors (z. B. `micro`).
 *  Kennenlernen der Verzeichnisstruktur und Navigation mit grundlegenden Befehlen wie `cd`, `ls`, `pwd`.
 
-## 1.1 Kommandozeilenumgebung installieren/konfigurieren. 
+## 1.1 Kommandozeilenumgebung installieren/konfigurieren
 
 ### 1.1.1 Warum müssen wir mit einem Unix/Linux-Terminal und der Kommandozeile arbeiten?
 
@@ -21,7 +21,7 @@ Der erste Punkt, der einigen Teilnehmer:innen dieses Kurses möglicherweise Schw
 
 Aber keine Sorge, der Umgang mit dem Terminal/der Kommandozeile und den grundlegenden Unix-Anweisungen ist leicht zu erlernen und damit werden wir in diesem Kurs beginnen. Am Ende des Seminars werden Sie ein:e Expert:in im Umgang mit einem Unix/Linux-Terminal sein.
 
-1.1.2 Begriffsklärung UNIX/Linux/WSL/Terminal (Mac)
+### 1.1.2 Begriffsklärung UNIX/Linux/WSL/Terminal (Mac)
 
 
 | Begriff   | Unterschied zu den anderen |
@@ -31,7 +31,7 @@ Aber keine Sorge, der Umgang mit dem Terminal/der Kommandozeile und den grundleg
 | **WSL**   | Läuft **innerhalb von Windows** – kein eigenes Betriebssystem, sondern eine Kompatibilitätsschicht für Linux. |
 | **Terminal** | Kein Betriebssystem! Sondern das **Fenster**, in dem man Befehle eintippt. Man kann also ein Terminal öffnen und sich z. B. mit WSL (Linux) verbinden. |
 
-1.1.3. Wie kann ich ein Linux/Unix-Terminal auf meinem Computer verwenden?
+### 1.1.3. Wie kann ich ein Linux/Unix-Terminal auf meinem Computer verwenden?
 
 Es gibt mehrere Möglichkeiten, wie Sie ein Linux/Unix-Terminal verfügbar machen können:
 
