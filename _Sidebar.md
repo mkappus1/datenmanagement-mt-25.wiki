@@ -11,3 +11,8 @@
 
 ### Aufgaben/ Übungen
 - Aufgabe: [Grundlegende UNIX Befehle](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Aufgabe-UNIX-Befehle)
+
+## Woche 2: Kommandozeile und TMX
+
+- Woche 2: [2. Inhalte und Voraussetzungen]](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-2:-Kommandozeile-und-TMX)
+  - 
