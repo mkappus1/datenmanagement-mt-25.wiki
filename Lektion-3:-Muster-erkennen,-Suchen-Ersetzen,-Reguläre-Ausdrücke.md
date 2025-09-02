@@ -135,11 +135,49 @@ RegExr ist ein visuell orientiertes Lern- und Testtool für reguläre Ausdrücke
 <img width="1266" height="694" alt="grafik" src="https://github.com/user-attachments/assets/f69c3f6c-36ff-4b22-99e3-bcd2cba64e7f" />
 
 ---
-übung mit folgender datei https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion%203/Lektion3_regex_test1.txt
+
+### 3.4 Ersten Praktische Übungen: Reguläre Ausdrücke mit RegExr oder Regex101
+
+Nachdem Sie RegExr und Regex101 kennengelernt haben, sollen Sie nun selbst einige Muster ausprobieren.  
+Laden Sie dazu die Datei **regex_test.txt** aus dem Kursmaterial herunter und öffnen Sie eine der beiden Webseiten:
+
+- [RegExr](https://regexr.com/)  
+- [Regex101](https://regex101.com/)  
+
+Kopieren Sie den Text aus der Datei https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion%203/Lektion3_regex_test1.txt in das grosse Eingabefeld.  
+Im oberen Bereich können Sie nun Ihre regulären Ausdrücke eingeben und sehen sofort die Treffer im Text.
 
 ---
 
-### 3.4 Praktische Übungen mit TMX Dateien
+#### Aufgabe 1: Wörter mit „ver“ am Anfang
+
+- Markieren Sie alle Wörter, die mit **ver…** beginnen.  
+- Welche unterschiedlichen Formen finden Sie?  
+
+
+#### Aufgabe 2: Alle Zahlen im Text
+
+- Finden Sie alle **Zahlen** (z. B. 123, 007, 2024).  
+- Beachten Sie: Auch die Ziffern in 3.1415 werden markiert – warum?  
+
+#### Aufgabe 3: E-Mail-Adressen
+- Finden Sie alle **E-Mail-Adressen**.  
+- Welche „falschen“ Adressen im Text werden trotzdem erkannt?  
+- Überlegen Sie, wie man das Muster verbessern könnte.
+
+#### Aufgabe 4: Wörter mit genau 5 Buchstaben
+
+- Finden Sie alle Wörter mit **genau fünf Buchstaben**.  
+- Welche typischen Beispiele liefert die Datei? 
+
+#### Aufgabe 5: Satzzeichen
+- Markieren Sie alle **Satzzeichen** im Text.  
+- Probieren Sie, ob die `[:punct:]`-Schreibweise in beiden Tools gleich funktioniert.  
+ 
+
+---
+
+### 3.5 Praktische Übungen mit TMX Dateien
 
 
 | Aufgabe                                              | Beschreibung                                                                                         |
