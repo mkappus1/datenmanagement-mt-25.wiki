@@ -109,12 +109,11 @@ Solche Tools bestehen in der Regel aus mehreren Komponenten:
 
 Ob Sie einfache Begriffe suchen, Daten extrahieren oder strukturierten Text analysieren möchten – mit diesen Tools können Sie Ihre regulären Ausdrücke gezielt entwickeln und verbessern, bevor Sie sie in einem grösseren Projekt oder in einem CAT-Tool einsetzen.
 
-Hier ein kleines Anwendungsbeispiel.
+Hier ein kleines Anwendungsbeispiel:
 
 * Aufgabe: Finde alle `<tu>`-Elemente in einem TMX-Schnipsel
 * Kann der vorgeschlagene Regex: `<tu\b[^>]*>.*?</tu>` das leisten?
-* Unten sehen Sie, wie das in den beidne Toosl jeweels aussieht. 
-
+* Unten sehen Sie, wie das in den beiden Tools jeweils aussieht. 
 
 
 #### Regex101 (https://regex101.com)
