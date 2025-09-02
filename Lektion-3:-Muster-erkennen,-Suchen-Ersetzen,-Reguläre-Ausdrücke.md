@@ -1,4 +1,4 @@
-### Lektion 3: Muster erkennen, Suchen Ersetzen, Reguläre Ausdrücke
+## Lektion 3: Muster erkennen, Suchen Ersetzen, Reguläre Ausdrücke
 
 - Warum werden reguläre Ausdrücke benötigt? 
 - Was ist ein regulärer Ausdruck?
@@ -6,7 +6,7 @@
 - Praktische Anwendungen
 
 ---
-### Warum werden reguläre Ausdrücke benötigt? 
+### 3.1 Warum werden reguläre Ausdrücke benötigt? 
 
 Manuell Änderungen in grosse Dateien vorzunehmen, kann aus verschiedenen Gründen sehr aufwändig sein. Computer und digitale Tools sind in der Regel sehr gut darin, in grossen Datenmengen vordefinierte Muster zu finden und diese dann gegebenenfalls entsprechend anzupassen. Sowohl bei der Vorbereitung von (mehrsprachigen) Daten für das Training von NMT-Systemen aber auch beim Bereinigen von vorliegenden Sprachressourcen gibt es immer wieder Änderungen
 
@@ -23,7 +23,7 @@ Gerade im **Datenmanagement für die MT (Maschinelle Übersetzung)** gibt es vie
 
 Hier einige typische Beispiele aus dem Bereich **Textverarbeitung, Translation Memories, Korpora-Bereinigung und Preprocessing**, bei denen RegEx viel mehr Flexibilität bietet als einfache Suchen-Ersetzen-Operationen. 
 
-### Was ist ein regulärer Ausdruck?
+### 3.2 Was ist ein regulärer Ausdruck?
 
 Was macht reguläre Ausdrücke regulär
 > Reguläre Ausdrücke heissen so, weil sie ursprünglich aus der **mathematischen Beschreibung regulärer Sprachen** stammen – also aus der **formalen Sprachtheorie**. Heute sind sie ein praktisches Werkzeug zur **Mustersuche in Texten**, mit Wurzeln in der Mathematik.
@@ -87,9 +87,7 @@ Hier eine Tabelle mit einigen Beispielen. In der Spalte _Ziel_ finden Sie die Fr
 🔍 **Tipp:** Beginnt mit einem Grossbuchstaben, gefolgt von Kleinbuchstaben – also z. B. Eigennamen oder Nomen!
 
 ---
-### Reguläre Ausdrücke testen – Tools wie [regex101.com](https://regex101.com)
-
-
+### 3.3 Reguläre Ausdrücke testen – Tools wie [regex101.com](https://regex101.com)
 
 #### Lernziele diesers Abschnitts Einheit. Sie sollten:
 
@@ -111,10 +109,7 @@ Solche Tools bestehen in der Regel aus mehreren Komponenten:
 
 Ob Sie einfache Begriffe suchen, Daten extrahieren oder strukturierten Text analysieren möchten – mit diesen Tools können Sie Ihre regulären Ausdrücke gezielt entwickeln und verbessern, bevor Sie sie in einem grösseren Projekt oder in einem CAT-Tool einsetzen.
 
-
-
-
-Hier ein kleinws Anwendungsbeispiel.
+Hier ein kleines Anwendungsbeispiel.
 
 * Aufgabe: Finde alle `<tu>`-Elemente in einem TMX-Schnipsel
 * Kann der vorgeschlagene Regex: `<tu\b[^>]*>.*?</tu>` das leisten?
@@ -133,7 +128,7 @@ Es gibt auch eine praktische Funktion zur Erstellung von Testfällen und ein „
 
 <img width="1269" height="808" alt="grafik" src="https://github.com/user-attachments/assets/fca3db7b-dbfd-4d7b-8d15-e971300632db" />
 
-####RegExr (https://regexr.com)
+#### RegExr (https://regexr.com)
 
 RegExr ist ein visuell orientiertes Lern- und Testtool für reguläre Ausdrücke, das sich besonders für Einsteiger:innen eignet. Die Oberfläche ist intuitiv aufgebaut und zeigt Matches im Testtext farblich hervorgehoben an. Praktisch ist die integrierte Live-Erklärung für jedes verwendete Symbol sowie ein interaktives Regex-Cheatsheet mit Beispielen. RegExr eignet sich gut für schnelle Experimente und einfache Muster, z. B. für Suchfunktionen oder Texterkennung. Man kann eigene Beispiele speichern oder öffentliche Regex-Snippets durchsuchen. Im Vergleich zu Regex101 ist RegExr etwas spielerischer und zugänglicher, dafür aber weniger technisch detailliert.
 
@@ -142,7 +137,7 @@ RegExr ist ein visuell orientiertes Lern- und Testtool für reguläre Ausdrücke
 
 ---
 
-### Praktische Übungen
+### 3.4 Praktische Übungen
 
 
 | Aufgabe                                              | Beschreibung                                                                                         |
@@ -161,7 +156,7 @@ RegExr ist ein visuell orientiertes Lern- und Testtool für reguläre Ausdrücke
 
 ---
 
-## 📎 Material & Links
+## Materialien & Links
 
 * [https://regex101.com/](https://regex101.com) (sehr technisch, dafür mit Explain-Feature)
 * [https://regexr.com/](https://regexr.com) (visueller, besser für Einsteiger\:innen)
@@ -170,7 +165,7 @@ RegExr ist ein visuell orientiertes Lern- und Testtool für reguläre Ausdrücke
 ---
 
 
-### **Nächster Schritt (Vorschau):**
+### **Nächste Schritte (Vorschau):**
 - Reguläre Ausdrücke in Python oder anderen Tools anwenden (z. B. Notepad++, grep, Excel, o. Ä.)
 - Häufige Muster in der Textverarbeitung (z. B. Daten extrahieren, Texte bereinigen)
 
