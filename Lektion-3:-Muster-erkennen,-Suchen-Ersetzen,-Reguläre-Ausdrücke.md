@@ -1,27 +1,18 @@
 ## Lektion 3: Muster erkennen, Suchen Ersetzen, Reguläre Ausdrücke
 
+In dieser Lektion lernen sie *reguläre Ausdrücke* kennen. Reguläre Ausdrücke sind ein Formalismus, mit dem man auch in grossen Datenmengen gezielt Muster erkennen kann und basierend auf diese Muster Änderungen an den Daten vornehmen kann. 
+
+Die lektion gliedert sich grob in die folgenden Abschnitte 
+
 - Warum werden reguläre Ausdrücke benötigt? 
 - Was ist ein regulärer Ausdruck?
 - Werkzeuge für reguläre Ausdrücke
-- Praktische Anwendungen
+- Praktische Anwendungen (mit graphischer Oberfäche und in der Kommandozeile)
+
+Im folgenden Abschnitt beginnen wir mit der Frage [Warum werden reguläre Ausdrücke benötigt](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.1-Warum-werden-regul%C3%A4re-Ausdr%C3%BCcke-ben%C3%B6tigt) ?
 
 ---
-### 3.1 Warum werden reguläre Ausdrücke benötigt? 
 
-Manuell Änderungen in grosse Dateien vorzunehmen, kann aus verschiedenen Gründen sehr aufwändig sein. Computer und digitale Tools sind in der Regel sehr gut darin, in grossen Datenmengen vordefinierte Muster zu finden und diese dann gegebenenfalls entsprechend anzupassen. Sowohl bei der Vorbereitung von (mehrsprachigen) Daten für das Training von NMT-Systemen aber auch beim Bereinigen von vorliegenden Sprachressourcen gibt es immer wieder Änderungen
-
-- die sich einigermassen gut formalisieren lassen 
-- die auf viele Elemente in den Daten angewendet werden sollen
-
-In dieser Lektion werden sogenannte _reguläre Ausdrücke_ vorgestellt, die bei solchen Änderungen sehr hilfreich sein können.
-
-#### Warum nicht nur Suchen/Ersetzen?
-
-In vielen Software Anwendungen findet man eine klassische "Suchen/Ersetzen" Funktion, die eine vorgegebene Zeichenkette durch eine andere ersetzt. Warum benötigen wir über diese "Suchen/Ersetzen" Funktionalität hinaus noch andere Werkzeuge für die Manipulation von Texten? 
-
-Gerade im **Datenmanagement für die MT (Maschinelle Übersetzung)** gibt es viele praxisnahe Szenarien, in denen ein simples „Suchen/Ersetzen“ nicht ausreicht und man **reguläre Ausdrücke (kurz RegEx)** braucht.
-
-Hier einige typische Beispiele aus dem Bereich **Textverarbeitung, Translation Memories, Korpora-Bereinigung und Preprocessing**, bei denen RegEx viel mehr Flexibilität bietet als einfache Suchen-Ersetzen-Operationen. 
 
 ### 3.2 Was ist ein regulärer Ausdruck?
 
@@ -79,12 +70,12 @@ Hier eine Tabelle mit einigen Beispielen. In der Spalte _Ziel_ finden Sie die Fr
 ---
 
 
-💡 **Aufgabe (Live oder Hausaufgabe):**
+ **Aufgabe (Live oder Hausaufgabe):**
 
 > Was findet der folgende reguläre Ausdruck?  
 > `\b[A-Z][a-z]+`
 
-🔍 **Tipp:** Beginnt mit einem Grossbuchstaben, gefolgt von Kleinbuchstaben – also z. B. Eigennamen oder Nomen!
+**Tipp:** Beginnt mit einem Grossbuchstaben, gefolgt von Kleinbuchstaben – also z. B. Eigennamen oder Nomen!
 
 ---
 ### 3.3 Reguläre Ausdrücke testen – Tools wie [regex101.com](https://regex101.com)
