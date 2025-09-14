@@ -22,4 +22,4 @@ Diese Aufgabe soll Ihnen den Umgang mit den grundelegenden Funktionen für die N
   
 8. Löschen sie die 3 ursprünglichen Dateien aus dem Verzeichnis *Technik* und löschen Sie dann dann das Verzeichnis *Technik* selbst.
   
-9. Machen Sie (einen) Screenshot(s) ihres Terminalfensters, der die oben angegebenen Schritte zeigt und [geben Sie diese(n) auf Moodle ab.](https://moodle.zhaw.ch/).
+9. Machen Sie (einen) Screenshot(s) ihres Terminalfensters, der die oben angegebenen Schritte zeigt und [geben Sie diese(n) auf Moodle ab.](https://moodle.zhaw.ch/course/view.php?id=24691/).
