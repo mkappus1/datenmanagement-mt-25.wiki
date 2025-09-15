@@ -1,6 +1,6 @@
 ### Warum Datenmanagement für Übersetzer:innen?
 
-Maschinelle Übersetzung (MT) aber auch andere KI-basierte Werkzeuge sind heute aus dem Berufsalltag vieler Übersetzer:innen nicht mehr wegzudenken. Doch MT und KI-gestütze Überstezung ist nur so gut wie die Daten, mit denen sie arbeitet. Genau hier setzt dieser Kurs an.
+Maschinelle Übersetzung (MT) aber auch andere KI-basierte Werkzeuge sind heute aus dem Berufsalltag vieler Übersetzer:innen nicht mehr wegzudenken. Doch MT und KI-gestützte Übersetzung ist nur so gut wie die Daten, mit denen sie arbeitet. Genau hier setzt dieser Kurs an.
 
 1. **Daten sind die Grundlage für moderne MT-Systeme**: 
   Maschinelle Übersetzung – insbesondere neuronale MT – funktioniert nur mit grossen Mengen **qualitativ hochwertiger** Daten. Wer mit MT arbeitet, muss verstehen, woher die Daten kommen, wie sie aufgebaut sind und wie man sie sinnvoll organisiert.
