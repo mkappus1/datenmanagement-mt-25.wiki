@@ -18,7 +18,7 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 
 1️⃣ Öffnen Sie „**Windows-Features aktivieren oder deaktivieren**“ in der Systemsteuerung.
 
-<img src="file:///C:/Users/kapm/AppData/Roaming/marktext/images/2025-09-16-09-44-58-e3f9bfc3-1ab1-4d0e-b213-c50590efc346.png" title="" alt="" width="316">
+<img width="431" height="1013" alt="e3f9bfc3-1ab1-4d0e-b213-c50590efc346" src="https://github.com/user-attachments/assets/68c584e2-668f-4ec1-b31e-16eaf2571183" />
 
 2️⃣ Setzen Sie Häkchen bei:  
     ✅ **Windows-Subsystem für Linux**  
@@ -26,7 +26,7 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 (Optional: ✅ **Hyper-V** für erweiterte Virtualisierung) 
 
 
-![](C:\Users\kapm\AppData\Roaming\marktext\images\2025-09-16-09-44-31-1e7b6871-d760-4a81-ba1e-c5389e0e69f4.png)
+<img width="416" height="369" alt="2025-09-16-09-44-31-1e7b6871-d760-4a81-ba1e-c5389e0e69f4" src="https://github.com/user-attachments/assets/4b487d1d-2981-4365-8dc4-c55d3699051e" />
 
 3️⃣ Bestätigen Sie und **starten Sie den PC neu**.
 
@@ -48,7 +48,7 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
   wsl --install -d Ubuntu-22.04
   ```
 
-- (Optional) Wenn Sie sicherstellen wollen, dass **WSL 2** verwendet wird:
+- (Optional aber empfohlen) Wenn Sie sicherstellen wollen, dass **WSL 2** verwendet wird:
   
   ```powershell
   wsl --set-default-version 2
