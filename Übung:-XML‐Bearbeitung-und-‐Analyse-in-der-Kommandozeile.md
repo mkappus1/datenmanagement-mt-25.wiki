@@ -9,18 +9,14 @@
 ### Voraussetzungen:
 * Betriebssystem: Linux, WSL oder macOS-Terminal
 * Es werden einige zusätzliche Tools benötigt
-> > * * micro (Texteditor)
-> > * * libxml2-untils (), libxml2 ist eine weitverbreitete C-Bibliothek zur Verarbeitung von XML, und das Paket libxml2-utils bringt u. a. das Tool xmllint mit – ein Validator und Formatierer für XML.
+  * micro (Texteditor)
+  * libxml2-untils (), libxml2 ist eine weitverbreitete C-Bibliothek zur Verarbeitung von XML, und das Paket libxml2-utils bringt u. a. das Tool xmllint mit – ein Validator und Formatierer für XML.
 🧠 Hauptfunktionen:
-
-    Prüfung auf Wohlgeformtheit
-
-    Validierung gegen DTD/XML Schema
-
-    Formatierung von XML-Dateien (pretty print)
-
-    Kompaktierung von XML-Dateien (remove whitespace)
-> > * * xmlstartlet ist ein Kommandozeilen-Tool zur Verarbeitung von XML-Dokumenten. Es ist sehr mächtig und kann: Inhalte extrahieren, filtern, sortieren (XPath), XML-Dateien transformieren (mit XSLT), XML Dateien Validieren und prüfen, XML-Daten ändern, einfügen oder löschen
+    * Prüfung auf Wohlgeformtheit
+    * Validierung gegen DTD/XML Schema
+    * Formatierung von XML-Dateien (pretty print)
+    * Kompaktierung von XML-Dateien (remove whitespace)
+  * xmlstartlet (ein Kommandozeilen-Tool zur Verarbeitung von XML-Dokumenten). Es ist sehr mächtig und kann: Inhalte extrahieren, filtern, sortieren (XPath), XML-Dateien transformieren (mit XSLT), XML Dateien Validieren und prüfen, XML-Daten ändern, einfügen oder löschen
 
 
 
@@ -74,7 +70,7 @@ Diese Tools können folgerndermassen installiert werden können:
    xmllint --noout book_catalog.xml
    ```
 Was ist das Ergebnis?
-Machen Sie Änderungen in Ihrer XML datei und prüfen Sie die date erneut. 
+Machen Sie Änderungen in Ihrer XML-Datei und prüfen Sie die Datei erneut. 
 5. Formatieren Sie die Datei leserlich und speichern Sie sie neu:
 
    ```bash
@@ -91,7 +87,7 @@ Machen Sie Änderungen in Ihrer XML datei und prüfen Sie die date erneut.
 
 ## Teil 3: Inhalte analysieren mit _xmlstarlet_
 
-7. Gib alle Buchtitel aus:
+7. Geben Sie alle Buchtitel aus:
 
    ```bash
    xmlstarlet sel -t -m "//book" -v "title" -n book_catalog.xml
@@ -109,26 +105,26 @@ Machen Sie Änderungen in Ihrer XML datei und prüfen Sie die date erneut.
 
 ### 📚 Aufgabe:
 
-Erweitere die Datei `book_catalog.xml` um ein drittes Buch mit folgenden Daten:
+Erweitern Sie die Datei `book_catalog.xml` um ein drittes Buch mit folgenden Daten:
 
 * **Titel**: *Grundkurs maschinelle Übersetzung*
 * **Autorin**: *Claudia Huber*
 * **Preis**: *34.80*
 * **Sprache**: *de*
 
-👉 Tipp: Bearbeite die Datei mit `micro`:
+👉 Tipp: Bearbeiten Sie die Datei mit `micro`:
 
 ```bash
 micro book_catalog.xml
 ```
 
-🔍 **Kontrolliere anschliessend mit `xmllint`**, ob die Datei immer noch wohlgeformt ist.
+🔍 **Kontrollieren Sie anschliessend mit `xmllint`**, ob die Datei immer noch wohlgeformt ist.
 
 ---
 
 ### ➕ Bonus:
 
-Lass dir mit `xmlstarlet` alle Autor\:innen-Namen ausgeben:
+Lassen Sie sich mit `xmlstarlet` alle Autor\:innen-Namen ausgeben:
 
 ```bash
 xmlstarlet sel -t -m "//author" -v "." -n book_catalog.xml
@@ -138,11 +134,8 @@ xmlstarlet sel -t -m "//author" -v "." -n book_catalog.xml
 
 ## 🏁 Ergebnis prüfen
 
-✅ Wenn du alles richtig gemacht hast, sollte deine Datei drei Bücher enthalten, korrekt formatiert und wohlgeformt sein. Du solltest ausserdem in der Lage sein, mit `xmlstarlet` gezielt Informationen zu extrahieren.
+✅ Wenn Sie alles richtig gemacht haben, sollte Ihre Datei drei Bücher enthalten, korrekt formatiert und wohlgeformt sein. Sie sollten ausserdem in der Lage sein, mit `xmlstarlet` gezielt Informationen zu extrahieren.
 
 ```
 
----
-
-Wenn du möchtest, kann ich dir diese Markdown-Datei auch direkt als Datei exportieren (.md) oder eine Lösungsversion ergänzen. Sag einfach Bescheid!
 ```
