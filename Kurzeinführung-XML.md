@@ -84,4 +84,4 @@ Man kann XML-Dateien mit jedem Texteditor bearbeiten, z. B.:
 Für die automatische Verarbeitung:
 * XML kann z. B. mit **Python** (Modul `xml.etree.ElementTree`) oder **XPath/XSLT** verarbeitet werden.
 
---> Einstiegsübung XML
+Hier gibt es eine **freiwillige** [Einstiegsübung XML](https://github.com/mkappus1/datenmanagement-mt-25/wiki/%C3%9Cbung:-XML%E2%80%90Bearbeitung-und-%E2%80%90Analyse-in-der-Kommandozeile).
