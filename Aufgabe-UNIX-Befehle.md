@@ -1,8 +1,8 @@
 ### Aufgabe Linux/UNIX Dateisystem
 
-Diese Aufgabe soll Ihnen den Umgang mit den grundelegenden Funktionen für die Navigation und das Dateiemanagement im Linux/UNIX Dateisystem näher bringen. Prinzipell ist das datesytsem ganz ähnlich aufgebautt, wie Sie es von Betriebssystemen mit grafischer Oberfläche (Mac/Windows) kennen. 
+Diese Aufgabe soll Ihnen den Umgang mit den grundlegenden Funktionen für die Navigation und das Dateimanagement im Linux/UNIX Dateisystem näher bringen. Prinzipiell ist das Datensystem ganz ähnlich aufgebaut, wie Sie es von Betriebssystemen mit grafischer Oberfläche (Mac/Windows) kennen. 
 
-> Am Ende soll ein/mehere Screenshots der Terminalfensters mit den notwendigen Befehlen abgegeben werden. Es kann sinnvoll sein, immer wieder kleinere Abschnitte "abzufotografieren".
+> Am Ende soll ein/mehrere Screenshots der Terminalfensters mit den notwendigen Befehlen abgegeben werden. Es kann sinnvoll sein, immer wieder kleinere Abschnitte "abzufotografieren".
 
 1. Erstellen Sie in Ihrem *home*-Verzeichnis einen neuen Ordner mit dem Namen *Meine_Dateien*.
   
