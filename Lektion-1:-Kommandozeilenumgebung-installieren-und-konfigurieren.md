@@ -4,8 +4,8 @@ In dieser ersten Lektion lernen Sie, wie Sie sich eine Arbeitsumgebung auf der K
 
 Was Sie in dieser Lektion tun:
 
-    (Wenn nötig) Installation von WSL (Windows Subsystem for Linux) auf Windows-Systemen, um eine Linux-ähnliche Umgebung nutzen zu können.
-    Ausprobieren einiger Kommandozeilen Tools z.B. eines benutzerfreundlichen Kommandozeileneditors (z. B. micro).
-    Kennenlernen der Verzeichnisstruktur und Navigation mit grundlegenden Befehlen wie cd, ls, pwd.
+- (Wenn nötig) Installation von WSL (Windows Subsystem for Linux) auf Windows-Systemen, um eine Linux-ähnliche Umgebung nutzen zu können.
+- Ausprobieren einiger Kommandozeilen Tools z.B. eines benutzerfreundlichen Kommandozeileneditors (z. B. micro).
+- Kennenlernen der Verzeichnisstruktur und Navigation mit grundlegenden Befehlen wie cd, ls, pwd.
 
 Weiter geht es mit der [Anleitung zum Installieren einer Kommandozeilenumgebung auf Ihren Rechnern:](https://github.com/mkappus1/datenmanagement-mt-25/wiki/1.1-Kommandozeilenumgebung-installieren-konfigurieren)
