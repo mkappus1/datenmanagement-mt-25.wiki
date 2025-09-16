@@ -1,4 +1,4 @@
-## 🏗️ **Empfohlene Reihenfolge für die WSL-Installation**
+## **Empfohlene Reihenfolge für die WSL-Installation**
 
 ---
 
@@ -6,7 +6,7 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 
 ---
 
-### 🏁 **Schritt 1: Windows-Version prüfen**
+### **Schritt 1: Windows-Version prüfen**
 
 - Öffnen Sie **Einstellungen > System > Info** und prüfen Sie, ob Ihre Windows Version mindestens **Windows 10 Version 2004 (Build 19041)** oder neuer ist (besser noch **Windows 11**).
 
@@ -14,18 +14,20 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 
 ---
 
-### 🏗️ **Schritt 2: Windows-Features manuell aktivieren (optional, aber empfohlen)**
+### **Schritt 2: Windows-Features manuell aktivieren (optional, aber empfohlen)**
 
 1️⃣ Öffnen Sie „**Windows-Features aktivieren oder deaktivieren**“ in der Systemsteuerung.
- 
-![grafik](https://github.com/user-attachments/assets/e3f9bfc3-1ab1-4d0e-b213-c50590efc346)
+
+<img src="file:///C:/Users/kapm/AppData/Roaming/marktext/images/2025-09-16-09-44-58-e3f9bfc3-1ab1-4d0e-b213-c50590efc346.png" title="" alt="" width="316">
 
 2️⃣ Setzen Sie Häkchen bei:  
     ✅ **Windows-Subsystem für Linux**  
     ✅ **Virtuelle Maschine-Plattform**  
 (Optional: ✅ **Hyper-V** für erweiterte Virtualisierung) 
-![grafik](https://github.com/user-attachments/assets/1e7b6871-d760-4a81-ba1e-c5389e0e69f4)
- 
+
+
+![](C:\Users\kapm\AppData\Roaming\marktext\images\2025-09-16-09-44-31-1e7b6871-d760-4a81-ba1e-c5389e0e69f4.png)
+
 3️⃣ Bestätigen Sie und **starten Sie den PC neu**.
 
 ---
@@ -54,7 +56,7 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 
 ---
 
-### 🛠️ **Schritt 4: WSL-Kernel auf den neuesten Stand bringen**
+### **Schritt 4: WSL-Kernel auf den neuesten Stand bringen**
 
 - Aktualisiere den WSL-Kernel mit:
   
@@ -64,7 +66,7 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 
 ---
 
-### 📦 **Schritt 5: Distribution starten und einrichten**
+### **Schritt 5: Distribution starten und einrichten**
 
 - Starten Sie Ihre Distribution (z. B. **Ubuntu**) über das Startmenü.
 
@@ -72,7 +74,7 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 
 ---
 
-### 📑 **Zusammenfassung**
+### **Zusammenfassung**
 
 | Schritt | Was wird gemacht?                                  |
 | ------- | -------------------------------------------------- |
@@ -84,6 +86,5 @@ Diese Anleitung wurde mit Hilfe von generativer KI erstellt
 
 ---
 
-💡 **Bonus-Tipp**:  
+**Tipp**:  
 Wenn man sich den Aufwand sparen möchte, kann man auch einfach `wsl --install` nutzen – Windows erledigt die Features-Aktivierung automatisch (aber ich empfehle die manuelle Aktivierung, um sicher zu sein, dass alles sauber läuft). 😉
-
