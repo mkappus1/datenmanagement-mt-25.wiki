@@ -24,7 +24,7 @@ Willkommen zur zweiten Lektion im Kurs *Datenmanagement für die MT*. In dieser 
 --- 
 ### Motivation
 
-In diesem Block beschäftigen wir uns mit dem Bearbeiten von Dateien in der Kommandozeile mit Hilfe verschiedenster Tools. Dabei wird der Fokus auf das TMX-Datei Format gelegt, da es:
+In diesem Block beschäftigen wir uns mit dem Anzeigen und Bearbeiten von Dateien in der Kommandozeile mit Hilfe verschiedenster Tools. Dabei wird der Fokus auf das TMX-Datei Format gelegt, da es:
 
 * für viele Übersetzer:innen ein bekanntes und relevantes Format ist  
 * ein Format ist, das auch beim Training und bei der Feinanpassung von NMT-Systemen nützlich sein kann 
