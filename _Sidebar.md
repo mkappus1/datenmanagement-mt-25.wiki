@@ -27,3 +27,5 @@
 - Woche 3 [Übersicht]
   - Woche 3: [3.1 Warum werden reguläre Audrücke benötigt](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.1-Warum-werden-regul%C3%A4re-Ausdr%C3%BCcke-ben%C3%B6tigt)
   - Woche 3: [3.2 Was ist ein regulärer Ausdruck?](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.2-Was-ist-ein-regul%C3%A4rer-Ausdruck)
+  - Woche 3: [3.3 Syntax von Regulären Ausdrücken ‐ grundlegende Operatoren](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.3-Syntax-von-Regul%C3%A4ren-Ausdr%C3%BCcken-%E2%80%90-grundlegende-Operatoren)
+  - Woche 3: [3.4 Reguläre Ausdrücke praktisch testen mit Online‐Tools](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.4-Regul%C3%A4re-Ausdr%C3%BCcke-praktisch-testen-mit-Online%E2%80%90Tools)
