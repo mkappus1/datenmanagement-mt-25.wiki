@@ -24,7 +24,7 @@
    - Woche 2: [2.7 Zusammenfassung und Ausblick](https://github.com/mkappus1/datenmanagement-mt-25/wiki/2.7-Zusammenfassung-und-Ausblick)
 
 ## Woche 3: Muster erkennen, Suchen/Ersetzen mit regulären Ausdrücken 
-- Woche 3 [Übersicht]
+- Woche 3 [Reguläre Ausdrücke Übersicht](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.-Regul%C3%A4re-Ausdr%C3%BCcke-%C3%9Cbersicht)
   - Woche 3: [3.1 Warum werden reguläre Audrücke benötigt](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.1-Warum-werden-regul%C3%A4re-Ausdr%C3%BCcke-ben%C3%B6tigt)
   - Woche 3: [3.2 Was ist ein regulärer Ausdruck?](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.2-Was-ist-ein-regul%C3%A4rer-Ausdruck)
   - Woche 3: [3.3 Syntax von Regulären Ausdrücken ‐ grundlegende Operatoren](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.3-Syntax-von-Regul%C3%A4ren-Ausdr%C3%BCcken-%E2%80%90-grundlegende-Operatoren)
