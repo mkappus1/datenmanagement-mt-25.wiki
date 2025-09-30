@@ -21,8 +21,8 @@
   
 **Selbststudiumswoche 2**
 
-Lektion 9: TBA 
+- Lektion 9: TBA 
 
-Lektion 10: Alignment
+- Lektion 10: Alignment
 
-Lektionen 11 und12: Bringing everything together: Erstellen eines kleinen zweisprachigen Korpus
+- Lektionen 11 und 12: Bringing everything together: Erstellen eines kleinen zweisprachigen Korpus
