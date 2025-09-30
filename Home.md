@@ -2,24 +2,26 @@
 
 #### Übersicht
 
-- Lektionen 1 und 2: Kommandozeilenumgebung installieren/konfigurieren. Erste Schritte in der Kommandozeile und im Linux-Datei System.
+- Lektionen 1: Kommandozeilenumgebung installieren/konfigurieren. Erste Schritte in der Kommandozeile und im Linux-Datei System.
   
-- Lektion 3: TMX-Dateien in der Kommandozeile anzeigen lassen und bearbeiten. Exkurs: OPUS Corpora.
+- Lektion 2: TMX-Dateien in der Kommandozeile anzeigen lassen und bearbeiten. Exkurs: OPUS Corpora.
   
-- Lektion 4: Muster erkennen, Suchen/Ersetzen mit regulären Ausdrücken (am Beispiel TMX-Dateien) Fragen und Diskussion
+- Lektion 3: Muster erkennen, Suchen/Ersetzen mit regulären Ausdrücken (am Beispiel TMX-Dateien) Fragen und Diskussion
+
+- Lektion 5: Exkurs Terminologie: Extraktion, TBX-Dateien bearbeiten.
   
 
 **Selbststudiumswoche 1**
 
-- Lektion 5 : Exkurs Terminologie: Extraktion, TBX-Dateien bearbeiten.
+- Lektion 5 : Andere Dateiformate für Paralleltexte (Parallele Dateien &harr; TMX)
   
-- Lektion 6: Andere Dateiformate für Paralleltexte (Parallele Dateien &harr; TMX)
+- Lektion 6 & 7: Webscraping (Trafilatura)/Fragen und Diskussion bis hierhin
   
-- Lektionen 7 & 8: Webscraping (Trafilatura)/Fragen und Diskussion bis hierhin
+- Lektionen 8: Tokenization, PoS
   
 **Selbststudiumswoche 2**
 
-Lektion 9: Tokenization, PoS
+Lektion 9: TBA 
 
 Lektion 10: Alignment
 
