@@ -1,14 +1,16 @@
-* Was ist ein Term? Was ist keine Terminologie?
-* Warum Terminologie für MT wichtig ist:
-* Konsistenz der MT-Ausgabe
-* Fehlerarten bei NMT (z. B. falsche Termersetzung)
-* Terminologie als Ressource beim Postediting
-* Wie kommt Terminologie in ein MT-System? (Vorschau auf spätere Sitzungen)
+In dieser Lektion lernen Sie In dieser Übung lernen Sie, wie Sie mit einfachen Kommandozeilenbefehlen Termkandidaten aus einem Fachtext automatisch extrahieren können. Sie brauchen dafür keine Programmierkenntnisse – nur ein Terminal (macOS, Linux oder WSL auf Windows). Danach lernen Sie, wie Sie die Ergebnisse mit Hilfe einer sogenannten Stoppwortliste verfeinern könne und wie Sie auch Mehrwortbegriffe aus Texten extrahieren können.
+
+- Was ist Terminologieextraktion? 
+- Woran erkennt man Terminologie?
+- Grundübung _automatische Term Extraktion mit den Befehlen `tr`, `sort`, `uniq`, `awk`_
+- Eine eigene Stoppwortliste erstellen
+- Termkandidaten mit Hilfe der Stoppwortliste bereinigen
+- Bigramme erstellen & bewerten 
 
 ---
 
 - Was ist Terminologieextraktion?
-- Wie unterscheidet sich Terminologie von Nicht-Terminologi in einem Korpus? mit anderen Worten, woran erkennt man Termkandidaten? 
+- Wie unterscheidet sich Terminologie von Nicht-Terminologie in einem Korpus? mit anderen Worten, woran erkennt man Termkandidaten? 
 ---
 ### Einführung
 
