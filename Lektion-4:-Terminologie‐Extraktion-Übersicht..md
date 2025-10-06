@@ -1,4 +1,4 @@
-In dieser Lektion lernen Sie In dieser Übung lernen Sie, wie Sie mit einfachen Kommandozeilenbefehlen Termkandidaten aus einem Fachtext automatisch extrahieren können. Sie brauchen dafür keine Programmierkenntnisse – nur ein Terminal (macOS, Linux oder WSL auf Windows). Danach lernen Sie, wie Sie die Ergebnisse mit Hilfe einer sogenannten Stoppwortliste verfeinern könne und wie Sie auch Mehrwortbegriffe aus Texten extrahieren können.
+In dieser Übung lernen Sie, wie Sie mit einfachen Kommandozeilenbefehlen Termkandidaten aus einem Fachtext automatisch extrahieren können. Sie brauchen dafür keine Programmierkenntnisse – nur ein Terminal (macOS, Linux oder WSL auf Windows). Danach lernen Sie, wie Sie die Ergebnisse mit Hilfe einer sogenannten Stoppwortliste verfeinern könne und wie Sie auch Mehrwortbegriffe aus Texten extrahieren können.
 
 - Was ist Terminologieextraktion? 
 - Woran erkennt man Terminologie?
