@@ -10,7 +10,7 @@ In dieser Übung lernen Sie, wie Sie mit einfachen Kommandozeilenbefehlen Termka
 ---
 
 - Was ist Terminologieextraktion?
-- Wie unterscheidet sich Terminologie von Nicht-Terminologie in einem Korpus? mit anderen Worten, woran erkennt man Termkandidaten? 
+- Wie unterscheidet sich Terminologie von Nicht-Terminologie in einem Korpus? Mit anderen Worten, woran erkennt man Termkandidaten? 
 ---
 ### Einführung
 
