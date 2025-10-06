@@ -32,11 +32,9 @@
   - Woche 3: [3.5 Regex aus der Kommandozeile](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.5-Regex-aus-der-Kommandozeile)
 
 ## Woche 4: Terminologieextraktion
-
 - Woche 4 [Terminologie‐Extraktion Übersicht](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-4:-Terminologie%E2%80%90Extraktion-%C3%9Cbersicht.)
   - Woche 4: [4.1. Was ist Terminologieextraktion?](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.1.-Was-ist-Terminologieextraktion%3F)
   - Woche 4: [4.2. Woran erkennt man Terminologie?](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.2.-Woran-erkennt-man-Terminologie)
-
   - Woche 4: [4.3 Automatische Termkandidaten‐Extraktion mit der Kommandozeile](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.3-Automatische-Termkandidaten%E2%80%90Extraktion-mit-der-Kommandozeile)
   - Woche 4: [4.4. Stoppwortlisten ‐ Unwichtige Wörter erkennen und filtern](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.4.-Stoppwortlisten-%E2%80%90-Unwichtige-W%C3%B6rter-erkennen-und-filtern)
   - Woche 4: [4.5 Mehrwort‐Terminologie erkennen und](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.5-Mehrwort%E2%80%90Terminologie-erkennen-und-analysieren)
