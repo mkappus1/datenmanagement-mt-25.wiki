@@ -8,7 +8,7 @@
   
 - Lektion 3: Muster erkennen, Suchen/Ersetzen mit regulären Ausdrücken (am Beispiel TMX-Dateien) Fragen und Diskussion
 
-- Lektion 5: Exkurs Terminologie: Extraktion, TBX-Dateien bearbeiten.
+- Lektion 4: Exkurs Terminologie: Extraktion, TBX-Dateien bearbeiten.
   
 
 **Selbststudiumswoche 1**
