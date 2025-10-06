@@ -30,3 +30,13 @@
   - Woche 3: [3.3 Syntax von Regulären Ausdrücken ‐ grundlegende Operatoren](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.3-Syntax-von-Regul%C3%A4ren-Ausdr%C3%BCcken-%E2%80%90-grundlegende-Operatoren)
   - Woche 3: [3.4 Reguläre Ausdrücke praktisch testen mit Online‐Tools](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.4-Regul%C3%A4re-Ausdr%C3%BCcke-praktisch-testen-mit-Online%E2%80%90Tools)
   - Woche 3: [3.5 Regex aus der Kommandozeile](https://github.com/mkappus1/datenmanagement-mt-25/wiki/3.5-Regex-aus-der-Kommandozeile)
+
+## Woche 4: Terminologieextraktion
+
+- Woche 4 [Terminologie‐Extraktion Übersicht](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-4:-Terminologie%E2%80%90Extraktion-%C3%9Cbersicht.)
+  - Woche 4: [4.1. Was ist Terminologieextraktion?](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.1.-Was-ist-Terminologieextraktion%3F)
+  - Woche 4: [4.2. Woran erkennt man Terminologie?](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.2.-Woran-erkennt-man-Terminologie)
+
+  - Woche 4: [4.3 Automatische Termkandidaten‐Extraktion mit der Kommandozeile](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.3-Automatische-Termkandidaten%E2%80%90Extraktion-mit-der-Kommandozeile)
+  - Woche 4: [4.4. Stoppwortlisten ‐ Unwichtige Wörter erkennen und filtern](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.4.-Stoppwortlisten-%E2%80%90-Unwichtige-W%C3%B6rter-erkennen-und-filtern)
+  - Woche 4: [4.5 Mehrwort‐Terminologie erkennen und](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.5-Mehrwort%E2%80%90Terminologie-erkennen-und-analysieren)
