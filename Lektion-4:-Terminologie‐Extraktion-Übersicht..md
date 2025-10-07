@@ -14,7 +14,15 @@ In dieser Übung lernen Sie, wie Sie mit einfachen Kommandozeilenbefehlen Termka
 ---
 ### Einführung
 
-Schauen Sie sich den Text _fachtext_lang.txt_ an. Welche Eigenschaften machen aus einem Wort in diesem Text einen Termkandidaten? Machen Sie selbst ein Liste mit 3 oder 4 Kriterien bevor Sie sich die Lösung anzeigen lassen. Welche dieser Kriterien lassen sich vermutlich einfach maschinell prüfen?
+Schauen Sie sich den englischen Text _fachtext_lang.txt_ (oder die Versionen auf Deutsch, Französisch oder Italienisch) an:
+
+* `wget https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion4/fachtext_en.txt`
+* `wget https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion4/fachtext_de.txt`
+* `wget https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion4/fachtext_fr.txt`
+* `wget https://raw.githubusercontent.com/mkappus1/datenmanagement-mt-25/refs/heads/main/Lektion4/fachtext_it.txt`
+
+
+Welche Eigenschaften machen aus einem Wort in diesem Text einen Termkandidaten? Machen Sie selbst ein Liste mit 3 oder 4 Kriterien bevor Sie sich die Lösung anzeigen lassen. Welche dieser Kriterien lassen sich vermutlich einfach maschinell prüfen?
 <details>
 <summary>Lösung anzeigen</summary>
 
