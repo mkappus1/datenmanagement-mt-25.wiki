@@ -28,13 +28,13 @@ In recent years, awareness of environmental issues has increased significantly. 
   ```
   
 
-Speichern Sie beide Texte in je einer Textdatei an einem Spiechrto, wo Sie sie wiederfinden 😃 
+Speichern Sie beide Texte in je einer Textdatei an einem Speicherort, wo Sie sie wiederfinden 😃 
 
 ---
 
 ## Arbeitsschritte
 
-### Texte vorbereiten und Tokenlisten erstellen
+### Schritt 1: Texte vorbereiten und Tokenlisten erstellen
 
 Zuerst wandeln Sie die Texte in Listen einzelner Wörter um, wie Sie das . Dabei sollen Gross- und Kleinschreibung vereinheitlicht werden.
 
@@ -53,7 +53,7 @@ Ergebnis: zwei saubere Wortlisten (`allgemein_tokens.txt` und `fach_tokens.txt`)
 
 ---
 
-### Gemeinsame Wörter identifizieren
+### Schritt 2: Gemeinsame Wörter identifizieren
 
 Jetzt vergleichen Sie die beiden Wortlisten miteinander und speichern die **Schnittmenge** (also Wörter, die in beiden vorkommen).
 
@@ -69,7 +69,7 @@ comm -12 allgemein_tokens.txt fach_tokens.txt > gemeinsame_woerter.txt
 
 ---
 
-### 3️⃣ Ergebnis analysieren
+### Schritt 3: Ergebnis analysieren
 
 Öffnen Sie die Datei `gemeinsame_woerter.txt`:
 
@@ -86,7 +86,7 @@ Beantworten Sie folgende Fragen:
 
 ---
 
-### 4️⃣ (Optional) Häufigkeiten zählen
+### Schritt 4:  (Optional) Häufigkeiten zählen
 
 Wenn Sie zusätzlich die Häufigkeit einzelner Wörter in den Originaltexten untersuchen möchten, können Sie wie folgt vorgehen:
 
@@ -106,7 +106,7 @@ tr -sc '[:alpha:]' '\n' < fachtext.txt | tr '[:upper:]' '[:lower:]' | sort | uni
 
 ---
 
-## Interpretation und Reflexion
+
 
 **Aufgabe zur Diskussion:**
 
@@ -117,7 +117,7 @@ tr -sc '[:alpha:]' '\n' < fachtext.txt | tr '[:upper:]' '[:lower:]' | sort | uni
 
 ---
 
-## Erweiterungsideen
+Optionale nächste Schritte:
 
 - Vergleichen Sie einen weiteren Fachtext aus einem anderen Themenbereich (z. B. Medizin, Informatik).
 - Visualisieren Sie die Schnittmenge z. B. als Wortwolke oder Venn-Diagramm (Python, R, oder Online-Tools).
@@ -125,12 +125,4 @@ tr -sc '[:alpha:]' '\n' < fachtext.txt | tr '[:upper:]' '[:lower:]' | sort | uni
 - Diskutieren Sie, welche dieser Fachbegriffe in Übersetzungen besondere Aufmerksamkeit erfordern.
 
 ---
-
-## Lernreflexion
-
-Am Ende der Übung sollten Sie:
-
-- die Funktionsweise grundlegender UNIX-Textbefehle verstanden haben,
-- den Unterschied zwischen allgemeinen und fachsprachlichen Wortschätzen erkennen,
-- einfache Textvergleiche als Vorbereitung für **Terminologieextraktion** oder **Korpusanalysen** durchführen können.
 
