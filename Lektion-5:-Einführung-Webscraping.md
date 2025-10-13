@@ -21,7 +21,7 @@ Dabei werden wir nacheinander folgende Schritte und Methoden unter die Lupe nehm
 
 Als Anwendungsbeispiel für diesen Abschnitt stellen Sie sich vor, Sie sollten ein zwei- oder mehrsprachiges Korpus zum Thema _Gesundheit_ (mit Fokus auf die Schweiz erstellen). Die Inhalte sollen später als Grundlage für TMs, für Trainingsdaten für MT-Systeme oder für die Termextraktion verwendet werden können. Ein geeignetes Basisformat dafür könnten Textdateien sein, bei denen jeder Satz, jedes Segment auf einer eigene Ziele erscheint.
 
-Eine erste Adresse für solche Daten könnte in der Schweiz das [[Bundesamt für Gesundheit BAG](https://www.bag.admin.ch/de) sein, das auf seiner Webseite Inhalte in den drei "grossen" Landessprachen und in geringerem Umfang auch auf Englisch bereitstellt.
+Eine erste Adresse für solche Daten könnte in der Schweiz das [Bundesamt für Gesundheit BAG](https://www.bag.admin.ch/de) sein, das auf seiner Webseite Inhalte in den drei "grossen" Landessprachen und in geringerem Umfang auch auf Englisch bereitstellt.
 
 ---
 
