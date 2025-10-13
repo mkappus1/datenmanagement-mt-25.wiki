@@ -23,4 +23,4 @@ Als Anwendungsbeispiel für diesen Abschnitt stellen Sie sich vor, Sie sollten e
 
 Eine erste Adresse für solche Daten könnte in der Schweiz das [[Bundesamt für Gesundheit BAG](https://www.bag.admin.ch/de) sein, das auf seiner Webseite Inhalte in den drei "grossen" Landessprachen und in geringerem Umfang auch auf Englisch bereitstellt.
 
-[Download einzelner Seiten mit Bordmitteln]()
+[Download einzelner Seiten mit Bordmitteln](https://github.com/mkappus1/datenmanagement-mt-25/wiki/5.1-Download-einzelner-Seiten-mit-Bordmitteln)
