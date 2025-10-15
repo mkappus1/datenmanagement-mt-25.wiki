@@ -13,7 +13,8 @@ Dabei werden wir nacheinander folgende Schritte und Methoden unter die Lupe nehm
 
 - Download einzelner Seiten mit "Bordmitteln"
 - Umwandeln der Inhalte ins Textformat
-- Exkurs: Installieren von Python im Terminal (MAc) und unter WSL
+- Die Grenzen einfacher Kommandozeilenbefehle
+- Exkurs: Installieren von Python im Terminal (MAC) und unter WSL (Windows)
 - Herunterladen von mehreren Seiten 
   - Sitemaps
   - verschiedene Scraping Algorithmen und Anwendungen.
