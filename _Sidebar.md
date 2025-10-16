@@ -38,3 +38,9 @@
   - Woche 4: [4.3 Automatische Termkandidaten‐Extraktion mit der Kommandozeile](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.3-Automatische-Termkandidaten%E2%80%90Extraktion-mit-der-Kommandozeile)
   - Woche 4: [4.4. Stoppwortlisten ‐ Unwichtige Wörter erkennen und filtern](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.4.-Stoppwortlisten-%E2%80%90-Unwichtige-W%C3%B6rter-erkennen-und-filtern)
   - Woche 4: [4.5 Mehrwort‐Terminologie erkennen und analysieren](https://github.com/mkappus1/datenmanagement-mt-25/wiki/4.5-Mehrwort%E2%80%90Terminologie-erkennen-und-analysieren)
+
+## Woche 5: Einführung Webscraping (Teil 1)
+- Woche 5 [Lektion 5: Einführung Webscraping](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-5:-Einf%C3%BChrung-Webscraping)
+  - Woche 5: [5.1 Download einzelner Seiten mit Bordmitte](https://github.com/mkappus1/datenmanagement-mt-25/wiki/5.1-Download-einzelner-Seiten-mit-Bordmitteln)
+  - Woche 5: [5.2. Die Inhalte mehrerer Webseiten herunterladen](https://github.com/mkappus1/datenmanagement-mt-25/wiki/5.2.-Die-Inhalte-mehrerer-Webseiten-herunterladen)
+
