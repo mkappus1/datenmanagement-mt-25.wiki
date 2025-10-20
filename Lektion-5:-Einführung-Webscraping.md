@@ -4,7 +4,7 @@ In den vorherigen Abschnitten haben Sie gesehen, wie Sie (mehrsprachige) Daten b
 
 > Diese Methoden können Sie natürlich im Zusammenhang mit Übersetzungstechnologien anwenden sondern auch für die Erstellung von Korpora für andere Forschungs- und Analyseprojekte.
 
-Viele dieser Methoden fallen unter das sogenannte _Webscrpaing_
+Viele dieser Methoden fallen unter das sogenannte _Webscraping_
 
 > Webscraping bezeichnet das automatisierte Herunterladen und Extrahieren von Inhalten aus Webseiten, um diese Daten für weitere Verarbeitungsschritte nutzbar zu machen. Im Datenmanagement für die maschinelle Übersetzung (MT) bedeutet das konkret, dass Texte oder Terminologien aus öffentlich zugänglichen Webseiten gesammelt werden, um Textkorpora, Terminologielisten oder Übersetzungsbeispiele zu erstellen.
 
@@ -20,10 +20,10 @@ Dabei werden wir nacheinander folgende Schritte und Methoden unter die Lupe nehm
   - verschiedene Scraping Algorithmen und Anwendungen.
     
 
-Als Anwendungsbeispiel für diesen Abschnitt stellen Sie sich vor, Sie sollten ein zwei- oder mehrsprachiges Korpus zum Thema _Gesundheit_ (mit Fokus auf die Schweiz erstellen). Die Inhalte sollen später als Grundlage für TMs, für Trainingsdaten für MT-Systeme oder für die Termextraktion verwendet werden können. Ein geeignetes Basisformat dafür könnten Textdateien sein, bei denen jeder Satz, jedes Segment auf einer eigene Ziele erscheint.
+Als Anwendungsbeispiel für diesen Abschnitt stellen Sie sich vor, Sie sollten ein zwei- oder mehrsprachiges Korpus zum Thema _Gesundheit_ (mit Fokus auf die Schweiz erstellen). Die Inhalte sollen später als Grundlage für TMs, für Trainingsdaten für MT-Systeme oder für die Termextraktion verwendet werden können. Ein geeignetes Basisformat dafür könnten Textdateien sein, bei denen jeder Satz, jedes Segment auf einer eigene Zeile erscheint.
 
 Eine erste Adresse für solche Daten könnte in der Schweiz das [Bundesamt für Gesundheit BAG](https://www.bag.admin.ch/de) sein, das auf seiner Webseite Inhalte in den drei "grossen" Landessprachen und in geringerem Umfang auch auf Englisch bereitstellt.
 
 ---
 
-Im nächsten  Abschiitt lernen Sie einige Methoden zum [Download einzelner Seiten mit Bordmitteln](https://github.com/mkappus1/datenmanagement-mt-25/wiki/5.1-Download-einzelner-Seiten-mit-Bordmitteln) kennen. 
+Im nächsten  Abschnitt lernen Sie einige Methoden zum [Download einzelner Seiten mit Bordmitteln](https://github.com/mkappus1/datenmanagement-mt-25/wiki/5.1-Download-einzelner-Seiten-mit-Bordmitteln) kennen. 
