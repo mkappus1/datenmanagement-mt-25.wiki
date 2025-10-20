@@ -13,16 +13,13 @@
 
 **Selbststudiumswoche 1**
 
-- Lektion 5 : Andere Dateiformate für Paralleltexte (Parallele Dateien &harr; TMX)
   
-- Lektion 6 & 7: Webscraping (Trafilatura)/Fragen und Diskussion bis hierhin
-  
-- Lektionen 8: Tokenization, PoS
+- Lektion 5 & 6: Webscraping (Trafilatura)/Fragen und Diskussion bis hierhin
+
+- Lektion 7: Andere Dateiformate für Paralleltexte (Parallele Dateien &harr; TMX)
+
+- Lektionen 8: Alignment
   
 **Selbststudiumswoche 2**
 
-- Lektion 9: TBA 
-
-- Lektion 10: Alignment
-
-- Lektionen 11 und 12: Bringing everything together: Erstellen eines kleinen zweisprachigen Korpus
+-  Bringing everything together: Erstellen und Bearbeiten eines kleinen zweisprachigen Korpus
