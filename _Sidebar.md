@@ -43,4 +43,7 @@
 - Woche 5 [Lektion 5: Einführung Webscraping](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-5:-Einf%C3%BChrung-Webscraping)
   - Woche 5: [5.1 Download einzelner Seiten mit Bordmitte](https://github.com/mkappus1/datenmanagement-mt-25/wiki/5.1-Download-einzelner-Seiten-mit-Bordmitteln)
   - Woche 5: [5.2. Die Inhalte mehrerer Webseiten herunterladen](https://github.com/mkappus1/datenmanagement-mt-25/wiki/5.2.-Die-Inhalte-mehrerer-Webseiten-herunterladen)
+  - Woche 5: [5.3. Vorbereitung ‐ Python und notwendige Pakete installieren](https://github.com/mkappus1/datenmanagement-mt-25/wiki/5.3.--Vorbereitung-%E2%80%90-Python-und-notwendige-Pakete-installieren)
+
+## Woche 6: Webscraping mit _Trafilatura_
 
