@@ -46,4 +46,7 @@
   - Woche 5: [5.3. Vorbereitung ‐ Python und notwendige Pakete installieren](https://github.com/mkappus1/datenmanagement-mt-25/wiki/5.3.--Vorbereitung-%E2%80%90-Python-und-notwendige-Pakete-installieren)
 
 ## Woche 6: Webscraping mit _Trafilatura_
+- Woche 6 [Lektion 6: Webscraping mit trafilatura](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-6:--Webscraping-mit-trafilatura)
+  - Woche 6: [6.1. Sitemaps, robots.txt und URL‐Listen – Grundlagen für das Arbeiten mit trafilatura](https://github.com/mkappus1/datenmanagement-mt-25/wiki/6.1.-Sitemaps,-robots.txt-und-URL%E2%80%90Listen-%E2%80%93-Grundlagen-f%C3%BCr-das-Arbeiten-mit-trafilatura)
+  - Woche 6: [6.2. Herunterladen der Inhalte von Webseiten mit trafilatura](https://github.com/mkappus1/datenmanagement-mt-25/wiki/6.2.-Herunterladen-der-Inhalte-von-Webseiten-mit-trafilatura)
 
