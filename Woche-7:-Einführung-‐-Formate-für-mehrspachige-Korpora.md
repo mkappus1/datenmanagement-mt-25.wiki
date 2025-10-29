@@ -9,20 +9,25 @@ oder liegen **in parallelen Sprachversionen** vor.  Damit diese Texte für Über
 
 Idiesem Kurs geht es nun darum, diese Daten auch ausserhalb klassischer CAT-Tools zu bearbeiten – etwa, um sie zu analysieren, zu überprüfen oder mit anderen Ressourcen zu kombinieren. Dazu lernen Sie, parallele einsprachige Dateipaare in zweisprachige tabellarisches Format umzuwandeln, TMX-Dateien in tabellarische Textformate zu überführen, tabellarische Paralleltexte in TMX umzuwandeln (mit der Kommandozeile und mit dem Tool LF Aligner).
 
-Ziel ist, dass Sie am Ende der Lektion wissen, wie man mit offenen Werkzeugen und Kommandozeilen-Tools effizient zwischen den gängigen Austauschformaten wechselt.
+Ziel ist, dass Sie am Ende der Lektion wissen, wie man mit offenen Werkzeugen und Kommandozeilen-Tools effizient zwischen den gängigen Austauschformaten wechselt. Konkret werden Sie in dieser Lektion die folgenden Umwandlugsporzessen kennenlernen.
 
-1. TMX in tabellarische Textdateien umwandeln
+1. Parallele Dateien in ein zweisprachiges Tabellenformat umwandeln In den vorherigen Lektionen haben Sie gelernt, wie man mit wget, curl und trafilatura Webinhalte automatisiert herunterlädt und als Textdateien speichert. Dabei können Sie beispielsweise unterschiedliche Sprachversionen derselben Webseite erfassen – etwa eine deutsche und eine englische Version einer Institution, eines Unternehmens oder einer EU-Seite. Diese heruntergeladenen Dateien bilden die Grundlage für die nächste Phase der Datenaufbereitung:
+Hier lernen Sie wie Sie aus den einzelnen, einsprachigen Textdateien eine zweisprachige Tabelle erstellen, in der jedes Satzpaar nebeneinander steht. Mit einfachen Werkzeugen wie paste, PowerShell-Skripten oder Python lässt sich dieser Schritt leicht automatisieren – und er bildet die Brücke zwischen der Datenerhebung (Scraping) und der Datennutzung (Analyse, TMX-Erstellung, Korpusarbeit).
+
+2. TMX in tabellarische Textdateien umwandeln
 
 In vielen Situationen ist es nützlich, Inhalte aus einer TMX-Datei in einer tabellarischen Form darzustellen – etwa, um sie in Excel, LibreOffice oder einem Statistiktool zu öffnen.
-In diesem Abschnitt lernen Sie, wie Sie TMX-Dateien mit Tools wie dem translate-toolkit in CSV- oder TXT-Formate umwandeln. Sie erfahren, wie Sie die Spaltenstruktur (Quell- und Zieltext) anpassen können und wie sich diese Dateien weiterverarbeiten lassen, z. B. zur Qualitätskontrolle oder Datenaufbereitung.
+In diesem Abschnitt lernen Sie, wie Sie TMX-Dateien mit Tools wie dem _translate-toolkit_ in CSV- oder TXT-Formate umwandeln. Sie erfahren, wie Sie die Spaltenstruktur (Quell- und Zieltext) anpassen können und wie sich diese Dateien weiterverarbeiten lassen, z. B. zur Qualitätskontrolle oder Datenaufbereitung.
 
-2. Parallele Dateien in TMX umwandeln
+3. Parallele Dateien in TMX umwandeln
 
 Manchmal liegen Übersetzungen nicht als TMX-Dateien, sondern als zwei getrennte Textdateien vor – eine für die Ausgangs- und eine für die Zielsprache.
-In diesem Abschnitt lernen Sie, wie Sie solche parallelen Textdateien mithilfe von Tools wie translate-toolkit oder LF Aligner in ein standardisiertes TMX-Format konvertieren können.
-So können Sie bestehende Übersetzungen in CAT-Tools importieren oder mit anderen Datensätzen zusammenführen.
+In diesem Abschnitt lernen Sie, wie Sie solche parallelen Textdateien mithilfe von Tools wie _translate-toolkit_ über die Kommandozeile in ein standardisiertes TMX-Format konvertieren können. So können Sie bestehende Übersetzungen in CAT-Tools importieren oder mit anderen Datensätzen zusammenführen. Neben der direkten Konvertierung bietet sich auch ein zweistufiger Ansatz an: Aus tabellarischen Dateien lassen sich zunächst PO-Dateien (Portable Object) erstellen, die sich anschliessend mit po2tmx in TMX umwandeln lassen
 
-3. TMX-Erstellung über PO-Dateien und den LF Aligner
+4. TMX-Erstellung über den LF Aligner (Ailgnment)
 
-Neben der direkten Konvertierung bietet sich auch ein zweistufiger Ansatz an: Aus tabellarischen Dateien lassen sich zunächst PO-Dateien (Portable Object) erstellen, die sich anschliessend mit po2tmx in TMX umwandeln lassen.
-Alternativ können Sie mit dem LF Aligner aus bestehenden Übersetzungen oder Dokumentpaaren direkt einen TMX-Speicher erzeugen. In diesem Abschnitt sehen Sie beide Wege im Vergleich und lernen, welche Optionen sich für verschiedene Datensituationen am besten eignen.
+Alternativ können Sie mit dem LF Aligner aus bestehenden Übersetzungen oder Dokumentpaaren direkt einen TMX-Speicher erzeugen. Der LF Aligner ist ein frei verfügbares Desktop-Programm zur automatischen Ausrichtung zweisprachiger Texte.
+Im Gegensatz zu Kommandozeilen-Tools wie paste, csv2po oder tmx2csv benötigt der LF Aligner keine Programmierkenntnisse und bietet eine grafische Benutzeroberfläche (GUI).
+
+Er ist besonders nützlich, wenn: die beiden Textdateien nicht exakt satzweise parallel sind, oder wenn Sie längere Dokumente (z. B. Word-, PDF- oder HTML-Dateien) ausrichten möchten. Während Kommandozeilen-Tools einfach Zeile für Zeile zusammenführen, nutzt der LF-Aligner statistische und linguistische Methoden, um Sätze automatisch einander zuzuordnen.
+Dadurch erkennt er z. B., wenn ein Satz in einer Sprache aus zwei kürzeren Sätzen in der anderen Sprache besteht.
