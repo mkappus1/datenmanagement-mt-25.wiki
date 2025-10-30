@@ -9,4 +9,4 @@ Zunächst lernen Sie, wie Sie effizient eine Liste mit den URLs erstellen könne
 * Einführung in _trafilatura_ 
 * Inhalte von Webseiten mit _trafilatura_ herunterladen
 
-Im nächsten Abschnitt lernen Sie, [was eine Sitemap ist, was es mit der Dateien `robots.txt` auf sich hat](6.1.) und wie man beides für das Webscraping nutzen kann. 
+Im nächsten Abschnitt lernen Sie, [was eine Sitemap ist, was es mit der Dateien `robots.txt` auf sich hat](https://github.com/mkappus1/datenmanagement-mt-25/wiki/6.1.-Sitemaps,-robots.txt-und-URL%E2%80%90Listen-%E2%80%93-Grundlagen-f%C3%BCr-das-Arbeiten-mit-trafilatura) und wie man beides für das Webscraping nutzen kann. 
