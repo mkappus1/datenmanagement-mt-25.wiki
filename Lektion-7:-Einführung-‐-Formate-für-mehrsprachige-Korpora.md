@@ -1,5 +1,4 @@
-In den vorherigen Lektionen haben Sie mit **wget**, **curl** und **trafilatura** gelernt,  
-wie man **Webinhalte automatisiert herunterlädt und als Text speichert**.  
+In den vorherigen Lektionen haben Sie mit **wget**, **curl** und **trafilatura** gelernt, wie man **Webinhalte automatisiert herunterlädt und als Text speichert**.  
 Diese Inhalte bilden nun die Grundlage für den nächsten Schritt: **Datenaufbereitung und Alignment**.
 
 Oft sind die heruntergeladenen Texte **mehrsprachig** (z. B. von institutionellen oder EU-Webseiten)  
