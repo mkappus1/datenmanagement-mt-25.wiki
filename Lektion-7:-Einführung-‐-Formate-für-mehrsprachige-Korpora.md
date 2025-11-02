@@ -13,12 +13,12 @@ Ziel ist, dass Sie am Ende der Lektion wissen, wie man mit offenen Werkzeugen un
 ### 1. Parallele Dateien in ein zweisprachiges Tabellenformat umwandeln 
 
 In den vorherigen Lektionen haben Sie gelernt, wie man mit `wget`, `curl` und `trafilatura` Webinhalte automatisiert herunterlädt und als Textdateien speichert. Dabei können Sie beispielsweise unterschiedliche Sprachversionen derselben Webseite erfassen – etwa eine deutsche und eine englische Version einer Institution, eines Unternehmens oder einer EU-Seite. Diese heruntergeladenen Dateien bilden die Grundlage für die nächste Phase der Datenaufbereitung:
-Hier lernen Sie wie Sie aus den einzelnen, einsprachigen Textdateien eine zweisprachige Tabelle erstellen, in der jedes Satzpaar nebeneinander steht. Mit einfachen Werkzeugen wie paste, PowerShell-Skripten oder Python lässt sich dieser Schritt leicht automatisieren – und er bildet die Brücke zwischen der Datenerhebung (Scraping) und der Datennutzung (Analyse, TMX-Erstellung, Korpusarbeit).
+Hier lernen Sie, wie Sie aus den einzelnen, einsprachigen Textdateien eine zweisprachige Tabelle erstellen, in der jedes Satzpaar nebeneinander steht. Mit einfachen Werkzeugen wie paste, PowerShell-Skripten oder Python lässt sich dieser Schritt leicht automatisieren – und er bildet die Brücke zwischen der Datenerhebung (Scraping) und der Datennutzung (Analyse, TMX-Erstellung, Korpusarbeit).
 
 ### 2. Parallele Dateien in TMX umwandeln
 
 Manchmal liegen Übersetzungen nicht als TMX-Dateien, sondern als zwei getrennte Textdateien vor – eine für die Ausgangs- und eine für die Zielsprache.
-In diesem Abschnitt lernen Sie, wie Sie solche parallelen Textdateien mithilfe von Tools wie _translate-toolkit_ über die Kommandozeile in ein standardisiertes TMX-Format konvertieren können. So können Sie bestehende Übersetzungen in CAT-Tools importieren oder mit anderen Datensätzen zusammenführen. Neben der direkten Konvertierung bietet sich auch ein zweistufiger Ansatz an: Aus tabellarischen Dateien lassen sich zunächst PO-Dateien (Portable Object) erstellen, die sich anschliessend mit po2tmx in TMX umwandeln lassen
+In diesem Abschnitt lernen Sie, wie Sie solche parallelen Textdateien mithilfe von Tools wie _translate-toolkit_ über die Kommandozeile in ein standardisiertes TMX-Format konvertieren können. So können Sie bestehende Übersetzungen in CAT-Tools importieren oder mit anderen Datensätzen zusammenführen. Neben der direkten Konvertierung bietet sich auch ein zweistufiger Ansatz an: Aus tabellarischen Dateien lassen sich zunächst PO-Dateien (Portable Object) erstellen, die sich anschliessend mit po2tmx in TMX umwandeln lassen.
 
 
 ### 3. TMX in tabellarische Textdateien umwandeln
