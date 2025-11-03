@@ -33,3 +33,7 @@ Alternativ können Sie mit dem LF Aligner aus bestehenden Übersetzungen oder Do
 Im Gegensatz zu Kommandozeilen-Tools wie paste, csv2po oder tmx2csv benötigt der LF Aligner keine Programmierkenntnisse und bietet eine grafische Benutzeroberfläche (GUI).
 Er ist besonders nützlich, wenn: die beiden Textdateien nicht exakt satzweise parallel sind, oder wenn Sie längere Dokumente (z. B. Word-, PDF- oder HTML-Dateien) ausrichten möchten. Während Kommandozeilen-Tools einfach Zeile für Zeile zusammenführen, nutzt der LF-Aligner statistische und linguistische Methoden, um Sätze automatisch einander zuzuordnen.
 Dadurch erkennt er z. B., wenn ein Satz in einer Sprache aus zwei kürzeren Sätzen in der anderen Sprache besteht.
+
+---
+
+Im nächste Abschnitt sehen Sie (noch einmal), wie Sie [parallele einsprachige Dateien in ein zweisprachiges tabellenförmiges Format umwandeln](https://github.com/mkappus1/datenmanagement-mt-25/wiki/7.1-Parallele-Dateien-in-ein-zweisprachiges-tabellenf%C3%B6rmiges-Format-umwandeln) können. 
