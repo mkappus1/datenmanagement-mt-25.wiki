@@ -29,6 +29,7 @@ In diesem Abschnitt lernen Sie, wie Sie TMX-Dateien mit Tools wie dem _translate
 
 ### 4. TMX-Erstellung über den LF Aligner (Ailgnment)
 
+⚠️ Erst in der nächsten Woche ⚠️ 
 Alternativ können Sie mit dem LF Aligner aus bestehenden Übersetzungen oder Dokumentpaaren direkt einen TMX-Speicher erzeugen. Der LF Aligner ist ein frei verfügbares Desktop-Programm zur automatischen Ausrichtung zweisprachiger Texte.
 Im Gegensatz zu Kommandozeilen-Tools wie paste, csv2po oder tmx2csv benötigt der LF Aligner keine Programmierkenntnisse und bietet eine grafische Benutzeroberfläche (GUI).
 Er ist besonders nützlich, wenn: die beiden Textdateien nicht exakt satzweise parallel sind, oder wenn Sie längere Dokumente (z. B. Word-, PDF- oder HTML-Dateien) ausrichten möchten. Während Kommandozeilen-Tools einfach Zeile für Zeile zusammenführen, nutzt der LF-Aligner statistische und linguistische Methoden, um Sätze automatisch einander zuzuordnen.
