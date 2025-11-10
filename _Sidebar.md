@@ -54,7 +54,11 @@
 
 [Lektion 7: Einführung ‐ Formate für mehrsprachige Korpora](https://github.com/mkappus1/datenmanagement-mt-25/wiki/Lektion-7:-Einf%C3%BChrung-%E2%80%90-Formate-f%C3%BCr-mehrsprachige-Korpora)
  - Woche 7: [7.1. Parallele Dateien in ein zweisprachiges Tabellenformat umwandeln](https://github.com/mkappus1/datenmanagement-mt-25/wiki/7.1-Parallele-Dateien-in-ein-zweisprachiges-tabellenf%C3%B6rmiges-Format-umwandeln)
- - Woche 7:[7. 2. Parallele Dateien in TMX umwandeln](https://github.com/mkappus1/datenmanagement-mt-25/wiki/7.2-Parallele-Dateien-in-TMX-umwandeln)
+ - Woche 7:[7.2. Parallele Dateien in TMX umwandeln](https://github.com/mkappus1/datenmanagement-mt-25/wiki/7.2-Parallele-Dateien-in-TMX-umwandeln)
  - Woche 7: [7.3. TMX in tabellarische Textdateien umwandeln](https://github.com/mkappus1/datenmanagement-mt-25/wiki/7.3-TMX-in-tabellarische-Textdateien-umwandlen)
 
+
+## Woche 8: LF-Aligner und Pos Tagging (optional)
+  - Woche 8: [8.1. LF-Aligner](https://github.com/mkappus1/datenmanagement-mt-25/wiki/8.1--LF%E2%80%90Aligner)
+  - Woche 8: [8.2. PoS-Tagging (Optional)](bla)
 
