@@ -60,5 +60,5 @@
 
 ## Woche 8: LF-Aligner und Pos Tagging (optional)
   - Woche 8: [8.1. LF-Aligner](https://github.com/mkappus1/datenmanagement-mt-25/wiki/8.1--LF%E2%80%90Aligner)
-  - Woche 8: [8.2. PoS-Tagging (Optional)](bla)
+  - Woche 8: [8.2. PoS-Tagging (Optional)](https://github.com/mkappus1/datenmanagement-mt-25/wiki/8.2-Part%E2%80%90of%E2%80%90Speech-Tagging-(OPTIONAL))
 
